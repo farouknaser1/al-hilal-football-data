@@ -1,0 +1,93 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": null,
+ "source": "SportAPI.ai",
+ "source_endpoints": [],
+ "source_updated_at": null,
+ "season": null,
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "match": {
+   "id": 1835102,
+   "competition": {
+    "id": 87,
+    "name_en": "Saudi Pro League",
+    "name_ar": "دوري روشن السعودي",
+    "display_name": "دوري روشن السعودي",
+    "provider_name": "Saudi Arabian League",
+    "slug": "saudi-pro-league"
+   },
+   "season": null,
+   "stage": null,
+   "kickoff_utc": null,
+   "match_date": "2026-03-14",
+   "status": {
+    "code": "FT",
+    "name_en": "Full-time",
+    "name_ar": "انتهت",
+    "minute": null,
+    "is_live": false,
+    "is_finished": true,
+    "live_valid_until": null
+   },
+   "home": {
+    "id": 24713,
+    "name_en": "Al Fateh",
+    "name_ar": "الفتح",
+    "display_name": "الفتح",
+    "short_name_en": "Fateh",
+    "slug": "al-fateh",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   "away": {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "half_time_score": null,
+   "penalty_score": null,
+   "winner": "away",
+   "venue": null,
+   "al_hilal": {
+    "side": "away",
+    "side_ar": "خارج أرضه",
+    "outcome": "win",
+    "outcome_ar": "فوز"
+   },
+   "detail_path": "matches/1835102.json"
+  },
+  "home_coach": null,
+  "away_coach": null,
+  "kickoff_basis": null,
+  "resources": {
+   "events": {
+    "path": "matches/1835102/events.json",
+    "status": "not_collected"
+   },
+   "lineups": {
+    "path": "matches/1835102/lineups.json",
+    "status": "not_collected"
+   },
+   "statistics": {
+    "path": "matches/1835102/statistics.json",
+    "status": "not_collected"
+   }
+  }
+ }
+}

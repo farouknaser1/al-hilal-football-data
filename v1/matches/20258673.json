@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:09Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-12-29T01:07:16Z",
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "match": {
+   "id": 20258673,
+   "competition": {
+    "id": 87,
+    "name_en": "Saudi Pro League",
+    "name_ar": "دوري روشن السعودي",
+    "display_name": "دوري روشن السعودي",
+    "provider_name": "Saudi Arabian League",
+    "slug": "saudi-pro-league"
+   },
+   "season": "2026/27",
+   "stage": null,
+   "kickoff_utc": "2027-01-28T15:15:00Z",
+   "match_date": "2027-01-28",
+   "status": {
+    "code": "SCHEDULED",
+    "name_en": "Scheduled",
+    "name_ar": "لم تبدأ",
+    "minute": null,
+    "is_live": false,
+    "is_finished": false,
+    "live_valid_until": null
+   },
+   "home": {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   "away": {
+    "id": 24587,
+    "name_en": "Al Khaleej",
+    "name_ar": "الخليج",
+    "display_name": "الخليج",
+    "short_name_en": "Khaleej",
+    "slug": "al-khaleej",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   "score": null,
+   "half_time_score": null,
+   "penalty_score": null,
+   "winner": null,
+   "venue": {
+    "stadium": {
+     "name_en": "Kingdom Arena",
+     "name_ar": "المملكة أرينا",
+     "display_name": "المملكة أرينا"
+    },
+    "city": {
+     "name_en": "Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض"
+    },
+    "basis": "home_club_stadium"
+   },
+   "al_hilal": {
+    "side": "home",
+    "side_ar": "على أرضه",
+    "outcome": null,
+    "outcome_ar": null
+   },
+   "detail_path": "matches/20258673.json"
+  },
+  "home_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "away_coach": {
+   "name_en": "José Gomes",
+   "name_ar": null,
+   "display_name": "José Gomes",
+   "name_ar_status": null
+  },
+  "kickoff_basis": "provider_utc",
+  "resources": {
+   "events": {
+    "path": "matches/20258673/events.json",
+    "status": "not_yet_published"
+   },
+   "lineups": {
+    "path": "matches/20258673/lineups.json",
+    "status": "not_yet_published"
+   },
+   "statistics": {
+    "path": "matches/20258673/statistics.json",
+    "status": "not_yet_published"
+   }
+  }
+ }
+}

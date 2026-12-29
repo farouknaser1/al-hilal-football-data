@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "LineupEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "player": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PlayerRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "position_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Position En"
+        },
+        "position_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Position Ar"
+        },
+        "shirt_number": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Shirt Number"
+        },
+        "is_captain": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Is Captain"
+        },
+        "minutes_played": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Minutes Played"
+        }
+      },
+      "required": [
+        "player",
+        "position_en",
+        "position_ar",
+        "shirt_number",
+        "is_captain",
+        "minutes_played"
+      ],
+      "title": "LineupEntry",
+      "type": "object"
+    },
+    "LineupsData": {
+      "additionalProperties": false,
+      "properties": {
+        "match_id": {
+          "title": "Match Id",
+          "type": "integer"
+        },
+        "home": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TeamSheet"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "away": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TeamSheet"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "match_id",
+        "home",
+        "away"
+      ],
+      "title": "LineupsData",
+      "type": "object"
+    },
+    "PlayerRef": {
+      "additionalProperties": false,
+      "properties": {
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "name_ar_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "verified",
+                "common_usage"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar Status"
+        },
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        }
+      },
+      "required": [
+        "name_en",
+        "name_ar",
+        "display_name",
+        "name_ar_status",
+        "id"
+      ],
+      "title": "PlayerRef",
+      "type": "object"
+    },
+    "Team": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "short_name_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Short Name En"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slug"
+        },
+        "logo_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Logo Path"
+        },
+        "is_al_hilal": {
+          "title": "Is Al Hilal",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "display_name",
+        "short_name_en",
+        "slug",
+        "logo_path",
+        "is_al_hilal"
+      ],
+      "title": "Team",
+      "type": "object"
+    },
+    "TeamSheet": {
+      "additionalProperties": false,
+      "properties": {
+        "team": {
+          "$ref": "#/$defs/Team"
+        },
+        "starting_xi": {
+          "items": {
+            "$ref": "#/$defs/LineupEntry"
+          },
+          "title": "Starting Xi",
+          "type": "array"
+        },
+        "substitutes": {
+          "items": {
+            "$ref": "#/$defs/LineupEntry"
+          },
+          "title": "Substitutes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "team",
+        "starting_xi",
+        "substitutes"
+      ],
+      "title": "TeamSheet",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/LineupsData"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "match-lineups (v1)",
+  "type": "object"
+}

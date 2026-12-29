@@ -1,0 +1,1751 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:12Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [],
+ "source_updated_at": null,
+ "season": null,
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "name": "Al Hilal Football Data",
+  "base_url": "https://farouknaser1.github.io/al-hilal-football-data/v1/",
+  "team": {
+   "id": 24674,
+   "name_en": "Al Hilal",
+   "name_ar": "الهلال",
+   "display_name": "الهلال",
+   "short_name_en": "Hilal",
+   "slug": "al-hilal",
+   "logo_path": "assets/teams/24674.png",
+   "is_al_hilal": true
+  },
+  "league": {
+   "id": 87,
+   "name_en": "Saudi Pro League",
+   "name_ar": "دوري روشن السعودي",
+   "display_name": "دوري روشن السعودي",
+   "provider_name": "Saudi Arabian League",
+   "slug": "saudi-pro-league"
+  },
+  "files": [
+   {
+    "path": "club/al-hilal.json",
+    "schema_path": "../schemas/club.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:03Z",
+    "content_hash": "4c8d1aee6c14c8c4e11c49f39a0826f1e5514b1ca3021f13933bd902bb121190"
+   },
+   {
+    "path": "club/al-hilal/fixtures.json",
+    "schema_path": "../schemas/match-list.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:04Z",
+    "content_hash": "213bf199e9ab3f1ac91978e0b07d4fe4c6abaded3afe0a0db18457761e97ca22"
+   },
+   {
+    "path": "club/al-hilal/next-match.json",
+    "schema_path": "../schemas/next-match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:08Z",
+    "content_hash": "93c4224739fd4ea4ceb80134e19acb63898d21310683487d7c03628541b35b9c"
+   },
+   {
+    "path": "club/al-hilal/players.json",
+    "schema_path": "../schemas/players.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:12Z",
+    "content_hash": "32f2b6c15da7602a2737ff4b88d555ec2d58f5e9f21bd8c677661d7b51a1263a"
+   },
+   {
+    "path": "club/al-hilal/results.json",
+    "schema_path": "../schemas/match-list.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:04Z",
+    "content_hash": "27ed2702dbd34dff1346990d2e87349c9aef8855f3beba9e104fe5550652fd34"
+   },
+   {
+    "path": "club/al-hilal/squad.json",
+    "schema_path": "../schemas/squad.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:07Z",
+    "content_hash": "9e2c7a5be4da038bb4e49005dfe0f70017b3d2b13aa77a4dc1590bdf8df8d0ff"
+   },
+   {
+    "path": "club/al-hilal/top-scorers.json",
+    "schema_path": "../schemas/ranking.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:07Z",
+    "content_hash": "c44dd424a791dee80e209642bbdb33f48e0ec0fa61323bb6e6d1ef85b7c3db46"
+   },
+   {
+    "path": "leagues/saudi-pro-league.json",
+    "schema_path": "../schemas/league.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:04Z",
+    "content_hash": "e65764847664d8577cb3151cbee73027f2f0e854def2d95ec4bfbd627d2b953f"
+   },
+   {
+    "path": "leagues/saudi-pro-league/fixtures.json",
+    "schema_path": "../schemas/match-list.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:04Z",
+    "content_hash": "969c9c3512a180a9c88ed50b9c9153ef0b563aa7693b60728bdcb3e98fac6160"
+   },
+   {
+    "path": "leagues/saudi-pro-league/standings.json",
+    "schema_path": "../schemas/standings.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:03Z",
+    "content_hash": "a30686974f6ff35a3c43d28b26aee5b7eb9cabdf059e505baca69484dafc97d2"
+   },
+   {
+    "path": "leagues/saudi-pro-league/top-assists.json",
+    "schema_path": "../schemas/ranking.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:07Z",
+    "content_hash": "baa85f9d6dc6e0397ced020c3c83fcd22af9145b41fd3d30150bab5bddd501f3"
+   },
+   {
+    "path": "leagues/saudi-pro-league/top-cards.json",
+    "schema_path": "../schemas/ranking.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:08Z",
+    "content_hash": "a4171a06f7f1b4181871b19bcc993a6934c5c295fb89657178b6e1a203f2e5bb"
+   },
+   {
+    "path": "leagues/saudi-pro-league/top-scorers.json",
+    "schema_path": "../schemas/ranking.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:07Z",
+    "content_hash": "9413ad1a26db3f2f3634b81da96ed41be7addc2be3e747ee647af265789b3ccb"
+   },
+   {
+    "path": "matches/10266599.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "34245a3629265ce05b13cb28053a08d6b254e15bc348c5170713bf1f28eb0ff1"
+   },
+   {
+    "path": "matches/10266599/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10266599/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10266599/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10503821.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "c2821350bb51fa768fe13e34273fab08c5db2cc70657e2783784936efdabbf21"
+   },
+   {
+    "path": "matches/10503821/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10503821/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10503821/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10745299.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "95cf1dabb77a8a535ca86cbb3db37ef12f0dad5672294a18ad5b3cb0c22382c5"
+   },
+   {
+    "path": "matches/10745299/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10745299/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/10745299/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/11616834.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "39eff913f6851dd2ab2097288dad05fa4e30dac3e1adaaa4533e20055b78756c"
+   },
+   {
+    "path": "matches/11616834/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/11616834/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/11616834/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/12518430.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "89b6786b122b505f4487334efc3152f49cda9fac861fcfe5ecc5b3759db409fc"
+   },
+   {
+    "path": "matches/12518430/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/12518430/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/12518430/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/13596974.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "7602eeab41731043c84f5a58df574e96b517df4006fd2a2dae9f2d4adeef4e61"
+   },
+   {
+    "path": "matches/13596974/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "d44910f476c4ed2628245e6eb5b22a82c0b1f03c68622654e97babf2805f3be1"
+   },
+   {
+    "path": "matches/13596974/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:10Z",
+    "content_hash": "4ffbfa8a5229136c883c47464fa4846db11550337e54dc4c106d2aa7933159c1"
+   },
+   {
+    "path": "matches/13596974/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:10Z",
+    "content_hash": "c55df05dc8e7b70dc40d3d1b53646aabb11bec709bd2921b41e65d0a87964ee7"
+   },
+   {
+    "path": "matches/13715793.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "2fefa336d8e0eae9a0dfbcb2dfac46fe2581ec02554020042ad9a263ca70daad"
+   },
+   {
+    "path": "matches/13715793/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/13715793/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/13715793/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/14511114.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "025e81c9429d0dce6ff5cbb65852aea22499511df636ab602774603b445da720"
+   },
+   {
+    "path": "matches/14511114/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/14511114/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/14511114/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/1508772.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "fe4d1e2bc71423e04d2b633d1cf6c26e693090bb46c91fd099fdc683dd3caa75"
+   },
+   {
+    "path": "matches/1508772/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1508772/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1508772/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/15329193.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "027763132eee25732274bcde3477b1267e7ebdf2c26abe5a8ddbc66d55ecf8cc"
+   },
+   {
+    "path": "matches/15329193/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/15329193/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/15329193/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/15914796.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "96ba22c5273b57bd615f079f9edff52506f279747f47aa8678a066766c89cc22"
+   },
+   {
+    "path": "matches/15914796/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/15914796/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/15914796/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/1602107.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "045a9960f2156d694ac868b2aa06ddd760aa8512410c6bb9b34bed5805d395a3"
+   },
+   {
+    "path": "matches/1602107/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1602107/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1602107/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1771779.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "508632fc6b93e8a5ffd78fbeb4f5204054f84ed7f0c935ecbdc8cd2622f06d7d"
+   },
+   {
+    "path": "matches/1771779/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1771779/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1771779/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1829563.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "ea2dca72a9d6f98ad1d83a5f11bc147d39d65c69ba263fe60f923f1d8e2abfdb"
+   },
+   {
+    "path": "matches/1829563/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1829563/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1829563/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830046.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "7c83523a3298e6c7ea0d4f50f23d521f82672eb275d63db554e68a7eeb0696b1"
+   },
+   {
+    "path": "matches/1830046/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830046/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830046/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830166.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "a7e2077a2a034e062d3b11a3658cec18b484856da32b95ae027d822e292b2007"
+   },
+   {
+    "path": "matches/1830166/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830166/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1830166/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1831062.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "1eeaf8098281dd39f267591ca317a53034d1dae983d9569f42d93f68070ed8f3"
+   },
+   {
+    "path": "matches/1831062/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1831062/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1831062/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832220.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "acc8661ab5713d20dc339a2e5a8b750d16ae15a13445cc40acbc5a09a4a4cfad"
+   },
+   {
+    "path": "matches/1832220/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832220/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832220/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832743.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "a050a7f3fd4cc573a8df901b836f2f593d6c962688092812454000d5819f6567"
+   },
+   {
+    "path": "matches/1832743/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832743/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832743/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832884.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "d56c46769019464d03e3380971729f1853c400b732ec62a0ade00043474a14b0"
+   },
+   {
+    "path": "matches/1832884/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832884/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1832884/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1833839.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4429b7924596acfb6aea29e84af0530d7225ac150030bc7e2d517cba7db310dd"
+   },
+   {
+    "path": "matches/1833839/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1833839/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1833839/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1835102.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "10a6b106dc5d768a299989adb075338bc7d197107aa592f07fb01fb5cdde3a22"
+   },
+   {
+    "path": "matches/1835102/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1835102/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1835102/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18399088.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "f10bf5501d5b30853e8c3e97caa95d930f3ed1b25b663c200d6aca63a5607bc7"
+   },
+   {
+    "path": "matches/18399088/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18399088/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18399088/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18597910.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "fa3c149f39ff019da29909950c4e6e4ec7240c1998dc42dab4085bd91372ae8e"
+   },
+   {
+    "path": "matches/18597910/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18597910/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18597910/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/18612399.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "92783ffe1e8cb15a460cb662b7c559201840931ba49d566fcd4616c4160c338a"
+   },
+   {
+    "path": "matches/18612399/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612399/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612399/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612410.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4f91ea3fb247545edc07d7a95c1b112571b1db4888f05b72936b22c648f52f98"
+   },
+   {
+    "path": "matches/18612410/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612410/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612410/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612425.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "79e3a219233a912b7f3f9ed355d77ba55d1272aa8fd3843bcdef13e139b3b003"
+   },
+   {
+    "path": "matches/18612425/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "unavailable",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "204dd6a793743f0731913e97d8660bc01364e62e2f4e6f4944096dcc379b25ea"
+   },
+   {
+    "path": "matches/18612425/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "unavailable",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "204dd6a793743f0731913e97d8660bc01364e62e2f4e6f4944096dcc379b25ea"
+   },
+   {
+    "path": "matches/18612425/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "unavailable",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "204dd6a793743f0731913e97d8660bc01364e62e2f4e6f4944096dcc379b25ea"
+   },
+   {
+    "path": "matches/18612433.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "7e27d4530d11fdb32cbd586e46d8819e10f22ca8a8d565547415224dc84a9f06"
+   },
+   {
+    "path": "matches/18612433/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612433/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612433/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612456.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "bb3bf4c776564e97283392c4b45c510f5be309b0c96351c6a79827915aa18e55"
+   },
+   {
+    "path": "matches/18612456/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612456/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612456/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612471.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "f38bad77247e2b4d55b8731ede14e38a858dac9784613154ad9e259207fa3d65"
+   },
+   {
+    "path": "matches/18612471/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612471/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612471/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612488.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "14cd0e7bd8469a94491e10d98e8ec322873975c2f8c942faf73eacb35346fc22"
+   },
+   {
+    "path": "matches/18612488/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612488/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612488/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612504.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "ddeeacd41c442b4dfe5f2a262690a3d4dc9b402b1b01ed5eaa194b02de6ecd7d"
+   },
+   {
+    "path": "matches/18612504/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612504/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612504/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612507.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "75dd61643f7fa27f4bd821f79baef209f1c20020b12aa8b6f05f4d348993cf29"
+   },
+   {
+    "path": "matches/18612507/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612507/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612507/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612534.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "caa3206ff5ddab94df95c09f8d456bab766cf7b083dd732ea0e8bcfbe41c9fef"
+   },
+   {
+    "path": "matches/18612534/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612534/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18612534/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/18812115.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "a32575b7e065216ef7c9f61bab07966aec260df8a4bce331fc0bf891bee41616"
+   },
+   {
+    "path": "matches/18812115/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "2307896e4b82ba21207133c4711338f1c7898fb830f7c5370fc97bb1351d8fcc"
+   },
+   {
+    "path": "matches/18812115/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:10Z",
+    "content_hash": "bd68b8de8ffbe28a5005647da342764198a33b59302b227ce74ce06fde22535f"
+   },
+   {
+    "path": "matches/18812115/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:10Z",
+    "content_hash": "784ca8a9c2ed1472d634b9c6ba4823071ae94b8a2a46a94eb3ea4a3a240b5e44"
+   },
+   {
+    "path": "matches/19602292.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:08Z",
+    "content_hash": "93cf8b41333136393ae2b8d15144e76bf0a425d013b68b22debfb27e4157e51a"
+   },
+   {
+    "path": "matches/19602292/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19602292/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19602292/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/1967880.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "2ee16ef294766924a898407a4d08ba8a4f259a1071066cb84e231f66b75d470f"
+   },
+   {
+    "path": "matches/1967880/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1967880/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1967880/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1968296.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "9dc7e00b6644b40a42bf221c450ff926355cd779915468a8e81d8fabd082be5f"
+   },
+   {
+    "path": "matches/1968296/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1968296/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/1968296/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/19794312.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:08Z",
+    "content_hash": "eb2f98787caf16dee6eb5bc4cc025049737b4dd790c903fe5841cf1c41f19149"
+   },
+   {
+    "path": "matches/19794312/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19794312/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19794312/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19997602.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:08Z",
+    "content_hash": "0d3f6f262f0165794b531865e6d10b42c388971711b227eba07fc4d661483f99"
+   },
+   {
+    "path": "matches/19997602/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19997602/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/19997602/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20146828.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "d89800835e62419235ceedb9c21d488b856eb8c4ba8bd50a89d2e0cd3ecfbe2e"
+   },
+   {
+    "path": "matches/20146828/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20146828/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20146828/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20258673.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:09Z",
+    "content_hash": "215bc5a624905f027e9b9e3caed0916721a091b940b1224cc5f685834b028c4c"
+   },
+   {
+    "path": "matches/20258673/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20258673/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/20258673/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_yet_published",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fc51c6a78699374d2e940e128f8252a24019540022cf170fcff3cbbb3a90fb3"
+   },
+   {
+    "path": "matches/2330930.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "ad9c90aadf1482e631f10c8a0a4b453972d7a9ce90edd41e2f3cd04aad424826"
+   },
+   {
+    "path": "matches/2330930/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/2330930/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/2330930/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/2977394.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "89b60b5c6ccd5a9c673b7854f1bfc8a08796148d68eda813163368cd41a85c48"
+   },
+   {
+    "path": "matches/2977394/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/2977394/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/2977394/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/3666461.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "6a6117258eae9ff926e679d9a95f1ae23645f8754b72564d61dfe2652c684f7b"
+   },
+   {
+    "path": "matches/3666461/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/3666461/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/3666461/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/7843304.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "15da0c859d82c6bbbb32dd48dd771897d573bdfcb5dad69f37fd285d82d73873"
+   },
+   {
+    "path": "matches/7843304/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/7843304/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/7843304/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/8713190.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "3c188a73f4692df9242e0f50140ace6ac9638b5b41cf88f867086af00e101222"
+   },
+   {
+    "path": "matches/8713190/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/8713190/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/8713190/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "5e9626bc54386b3043413a5bbf0043dd00f42f9db86cd64217104bacae38226c"
+   },
+   {
+    "path": "matches/9074071.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "600253b36ad1156c41a2e15475cc1ad48551ffeee45f29a74ea062db8159ac4b"
+   },
+   {
+    "path": "matches/9074071/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9074071/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9074071/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9075041.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "0758759b6c0f108eaa608adc42ecd451b5f7eb323f21d66d90fdb3733938f89e"
+   },
+   {
+    "path": "matches/9075041/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9075041/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9075041/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9653279.json",
+    "schema_path": "../schemas/match.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "ed79073f2f1c88e7b8a8e1a5761fb591af7e0673167c4fa2f2e40a4e8d3bb752"
+   },
+   {
+    "path": "matches/9653279/events.json",
+    "schema_path": "../schemas/match-events.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9653279/lineups.json",
+    "schema_path": "../schemas/match-lineups.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "matches/9653279/statistics.json",
+    "schema_path": "../schemas/match-statistics.schema.json",
+    "status": "not_collected",
+    "is_stale": false,
+    "updated_at": null,
+    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+   },
+   {
+    "path": "meta/data-status.json",
+    "schema_path": "../schemas/data-status.schema.json",
+    "status": "available",
+    "is_stale": false,
+    "updated_at": "2026-12-29T22:00:12Z",
+    "content_hash": null
+   }
+  ]
+ }
+}

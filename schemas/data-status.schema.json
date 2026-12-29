@@ -1,0 +1,374 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "DataStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "overall": {
+          "enum": [
+            "ok",
+            "degraded",
+            "stale",
+            "quota_limited",
+            "error"
+          ],
+          "title": "Overall",
+          "type": "string"
+        },
+        "overall_ar": {
+          "title": "Overall Ar",
+          "type": "string"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Mode"
+        },
+        "last_run_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Run At"
+        },
+        "last_full_success_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Full Success At"
+        },
+        "expected_interval_minutes": {
+          "title": "Expected Interval Minutes",
+          "type": "integer"
+        },
+        "client_stale_after_minutes": {
+          "title": "Client Stale After Minutes",
+          "type": "integer"
+        },
+        "quota": {
+          "$ref": "#/$defs/Quota"
+        },
+        "datasets": {
+          "items": {
+            "$ref": "#/$defs/DatasetStatus"
+          },
+          "title": "Datasets",
+          "type": "array"
+        },
+        "failed_updates": {
+          "items": {
+            "$ref": "#/$defs/SkippedUpdate"
+          },
+          "title": "Failed Updates",
+          "type": "array"
+        },
+        "skipped_updates": {
+          "items": {
+            "$ref": "#/$defs/SkippedUpdate"
+          },
+          "title": "Skipped Updates",
+          "type": "array"
+        },
+        "validation_warnings": {
+          "title": "Validation Warnings",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "overall",
+        "overall_ar",
+        "mode",
+        "last_run_at",
+        "last_full_success_at",
+        "expected_interval_minutes",
+        "client_stale_after_minutes",
+        "quota",
+        "datasets",
+        "failed_updates",
+        "skipped_updates",
+        "validation_warnings"
+      ],
+      "title": "DataStatus",
+      "type": "object"
+    },
+    "DatasetStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "paths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Paths",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "last_success_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Success At"
+        },
+        "last_changed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Changed At"
+        },
+        "last_error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Last Error"
+        }
+      },
+      "required": [
+        "key",
+        "paths",
+        "status",
+        "is_stale",
+        "last_success_at",
+        "last_changed_at",
+        "last_error"
+      ],
+      "title": "DatasetStatus",
+      "type": "object"
+    },
+    "Quota": {
+      "additionalProperties": false,
+      "properties": {
+        "level": {
+          "enum": [
+            "normal",
+            "conserving",
+            "exhausted"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "daily_used": {
+          "title": "Daily Used",
+          "type": "integer"
+        },
+        "daily_budget": {
+          "title": "Daily Budget",
+          "type": "integer"
+        },
+        "monthly_used": {
+          "title": "Monthly Used",
+          "type": "integer"
+        },
+        "monthly_budget": {
+          "title": "Monthly Budget",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "level",
+        "daily_used",
+        "daily_budget",
+        "monthly_used",
+        "monthly_budget"
+      ],
+      "title": "Quota",
+      "type": "object"
+    },
+    "SkippedUpdate": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset": {
+          "title": "Dataset",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset",
+        "reason"
+      ],
+      "title": "SkippedUpdate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/DataStatus"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "data-status (v1)",
+  "type": "object"
+}

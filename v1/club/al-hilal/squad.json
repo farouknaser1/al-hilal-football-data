@@ -1,0 +1,644 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:07Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /teams/{id}/squad"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "team": {
+   "id": 24674,
+   "name_en": "Al Hilal",
+   "name_ar": "الهلال",
+   "display_name": "الهلال",
+   "short_name_en": "Hilal",
+   "slug": "al-hilal",
+   "logo_path": "assets/teams/24674.png",
+   "is_al_hilal": true
+  },
+  "count": 36,
+  "players": [
+   {
+    "player": {
+     "name_en": "Mohammed Al-Yami",
+     "name_ar": "محمد اليامي",
+     "display_name": "محمد اليامي",
+     "name_ar_status": "common_usage",
+     "id": 60254
+    },
+    "position_en": "Goalkeeper",
+    "position_ar": "حارس مرمى",
+    "shirt_number": 17,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1997-08-14",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Mohammed Al-Owais",
+     "name_ar": "محمد العويس",
+     "display_name": "محمد العويس",
+     "name_ar_status": "common_usage",
+     "id": 60253
+    },
+    "position_en": "Goalkeeper",
+    "position_ar": "حارس مرمى",
+    "shirt_number": 33,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1991-10-10",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Rayan Al Dossary",
+     "name_ar": null,
+     "display_name": "Rayan Al Dossary",
+     "name_ar_status": null,
+     "id": 60255
+    },
+    "position_en": "Goalkeeper",
+    "position_ar": "حارس مرمى",
+    "shirt_number": 35,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2004-07-01",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Yassine Bounou",
+     "name_ar": "ياسين بونو",
+     "display_name": "ياسين بونو",
+     "name_ar_status": "common_usage",
+     "id": 60252
+    },
+    "position_en": "Goalkeeper",
+    "position_ar": "حارس مرمى",
+    "shirt_number": 37,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1991-04-05",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Mohammed Mahzari",
+     "name_ar": null,
+     "display_name": "Mohammed Mahzari",
+     "name_ar_status": null,
+     "id": 60262
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 2,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2002-05-19",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Kalidou Koulibaly",
+     "name_ar": "كاليدو كوليبالي",
+     "display_name": "كاليدو كوليبالي",
+     "name_ar_status": "common_usage",
+     "id": 60256
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 3,
+    "nationality_code": "SN",
+    "nationality_ar": "السنغال",
+    "date_of_birth": "1991-06-20",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Yusuf Akcicek",
+     "name_ar": null,
+     "display_name": "Yusuf Akcicek",
+     "name_ar_status": null,
+     "id": 60263
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 4,
+    "nationality_code": "TR",
+    "nationality_ar": "تركيا",
+    "date_of_birth": "2006-01-25",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Theo Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 19,
+    "nationality_code": "FR",
+    "nationality_ar": "فرنسا",
+    "date_of_birth": "1997-10-06",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Moteb Al-Harbi",
+     "name_ar": "متعب الحربي",
+     "display_name": "متعب الحربي",
+     "name_ar_status": "common_usage",
+     "id": 60261
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 24,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2000-02-20",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Saud Haroun",
+     "name_ar": null,
+     "display_name": "Saud Haroun",
+     "name_ar_status": null,
+     "id": 62759
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 36,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2005-07-19",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Saad Khalid Al Muthary",
+     "name_ar": null,
+     "display_name": "Saad Khalid Al Muthary",
+     "name_ar_status": null,
+     "id": 60264
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 44,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2006-12-06",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Meshal Al Dawood",
+     "name_ar": null,
+     "display_name": "Meshal Al Dawood",
+     "name_ar_status": null,
+     "id": 60265
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 55,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2008-02-08",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Mohammed Al-Sarnoukh",
+     "name_ar": null,
+     "display_name": "Mohammed Al-Sarnoukh",
+     "name_ar_status": null,
+     "id": 60266
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 73,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2007-05-18",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Ali Lajami",
+     "name_ar": "علي لاجامي",
+     "display_name": "علي لاجامي",
+     "name_ar_status": "common_usage",
+     "id": 60259
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 78,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1996-04-24",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Hassan Al-Tambakti",
+     "name_ar": "حسان تمبكتي",
+     "display_name": "حسان تمبكتي",
+     "name_ar_status": "common_usage",
+     "id": 60258
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 87,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1999-02-09",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Hamad Al-Yami",
+     "name_ar": "حمد اليامي",
+     "display_name": "حمد اليامي",
+     "name_ar_status": "common_usage",
+     "id": 60260
+    },
+    "position_en": "Defender",
+    "position_ar": "مدافع",
+    "shirt_number": 88,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1999-05-17",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Nasser Al-Dawsari",
+     "name_ar": "ناصر الدوسري",
+     "display_name": "ناصر الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60271
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 6,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1998-12-19",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 8,
+    "nationality_code": "PT",
+    "nationality_ar": "البرتغال",
+    "date_of_birth": "1997-03-13",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Murad Al Hawsawi",
+     "name_ar": null,
+     "display_name": "Murad Al Hawsawi",
+     "name_ar_status": null,
+     "id": 60276
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 18,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2001-06-03",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Sergej Milinkovic-Savic",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 22,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1995-02-27",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Mohamed Kanno",
+     "name_ar": "محمد كنو",
+     "display_name": "محمد كنو",
+     "name_ar_status": "common_usage",
+     "id": 60270
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 28,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1994-09-22",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Salem Al-Dawsari",
+     "name_ar": "سالم الدوسري",
+     "display_name": "سالم الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60267
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 29,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1991-08-19",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Saïmon Bouabré",
+     "name_ar": null,
+     "display_name": "Saïmon Bouabré",
+     "name_ar_status": null,
+     "id": 60275
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 70,
+    "nationality_code": "FR",
+    "nationality_ar": "فرنسا",
+    "date_of_birth": "2006-06-01",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Nawaf Al-Habshi",
+     "name_ar": null,
+     "display_name": "Nawaf Al-Habshi",
+     "name_ar_status": null,
+     "id": 60274
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 77,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1998-06-23",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Abdullah Safoud Alemzi",
+     "name_ar": null,
+     "display_name": "Abdullah Safoud Alemzi",
+     "name_ar_status": null,
+     "id": 60272
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 93,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2003-01-19",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Suhayb Alzaid",
+     "name_ar": null,
+     "display_name": "Suhayb Alzaid",
+     "name_ar_status": null,
+     "id": 60273
+    },
+    "position_en": "Midfielder",
+    "position_ar": "لاعب وسط",
+    "shirt_number": 96,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2004-08-12",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 7,
+    "nationality_code": "BR",
+    "nationality_ar": "البرازيل",
+    "date_of_birth": "2001-06-18",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 11,
+    "nationality_code": "GB-ENG",
+    "nationality_ar": "إنجلترا",
+    "date_of_birth": "1995-12-30",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 27,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "1994-10-17",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Crysencio Summerville",
+     "name_ar": null,
+     "display_name": "Crysencio Summerville",
+     "name_ar_status": null,
+     "id": 60279
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 38,
+    "nationality_code": "NL",
+    "nationality_ar": "هولندا",
+    "date_of_birth": "2001-10-30",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Abdulaziz Jurmush",
+     "name_ar": null,
+     "display_name": "Abdulaziz Jurmush",
+     "name_ar_status": null,
+     "id": 60285
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 41,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2006-05-16",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Louay Labidi",
+     "name_ar": null,
+     "display_name": "Louay Labidi",
+     "name_ar_status": null,
+     "id": 60286
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 42,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2007-08-06",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Turki Al Ghamil",
+     "name_ar": null,
+     "display_name": "Turki Al Ghamil",
+     "name_ar_status": null,
+     "id": 60281
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 66,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2005-02-02",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Sabri Abdu Dahal",
+     "name_ar": null,
+     "display_name": "Sabri Abdu Dahal",
+     "name_ar_status": null,
+     "id": 60282
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 72,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2008-02-29",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Kader Meïté",
+     "name_ar": null,
+     "display_name": "Kader Meïté",
+     "name_ar_status": null,
+     "id": 60283
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 75,
+    "nationality_code": "CI",
+    "nationality_ar": "ساحل العاج",
+    "date_of_birth": "2007-10-11",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Thari Saeed",
+     "name_ar": null,
+     "display_name": "Thari Saeed",
+     "name_ar_status": null,
+     "id": 60284
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 94,
+    "nationality_code": null,
+    "nationality_ar": null,
+    "date_of_birth": "2008-06-25",
+    "height": null,
+    "weight": null
+   }
+  ]
+ }
+}

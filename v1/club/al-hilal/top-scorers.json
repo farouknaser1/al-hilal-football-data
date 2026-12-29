@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:07Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /leagues/{id}/topscorers"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "kind": "top_scorers",
+  "competition": {
+   "id": 87,
+   "name_en": "Saudi Pro League",
+   "name_ar": "دوري روشن السعودي",
+   "display_name": "دوري روشن السعودي",
+   "provider_name": "Saudi Arabian League",
+   "slug": "saudi-pro-league"
+  },
+  "season_from": "2026-08-13",
+  "count": 7,
+  "rows": [
+   {
+    "rank": 4,
+    "player": {
+     "name_en": "O. Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 11,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 9,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 7,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 5,
+    "penalties": 4,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "C. Summerville",
+     "name_ar": null,
+     "display_name": "C. Summerville",
+     "name_ar_status": null,
+     "id": 60279
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "T. Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   }
+  ]
+ }
+}

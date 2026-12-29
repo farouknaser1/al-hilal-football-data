@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "ClubData": {
+      "additionalProperties": false,
+      "properties": {
+        "team": {
+          "$ref": "#/$defs/Team"
+        },
+        "country": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "city": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stadium": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coach": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Person"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "founded_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Founded Year"
+        },
+        "competitions": {
+          "items": {
+            "$ref": "#/$defs/Competition"
+          },
+          "title": "Competitions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "team",
+        "country",
+        "city",
+        "stadium",
+        "coach",
+        "founded_year",
+        "competitions"
+      ],
+      "title": "ClubData",
+      "type": "object"
+    },
+    "Competition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "provider_name": {
+          "title": "Provider Name",
+          "type": "string"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slug"
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "display_name",
+        "provider_name",
+        "slug"
+      ],
+      "title": "Competition",
+      "type": "object"
+    },
+    "Localized": {
+      "additionalProperties": false,
+      "properties": {
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name_en",
+        "name_ar",
+        "display_name"
+      ],
+      "title": "Localized",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "name_ar_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "verified",
+                "common_usage"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar Status"
+        }
+      },
+      "required": [
+        "name_en",
+        "name_ar",
+        "display_name",
+        "name_ar_status"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "Team": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "short_name_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Short Name En"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slug"
+        },
+        "logo_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Logo Path"
+        },
+        "is_al_hilal": {
+          "title": "Is Al Hilal",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "display_name",
+        "short_name_en",
+        "slug",
+        "logo_path",
+        "is_al_hilal"
+      ],
+      "title": "Team",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ClubData"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "club (v1)",
+  "type": "object"
+}

@@ -1,0 +1,798 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "ClubPerspective": {
+      "additionalProperties": false,
+      "properties": {
+        "side": {
+          "enum": [
+            "home",
+            "away"
+          ],
+          "title": "Side",
+          "type": "string"
+        },
+        "side_ar": {
+          "title": "Side Ar",
+          "type": "string"
+        },
+        "outcome": {
+          "anyOf": [
+            {
+              "enum": [
+                "win",
+                "draw",
+                "loss"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Outcome"
+        },
+        "outcome_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Outcome Ar"
+        }
+      },
+      "required": [
+        "side",
+        "side_ar",
+        "outcome",
+        "outcome_ar"
+      ],
+      "title": "ClubPerspective",
+      "type": "object"
+    },
+    "Competition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "provider_name": {
+          "title": "Provider Name",
+          "type": "string"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slug"
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "display_name",
+        "provider_name",
+        "slug"
+      ],
+      "title": "Competition",
+      "type": "object"
+    },
+    "Localized": {
+      "additionalProperties": false,
+      "properties": {
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name_en",
+        "name_ar",
+        "display_name"
+      ],
+      "title": "Localized",
+      "type": "object"
+    },
+    "Match": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "integer"
+        },
+        "competition": {
+          "$ref": "#/$defs/Competition"
+        },
+        "season": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Season"
+        },
+        "stage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kickoff_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Kickoff Utc"
+        },
+        "match_date": {
+          "format": "date",
+          "title": "Match Date",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/Status"
+        },
+        "home": {
+          "$ref": "#/$defs/Team"
+        },
+        "away": {
+          "$ref": "#/$defs/Team"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScorePair"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "half_time_score": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScorePair"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "penalty_score": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScorePair"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "winner": {
+          "anyOf": [
+            {
+              "enum": [
+                "home",
+                "away",
+                "draw"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Winner"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Venue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "al_hilal": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ClubPerspective"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "detail_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Detail Path"
+        }
+      },
+      "required": [
+        "id",
+        "competition",
+        "season",
+        "stage",
+        "kickoff_utc",
+        "match_date",
+        "status",
+        "home",
+        "away",
+        "score",
+        "half_time_score",
+        "penalty_score",
+        "winner",
+        "venue",
+        "al_hilal",
+        "detail_path"
+      ],
+      "title": "Match",
+      "type": "object"
+    },
+    "MatchDetail": {
+      "additionalProperties": false,
+      "properties": {
+        "match": {
+          "$ref": "#/$defs/Match"
+        },
+        "home_coach": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Person"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "away_coach": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Person"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kickoff_basis": {
+          "anyOf": [
+            {
+              "enum": [
+                "provider_utc",
+                "converted_from_cet"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Kickoff Basis"
+        },
+        "resources": {
+          "$ref": "#/$defs/MatchResources"
+        }
+      },
+      "required": [
+        "match",
+        "home_coach",
+        "away_coach",
+        "kickoff_basis",
+        "resources"
+      ],
+      "title": "MatchDetail",
+      "type": "object"
+    },
+    "MatchResource": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "status"
+      ],
+      "title": "MatchResource",
+      "type": "object"
+    },
+    "MatchResources": {
+      "additionalProperties": false,
+      "properties": {
+        "events": {
+          "$ref": "#/$defs/MatchResource"
+        },
+        "lineups": {
+          "$ref": "#/$defs/MatchResource"
+        },
+        "statistics": {
+          "$ref": "#/$defs/MatchResource"
+        }
+      },
+      "required": [
+        "events",
+        "lineups",
+        "statistics"
+      ],
+      "title": "MatchResources",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "name_ar_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "verified",
+                "common_usage"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar Status"
+        }
+      },
+      "required": [
+        "name_en",
+        "name_ar",
+        "display_name",
+        "name_ar_status"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "ScorePair": {
+      "additionalProperties": false,
+      "properties": {
+        "home": {
+          "title": "Home",
+          "type": "integer"
+        },
+        "away": {
+          "title": "Away",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "home",
+        "away"
+      ],
+      "title": "ScorePair",
+      "type": "object"
+    },
+    "Status": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "SCHEDULED",
+            "LIVE",
+            "HT",
+            "FT",
+            "AET",
+            "PENS",
+            "POSTPONED",
+            "CANCELLED",
+            "SUSPENDED",
+            "UNVERIFIED"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "minute": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Minute"
+        },
+        "is_live": {
+          "title": "Is Live",
+          "type": "boolean"
+        },
+        "is_finished": {
+          "title": "Is Finished",
+          "type": "boolean"
+        },
+        "live_valid_until": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Live Valid Until"
+        }
+      },
+      "required": [
+        "code",
+        "name_en",
+        "name_ar",
+        "minute",
+        "is_live",
+        "is_finished",
+        "live_valid_until"
+      ],
+      "title": "Status",
+      "type": "object"
+    },
+    "Team": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Id"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Name Ar"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "short_name_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Short Name En"
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Slug"
+        },
+        "logo_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Logo Path"
+        },
+        "is_al_hilal": {
+          "title": "Is Al Hilal",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name_en",
+        "name_ar",
+        "display_name",
+        "short_name_en",
+        "slug",
+        "logo_path",
+        "is_al_hilal"
+      ],
+      "title": "Team",
+      "type": "object"
+    },
+    "Venue": {
+      "additionalProperties": false,
+      "properties": {
+        "stadium": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "city": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Localized"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "basis": {
+          "const": "home_club_stadium",
+          "title": "Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "stadium",
+        "city",
+        "basis"
+      ],
+      "title": "Venue",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MatchDetail"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "match (v1)",
+  "type": "object"
+}

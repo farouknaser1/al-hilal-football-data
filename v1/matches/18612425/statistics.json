@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": null,
+ "source": "SportAPI.ai",
+ "source_endpoints": [],
+ "source_updated_at": null,
+ "season": null,
+ "locale": "ar",
+ "availability": {
+  "status": "unavailable",
+  "is_stale": false,
+  "reason": "match_not_played"
+ },
+ "data": null
+}

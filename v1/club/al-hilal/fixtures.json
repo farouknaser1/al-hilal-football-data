@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:04Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /teams/slug/{slug}",
+  "GET /teams/{id}"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "count": 5,
+  "matches": [
+   {
+    "id": 19602292,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-01T16:30:00Z",
+    "match_date": "2027-01-01",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Awwal Park",
+      "name_ar": "الأول بارك",
+      "display_name": "الأول بارك"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/19602292.json"
+   },
+   {
+    "id": 19794312,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-08T13:35:00Z",
+    "match_date": "2027-01-08",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al Majma'ah Sports City",
+      "name_ar": null,
+      "display_name": "Al Majma'ah Sports City"
+     },
+     "city": {
+      "name_en": "Harmah",
+      "name_ar": null,
+      "display_name": "Harmah"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/19794312.json"
+   },
+   {
+    "id": 19997602,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-16T16:30:00Z",
+    "match_date": "2027-01-16",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/19997602.json"
+   },
+   {
+    "id": 20146828,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-22T17:00:00Z",
+    "match_date": "2027-01-22",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": {
+     "stadium": {
+      "name_en": "King Abdullah Sports City",
+      "name_ar": "مدينة الملك عبدالله الرياضية",
+      "display_name": "مدينة الملك عبدالله الرياضية"
+     },
+     "city": {
+      "name_en": "Jeddah",
+      "name_ar": "جدة",
+      "display_name": "جدة"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/20146828.json"
+   },
+   {
+    "id": 20258673,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-28T15:15:00Z",
+    "match_date": "2027-01-28",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/20258673.json"
+   }
+  ]
+ }
+}

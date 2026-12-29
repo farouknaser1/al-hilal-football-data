@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:04Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /leagues/{id}"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "competition": {
+   "id": 87,
+   "name_en": "Saudi Pro League",
+   "name_ar": "دوري روشن السعودي",
+   "display_name": "دوري روشن السعودي",
+   "provider_name": "Saudi Arabian League",
+   "slug": "saudi-pro-league"
+  },
+  "country": {
+   "name_en": "Saudi Arabia",
+   "name_ar": "المملكة العربية السعودية",
+   "display_name": "المملكة العربية السعودية"
+  },
+  "format": "league",
+  "team_count": 18,
+  "teams": [
+   {
+    "id": 1339646,
+    "name_en": "Abha",
+    "name_ar": "أبها",
+    "display_name": "أبها",
+    "short_name_en": "Abha",
+    "slug": "abha",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24670,
+    "name_en": "Al Ahli",
+    "name_ar": "الأهلي",
+    "display_name": "الأهلي",
+    "short_name_en": "Ahli",
+    "slug": "al-ahli",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 1339195,
+    "name_en": "Al Diriyah",
+    "name_ar": "الدرعية",
+    "display_name": "الدرعية",
+    "short_name_en": "Diriyah",
+    "slug": "al-diriyah",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24714,
+    "name_en": "Al Ettifaq",
+    "name_ar": "الاتفاق",
+    "display_name": "الاتفاق",
+    "short_name_en": "Ettifaq",
+    "slug": "al-ettifaq",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 2368223,
+    "name_en": "Al Faisaly",
+    "name_ar": "الفيصلي",
+    "display_name": "الفيصلي",
+    "short_name_en": "Faisaly",
+    "slug": "al-faisaly",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24713,
+    "name_en": "Al Fateh",
+    "name_ar": "الفتح",
+    "display_name": "الفتح",
+    "short_name_en": "Fateh",
+    "slug": "al-fateh",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24673,
+    "name_en": "Al Fayha",
+    "name_ar": "الفيحاء",
+    "display_name": "الفيحاء",
+    "short_name_en": "Fayha",
+    "slug": "al-fayha",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24589,
+    "name_en": "Al Hazem",
+    "name_ar": "الحزم",
+    "display_name": "الحزم",
+    "short_name_en": "Hazem",
+    "slug": "al-hazem",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   {
+    "id": 24588,
+    "name_en": "Al Ittihad",
+    "name_ar": "الاتحاد",
+    "display_name": "الاتحاد",
+    "short_name_en": "Ittihad",
+    "slug": "al-ittihad",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24587,
+    "name_en": "Al Khaleej",
+    "name_ar": "الخليج",
+    "display_name": "الخليج",
+    "short_name_en": "Khaleej",
+    "slug": "al-khaleej",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24586,
+    "name_en": "Al Kholood",
+    "name_ar": "الخلود",
+    "display_name": "الخلود",
+    "short_name_en": "Al Kholood",
+    "slug": "al-kholood",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24590,
+    "name_en": "Al Nassr",
+    "name_ar": "النصر",
+    "display_name": "النصر",
+    "short_name_en": "Nassr",
+    "slug": "al-nassr",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24715,
+    "name_en": "Al Qadsiah",
+    "name_ar": "القادسية",
+    "display_name": "القادسية",
+    "short_name_en": "Qadsiah",
+    "slug": "al-qadsiah",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24716,
+    "name_en": "Al Riyadh",
+    "name_ar": "الرياض",
+    "display_name": "الرياض",
+    "short_name_en": "Riyadh",
+    "slug": "al-riyadh",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24717,
+    "name_en": "Al Shabab",
+    "name_ar": "الشباب",
+    "display_name": "الشباب",
+    "short_name_en": "Shabab",
+    "slug": "al-shabab",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24675,
+    "name_en": "Al Taawoun",
+    "name_ar": "التعاون",
+    "display_name": "التعاون",
+    "short_name_en": "Taawoun",
+    "slug": "al-taawoun",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   {
+    "id": 24672,
+    "name_en": "NEOM",
+    "name_ar": "نيوم",
+    "display_name": "نيوم",
+    "short_name_en": "NEOM",
+    "slug": "neom",
+    "logo_path": null,
+    "is_al_hilal": false
+   }
+  ]
+ }
+}

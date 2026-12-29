@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:03Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /teams/{id}"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "team": {
+   "id": 24674,
+   "name_en": "Al Hilal",
+   "name_ar": "الهلال",
+   "display_name": "الهلال",
+   "short_name_en": "Hilal",
+   "slug": "al-hilal",
+   "logo_path": "assets/teams/24674.png",
+   "is_al_hilal": true
+  },
+  "country": {
+   "name_en": "Saudi Arabia",
+   "name_ar": "المملكة العربية السعودية",
+   "display_name": "المملكة العربية السعودية"
+  },
+  "city": {
+   "name_en": "Riyadh",
+   "name_ar": "الرياض",
+   "display_name": "الرياض"
+  },
+  "stadium": {
+   "name_en": "Kingdom Arena",
+   "name_ar": "المملكة أرينا",
+   "display_name": "المملكة أرينا"
+  },
+  "coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "founded_year": 1957,
+  "competitions": [
+   {
+    "id": 87,
+    "name_en": "Saudi Pro League",
+    "name_ar": "دوري روشن السعودي",
+    "display_name": "دوري روشن السعودي",
+    "provider_name": "Saudi Arabian League",
+    "slug": "saudi-pro-league"
+   },
+   {
+    "id": 68084,
+    "name_en": "AFC Champions League Elite",
+    "name_ar": "دوري أبطال آسيا للنخبة",
+    "display_name": "دوري أبطال آسيا للنخبة",
+    "provider_name": "AFC Champions League Elite",
+    "slug": null
+   },
+   {
+    "id": 42234,
+    "name_en": "Friendly",
+    "name_ar": "مباراة ودية",
+    "display_name": "مباراة ودية",
+    "provider_name": "Friendly",
+    "slug": null
+   }
+  ]
+ }
+}

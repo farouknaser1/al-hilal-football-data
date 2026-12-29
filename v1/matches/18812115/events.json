@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:09Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "match_id": 18812115,
+  "count": 11,
+  "events": [
+   {
+    "id": 24727613,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 24,
+    "stoppage_minute": null,
+    "minute_label": "24'",
+    "player": {
+     "name_en": "M. Borrell",
+     "name_ar": null,
+     "display_name": "M. Borrell",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 24727665,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 46,
+    "stoppage_minute": null,
+    "minute_label": "46'",
+    "player": {
+     "name_en": "Faisal Al Subiani",
+     "name_ar": null,
+     "display_name": "Faisal Al Subiani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "M. Borrell",
+     "name_ar": null,
+     "display_name": "M. Borrell",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 24727663,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 59,
+    "stoppage_minute": null,
+    "minute_label": "59'",
+    "player": {
+     "name_en": "C. Summerville",
+     "name_ar": null,
+     "display_name": "C. Summerville",
+     "name_ar_status": null,
+     "id": 60279
+    },
+    "player_out": {
+     "name_en": "Salem Al Dawsari",
+     "name_ar": "سالم الدوسري",
+     "display_name": "سالم الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60267
+    },
+    "detail": null
+   },
+   {
+    "id": 24727661,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 69,
+    "stoppage_minute": null,
+    "minute_label": "69'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": {
+     "name_en": "Hassan Al Tambakti",
+     "name_ar": "حسان تمبكتي",
+     "display_name": "حسان تمبكتي",
+     "name_ar_status": "common_usage",
+     "id": 60258
+    },
+    "detail": null
+   },
+   {
+    "id": 24727614,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "Faisal Al Subiani",
+     "name_ar": null,
+     "display_name": "Faisal Al Subiani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 24727664,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 72,
+    "stoppage_minute": null,
+    "minute_label": "72'",
+    "player": {
+     "name_en": "Feras Al Ghamdi",
+     "name_ar": null,
+     "display_name": "Feras Al Ghamdi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Abdullah Al Fahad",
+     "name_ar": null,
+     "display_name": "Abdullah Al Fahad",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 24727666,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 80,
+    "stoppage_minute": null,
+    "minute_label": "80'",
+    "player": {
+     "name_en": "Abdulkarim Darisi",
+     "name_ar": null,
+     "display_name": "Abdulkarim Darisi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "A. Gory",
+     "name_ar": null,
+     "display_name": "A. Gory",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 24727662,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 86,
+    "stoppage_minute": null,
+    "minute_label": "86'",
+    "player": {
+     "name_en": "Mohamed Kanno",
+     "name_ar": "محمد كنو",
+     "display_name": "محمد كنو",
+     "name_ar_status": "common_usage",
+     "id": 60270
+    },
+    "player_out": {
+     "name_en": "Nasser Al Dawsari",
+     "name_ar": "ناصر الدوسري",
+     "display_name": "ناصر الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60271
+    },
+    "detail": null
+   },
+   {
+    "id": 24727612,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 88,
+    "stoppage_minute": null,
+    "minute_label": "88'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 25274136,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 88,
+    "stoppage_minute": null,
+    "minute_label": "88'",
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 24727667,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 89,
+    "stoppage_minute": null,
+    "minute_label": "89'",
+    "player": {
+     "name_en": "Amar Al Yuhaybi",
+     "name_ar": null,
+     "display_name": "Amar Al Yuhaybi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "M. Batshuayi",
+     "name_ar": null,
+     "display_name": "M. Batshuayi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   }
+  ]
+ }
+}

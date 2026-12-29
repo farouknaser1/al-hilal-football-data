@@ -1,0 +1,2649 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:04Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /teams/slug/{slug}",
+  "GET /teams/{id}"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "count": 44,
+  "matches": [
+   {
+    "id": 13596974,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-21T14:45:00Z",
+    "match_date": "2026-12-21",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 4
+    },
+    "half_time_score": {
+     "home": 0,
+     "away": 3
+    },
+    "penalty_score": null,
+    "winner": "away",
+    "venue": {
+     "stadium": {
+      "name_en": "Prince Faisal bin Fahd Sports City Stadium",
+      "name_ar": "ملعب مدينة الأمير فيصل بن فهد الرياضية",
+      "display_name": "ملعب مدينة الأمير فيصل بن فهد الرياضية"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/13596974.json"
+   },
+   {
+    "id": 18812115,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-17T16:00:00Z",
+    "match_date": "2026-12-17",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    },
+    "half_time_score": {
+     "home": 0,
+     "away": 0
+    },
+    "penalty_score": null,
+    "winner": "home",
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18812115.json"
+   },
+   {
+    "id": 18597910,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-12-11",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/18597910.json"
+   },
+   {
+    "id": 18612534,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": "afc-champions-league-elite"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-12-07",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": null,
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18612534.json"
+   },
+   {
+    "id": 18399088,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-12-03",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 3,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18399088.json"
+   },
+   {
+    "id": 15914796,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-11-28",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 3
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/15914796.json"
+   },
+   {
+    "id": 18612507,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": "afc-champions-league-elite"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-11-23",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 4968785,
+     "name_en": "Neftchi Fergana",
+     "name_ar": null,
+     "display_name": "Neftchi Fergana",
+     "short_name_en": null,
+     "slug": "neftchi-fergana",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/18612507.json"
+   },
+   {
+    "id": 18612504,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": "afc-champions-league-elite"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-11-03",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1337951,
+     "name_en": "Shabab Al Ahli",
+     "name_ar": "شباب الأهلي",
+     "display_name": "شباب الأهلي",
+     "short_name_en": null,
+     "slug": "shabab-al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18612504.json"
+   },
+   {
+    "id": 15329193,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-31",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/15329193.json"
+   },
+   {
+    "id": 18612488,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": "afc-champions-league-elite"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-27",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 4968787,
+     "name_en": "Al-Shamal",
+     "name_ar": "الشمال",
+     "display_name": "الشمال",
+     "short_name_en": null,
+     "slug": "al-shamal",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 3,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "loss",
+     "outcome_ar": "خسارة"
+    },
+    "detail_path": "matches/18612488.json"
+   },
+   {
+    "id": 14511114,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-23",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 2,
+     "away": 3
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/14511114.json"
+   },
+   {
+    "id": 13715793,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-19",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/13715793.json"
+   },
+   {
+    "id": 18612471,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-13",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18612471.json"
+   },
+   {
+    "id": 12518430,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-10-10",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 3,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/12518430.json"
+   },
+   {
+    "id": 18612456,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-09-15",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 2367372,
+     "name_en": "Al Gharafa",
+     "name_ar": "الغرافة",
+     "display_name": "الغرافة",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18612456.json"
+   },
+   {
+    "id": 11616834,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-09-12",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 6
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/11616834.json"
+   },
+   {
+    "id": 10745299,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-09-07",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 0,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "loss",
+     "outcome_ar": "خسارة"
+    },
+    "detail_path": "matches/10745299.json"
+   },
+   {
+    "id": 10503821,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-09-04",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/10503821.json"
+   },
+   {
+    "id": 10266599,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-09-01",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 3,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/10266599.json"
+   },
+   {
+    "id": 9653279,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-08-28",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 5
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/9653279.json"
+   },
+   {
+    "id": 9075041,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-08-20",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 3
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/9075041.json"
+   },
+   {
+    "id": 9074071,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-08-14",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 4,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/9074071.json"
+   },
+   {
+    "id": 8713190,
+    "competition": {
+     "id": 42234,
+     "name_en": "Friendly",
+     "name_ar": "مباراة ودية",
+     "display_name": "مباراة ودية",
+     "provider_name": "Friendly",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-07-24",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 49932,
+     "name_en": "Mamelodi Sundowns",
+     "name_ar": "ماميلودي صنداونز",
+     "display_name": "ماميلودي صنداونز",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/8713190.json"
+   },
+   {
+    "id": 7843304,
+    "competition": {
+     "id": 42234,
+     "name_en": "Friendly",
+     "name_ar": "مباراة ودية",
+     "display_name": "مباراة ودية",
+     "provider_name": "Friendly",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-07-19",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1252140,
+     "name_en": "Sturm Graz II",
+     "name_ar": null,
+     "display_name": "Sturm Graz II",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/7843304.json"
+   },
+   {
+    "id": 3666461,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-05-21",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/3666461.json"
+   },
+   {
+    "id": 2977394,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-05-16",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/2977394.json"
+   },
+   {
+    "id": 2330930,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-05-12",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/2330930.json"
+   },
+   {
+    "id": 1771779,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-05-05",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1771779.json"
+   },
+   {
+    "id": 1968296,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-05-02",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 3
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1968296.json"
+   },
+   {
+    "id": 1967880,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-04-28",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24671,
+     "name_en": "Damac",
+     "name_ar": "ضمك",
+     "display_name": "ضمك",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1967880.json"
+   },
+   {
+    "id": 18612433,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-04-13",
+    "status": {
+     "code": "PENS",
+     "name_en": "After penalties",
+     "name_ar": "انتهت بركلات الترجيح",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 3,
+     "away": 3
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": null,
+     "outcome_ar": null
+    },
+    "detail_path": "matches/18612433.json"
+   },
+   {
+    "id": 1602107,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-04-08",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 6,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1602107.json"
+   },
+   {
+    "id": 1508772,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-04-04",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/1508772.json"
+   },
+   {
+    "id": 1835102,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-03-14",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1835102.json"
+   },
+   {
+    "id": 1833839,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-03-06",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24591,
+     "name_en": "Al Najma",
+     "name_ar": "النجمة",
+     "display_name": "النجمة",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 4,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1833839.json"
+   },
+   {
+    "id": 1832884,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-27",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 3,
+     "away": 5
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1832884.json"
+   },
+   {
+    "id": 1832743,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-24",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/1832743.json"
+   },
+   {
+    "id": 1832220,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-21",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/1832220.json"
+   },
+   {
+    "id": 18612410,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-16",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 1250352,
+     "name_en": "Al Wahda",
+     "name_ar": "الوحدة",
+     "display_name": "الوحدة",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/18612410.json"
+   },
+   {
+    "id": 1831062,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-13",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 2,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1831062.json"
+   },
+   {
+    "id": 18612399,
+    "competition": {
+     "id": 68084,
+     "name_en": "AFC Champions League Elite",
+     "name_ar": "دوري أبطال آسيا للنخبة",
+     "display_name": "دوري أبطال آسيا للنخبة",
+     "provider_name": "AFC Champions League Elite",
+     "slug": null
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-09",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1337951,
+     "name_en": "Shabab Al Ahli",
+     "name_ar": "شباب الأهلي",
+     "display_name": "شباب الأهلي",
+     "short_name_en": null,
+     "slug": "shabab-al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/18612399.json"
+   },
+   {
+    "id": 1830166,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-05",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24712,
+     "name_en": "Al Okhdood",
+     "name_ar": "الأخدود",
+     "display_name": "الأخدود",
+     "short_name_en": null,
+     "slug": null,
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 6
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/1830166.json"
+   },
+   {
+    "id": 1830046,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-02-02",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "away": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 0,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "home",
+     "side_ar": "على أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/1830046.json"
+   },
+   {
+    "id": 1829563,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": null,
+    "stage": null,
+    "kickoff_utc": null,
+    "match_date": "2026-01-29",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/1829563.json"
+   }
+  ]
+ }
+}

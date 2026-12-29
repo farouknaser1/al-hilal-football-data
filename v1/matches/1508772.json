@@ -1,0 +1,93 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": null,
+ "source": "SportAPI.ai",
+ "source_endpoints": [],
+ "source_updated_at": null,
+ "season": null,
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "match": {
+   "id": 1508772,
+   "competition": {
+    "id": 87,
+    "name_en": "Saudi Pro League",
+    "name_ar": "دوري روشن السعودي",
+    "display_name": "دوري روشن السعودي",
+    "provider_name": "Saudi Arabian League",
+    "slug": "saudi-pro-league"
+   },
+   "season": null,
+   "stage": null,
+   "kickoff_utc": null,
+   "match_date": "2026-04-04",
+   "status": {
+    "code": "FT",
+    "name_en": "Full-time",
+    "name_ar": "انتهت",
+    "minute": null,
+    "is_live": false,
+    "is_finished": true,
+    "live_valid_until": null
+   },
+   "home": {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   "away": {
+    "id": 24675,
+    "name_en": "Al Taawoun",
+    "name_ar": "التعاون",
+    "display_name": "التعاون",
+    "short_name_en": "Taawoun",
+    "slug": "al-taawoun",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "half_time_score": null,
+   "penalty_score": null,
+   "winner": "draw",
+   "venue": null,
+   "al_hilal": {
+    "side": "home",
+    "side_ar": "على أرضه",
+    "outcome": "draw",
+    "outcome_ar": "تعادل"
+   },
+   "detail_path": "matches/1508772.json"
+  },
+  "home_coach": null,
+  "away_coach": null,
+  "kickoff_basis": null,
+  "resources": {
+   "events": {
+    "path": "matches/1508772/events.json",
+    "status": "not_collected"
+   },
+   "lineups": {
+    "path": "matches/1508772/lineups.json",
+    "status": "not_collected"
+   },
+   "statistics": {
+    "path": "matches/1508772/statistics.json",
+    "status": "not_collected"
+   }
+  }
+ }
+}

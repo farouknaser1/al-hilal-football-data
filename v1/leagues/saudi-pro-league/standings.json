@@ -1,0 +1,2300 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:03Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /standings/{league}"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "competition": {
+   "id": 87,
+   "name_en": "Saudi Pro League",
+   "name_ar": "دوري روشن السعودي",
+   "display_name": "دوري روشن السعودي",
+   "provider_name": "Saudi Arabian League",
+   "slug": "saudi-pro-league"
+  },
+  "season": "2026/27",
+  "stage": null,
+  "table": [
+   {
+    "position": 1,
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "played": 16,
+    "won": 14,
+    "drawn": 1,
+    "lost": 1,
+    "goals_for": 45,
+    "goals_against": 12,
+    "goal_difference": 33,
+    "points": 43,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 1,
+      "away_score": 3
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 3,
+      "away_score": 0
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-17",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-21",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 2,
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 13,
+    "drawn": 1,
+    "lost": 2,
+    "goals_for": 37,
+    "goals_against": 17,
+    "goal_difference": 20,
+    "points": 40,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 5,
+      "away_score": 3
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-20",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 0,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 2,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 3,
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 12,
+    "drawn": 1,
+    "lost": 3,
+    "goals_for": 42,
+    "goals_against": 15,
+    "goal_difference": 27,
+    "points": 37,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-23",
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 3
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 0,
+      "away_score": 6
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-15",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 1,
+      "away_score": 6
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 4,
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 11,
+    "drawn": 1,
+    "lost": 4,
+    "goals_for": 40,
+    "goals_against": 24,
+    "goal_difference": 16,
+    "points": 34,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 6,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-20",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-15",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 3,
+      "away_score": 1
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 5,
+    "team": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 9,
+    "drawn": 6,
+    "lost": 1,
+    "goals_for": 31,
+    "goals_against": 18,
+    "goal_difference": 13,
+    "points": 33,
+    "form": [
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-17",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 0,
+      "away_score": 2
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-21",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 4,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 6,
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 6,
+    "lost": 4,
+    "goals_for": 31,
+    "goals_against": 23,
+    "goal_difference": 8,
+    "points": 24,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 6,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 0,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 4,
+      "away_score": 2
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-21",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 4,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 7,
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 7,
+    "drawn": 2,
+    "lost": 7,
+    "goals_for": 21,
+    "goals_against": 18,
+    "goal_difference": 3,
+    "points": 23,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-24",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 1,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 3
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "home_score": 0,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 4,
+      "away_score": 2
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 8,
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "goals_for": 27,
+    "goals_against": 32,
+    "goal_difference": -5,
+    "points": 23,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 5,
+      "away_score": 3
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 3
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-07",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 2
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 9,
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 6,
+    "drawn": 4,
+    "lost": 6,
+    "goals_for": 22,
+    "goals_against": 25,
+    "goal_difference": -3,
+    "points": 22,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-24",
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 0,
+      "away_score": 3
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 1,
+      "away_score": 3
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-15",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 3,
+      "away_score": 1
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 10,
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 5,
+    "drawn": 5,
+    "lost": 6,
+    "goals_for": 18,
+    "goals_against": 20,
+    "goal_difference": -2,
+    "points": 20,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-23",
+      "home_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "away_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "home_score": 1,
+      "away_score": 2
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 3,
+      "away_score": 0
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-18",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 1,
+      "away_score": 5
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 11,
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 7,
+    "lost": 6,
+    "goals_for": 19,
+    "goals_against": 31,
+    "goal_difference": -12,
+    "points": 16,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-23",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "home_score": 4,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 4,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "away_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-18",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 1,
+      "away_score": 5
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 12,
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 6,
+    "lost": 7,
+    "goals_for": 22,
+    "goals_against": 28,
+    "goal_difference": -6,
+    "points": 15,
+    "form": [
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-22",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 4,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-27",
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-05",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 2,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 13,
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 5,
+    "lost": 8,
+    "goals_for": 19,
+    "goals_against": 31,
+    "goal_difference": -12,
+    "points": 14,
+    "form": [
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-10-27",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 0,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 4,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-04",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "away_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-18",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 2,
+      "away_score": 0
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 14,
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 4,
+    "lost": 9,
+    "goals_for": 22,
+    "goals_against": 31,
+    "goal_difference": -9,
+    "points": 13,
+    "form": [
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-22",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "home_score": 2,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Khaleej",
+       "name_ar": "الخليج",
+       "display_name": "الخليج"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 4,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "home_score": 0,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-05",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 2,
+      "away_score": 6
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-15",
+      "home_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 1,
+      "away_score": 6
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 15,
+    "team": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 3,
+    "drawn": 4,
+    "lost": 9,
+    "goals_for": 13,
+    "goals_against": 38,
+    "goal_difference": -25,
+    "points": 13,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-29",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "home_score": 0,
+      "away_score": 6
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "away_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-05",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 2,
+      "away_score": 6
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "home_score": 0,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-17",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 0,
+      "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-21",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 4
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 16,
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 2,
+    "drawn": 6,
+    "lost": 8,
+    "goals_for": 11,
+    "goals_against": 24,
+    "goal_difference": -13,
+    "points": 12,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-24",
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-28",
+      "home_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "away_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-12",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "home_score": 0,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-12-18",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Al Faisaly",
+       "name_ar": "الفيصلي",
+       "display_name": "الفيصلي"
+      },
+      "home_score": 2,
+      "away_score": 0
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 17,
+    "team": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 2,
+    "drawn": 3,
+    "lost": 11,
+    "goals_for": 14,
+    "goals_against": 32,
+    "goal_difference": -18,
+    "points": 9,
+    "form": [
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-22",
+      "home_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 1,
+      "away_score": 3
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-10-31",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "away_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-05",
+      "home_team": {
+       "name_en": "Al Fayha",
+       "name_ar": "الفيحاء",
+       "display_name": "الفيحاء"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 3,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-11",
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-16",
+      "home_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 2
+     }
+    ],
+    "group": null
+   },
+   {
+    "position": 18,
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "played": 16,
+    "won": 0,
+    "drawn": 5,
+    "lost": 11,
+    "goals_for": 9,
+    "goals_against": 24,
+    "goal_difference": -15,
+    "points": 5,
+    "form": [
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-10-30",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-11-26",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Shabab",
+       "name_ar": "الشباب",
+       "display_name": "الشباب"
+      },
+      "home_score": 0,
+      "away_score": 1
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-03",
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 2,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-07",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "home_score": 1,
+      "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2026-12-10",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "home_score": 0,
+      "away_score": 0
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2026-12-17",
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 1,
+      "away_score": 0
+     }
+    ],
+    "group": null
+   }
+  ],
+  "groups": []
+ }
+}

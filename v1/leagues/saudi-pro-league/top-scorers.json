@@ -1,0 +1,2732 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:07Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /leagues/{id}/topscorers"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "kind": "top_scorers",
+  "competition": {
+   "id": 87,
+   "name_en": "Saudi Pro League",
+   "name_ar": "دوري روشن السعودي",
+   "display_name": "دوري روشن السعودي",
+   "provider_name": "Saudi Arabian League",
+   "slug": "saudi-pro-league"
+  },
+  "season_from": "2026-08-13",
+  "count": 100,
+  "rows": [
+   {
+    "rank": 1,
+    "player": {
+     "name_en": "I. Toney",
+     "name_ar": null,
+     "display_name": "I. Toney",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 19,
+    "penalties": 11,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 2,
+    "player": {
+     "name_en": "Y. En-Nesyri",
+     "name_ar": null,
+     "display_name": "Y. En-Nesyri",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 13,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 3,
+    "player": {
+     "name_en": "Cristiano Ronaldo",
+     "name_ar": null,
+     "display_name": "Cristiano Ronaldo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 12,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 4,
+    "player": {
+     "name_en": "O. Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 11,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 5,
+    "player": {
+     "name_en": "J. Domingues",
+     "name_ar": null,
+     "display_name": "J. Domingues",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 10,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "Alexandre Mendy",
+     "name_ar": null,
+     "display_name": "Alexandre Mendy",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 9,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 9,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "J. Quiñones",
+     "name_ar": null,
+     "display_name": "J. Quiñones",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 9,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "M. Retegui",
+     "name_ar": null,
+     "display_name": "M. Retegui",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 9,
+    "penalties": 2,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 6,
+    "player": {
+     "name_en": "Y. Carrasco",
+     "name_ar": null,
+     "display_name": "Y. Carrasco",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 9,
+    "penalties": 5,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 11,
+    "player": {
+     "name_en": "T. Reijnders",
+     "name_ar": null,
+     "display_name": "T. Reijnders",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 8,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "A. Lacazette",
+     "name_ar": null,
+     "display_name": "A. Lacazette",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 7,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "D. Núñez",
+     "name_ar": null,
+     "display_name": "D. Núñez",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 7,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "G. Ilenikhena",
+     "name_ar": null,
+     "display_name": "G. Ilenikhena",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 7,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "J. King",
+     "name_ar": null,
+     "display_name": "J. King",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 7,
+    "penalties": 2,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "S. Bergwijn",
+     "name_ar": null,
+     "display_name": "S. Bergwijn",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 7,
+    "penalties": 4,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 12,
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 7,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 18,
+    "player": {
+     "name_en": "Iker Kortajarena",
+     "name_ar": null,
+     "display_name": "Iker Kortajarena",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 6,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 18,
+    "player": {
+     "name_en": "Samú Costa",
+     "name_ar": null,
+     "display_name": "Samú Costa",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 6,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 18,
+    "player": {
+     "name_en": "Trincão",
+     "name_ar": null,
+     "display_name": "Trincão",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 6,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "A. Hamdallah",
+     "name_ar": null,
+     "display_name": "A. Hamdallah",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "A. Pululu",
+     "name_ar": null,
+     "display_name": "A. Pululu",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 2,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Ângelo",
+     "name_ar": null,
+     "display_name": "Ângelo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "B. Celina",
+     "name_ar": null,
+     "display_name": "B. Celina",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 3,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Hugo Moura",
+     "name_ar": null,
+     "display_name": "Hugo Moura",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "J. Brownhill",
+     "name_ar": null,
+     "display_name": "J. Brownhill",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "L. Haraslín",
+     "name_ar": null,
+     "display_name": "L. Haraslín",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Lázaro",
+     "name_ar": null,
+     "display_name": "Lázaro",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Mohammed Abu Al Shamat",
+     "name_ar": null,
+     "display_name": "Mohammed Abu Al Shamat",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "R. Martínez",
+     "name_ar": null,
+     "display_name": "R. Martínez",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 5,
+    "penalties": 4,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 21,
+    "player": {
+     "name_en": "S. Benrahma",
+     "name_ar": null,
+     "display_name": "S. Benrahma",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 5,
+    "penalties": 2,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "A. Diakité",
+     "name_ar": null,
+     "display_name": "A. Diakité",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "M. Batna",
+     "name_ar": null,
+     "display_name": "M. Batna",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "Ricardo Mathias",
+     "name_ar": null,
+     "display_name": "Ricardo Mathias",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "T. Bongonda",
+     "name_ar": null,
+     "display_name": "T. Bongonda",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "T. Okou",
+     "name_ar": null,
+     "display_name": "T. Okou",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "A. Bondarenko",
+     "name_ar": null,
+     "display_name": "A. Bondarenko",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "A. Koné",
+     "name_ar": null,
+     "display_name": "A. Koné",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Abdulaziz Al Dhuwayhi",
+     "name_ar": null,
+     "display_name": "Abdulaziz Al Dhuwayhi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Abdullah Al Hamddan",
+     "name_ar": null,
+     "display_name": "Abdullah Al Hamddan",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Álvaro Medrán",
+     "name_ar": null,
+     "display_name": "Álvaro Medrán",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "C. Diandy",
+     "name_ar": null,
+     "display_name": "C. Diandy",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "C. Summerville",
+     "name_ar": null,
+     "display_name": "C. Summerville",
+     "name_ar_status": null,
+     "id": 60279
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "F. Sakala",
+     "name_ar": null,
+     "display_name": "F. Sakala",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Jason",
+     "name_ar": null,
+     "display_name": "Jason",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "João Félix",
+     "name_ar": null,
+     "display_name": "João Félix",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "M. Barrow",
+     "name_ar": null,
+     "display_name": "M. Barrow",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "M. Dembélé",
+     "name_ar": null,
+     "display_name": "M. Dembélé",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 2,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "S. Bendebka",
+     "name_ar": null,
+     "display_name": "S. Bendebka",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "S. Mané",
+     "name_ar": null,
+     "display_name": "S. Mané",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "Trezeguet",
+     "name_ar": null,
+     "display_name": "Trezeguet",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 38,
+    "player": {
+     "name_en": "W. Kanga",
+     "name_ar": null,
+     "display_name": "W. Kanga",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 3,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "A. Boulbina",
+     "name_ar": null,
+     "display_name": "A. Boulbina",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "A. Essomba",
+     "name_ar": null,
+     "display_name": "A. Essomba",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "A. Gory",
+     "name_ar": null,
+     "display_name": "A. Gory",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Abdulelah Al Amri",
+     "name_ar": null,
+     "display_name": "Abdulelah Al Amri",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Abdullah Al Salem",
+     "name_ar": null,
+     "display_name": "Abdullah Al Salem",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Abdullah Khateeb",
+     "name_ar": null,
+     "display_name": "Abdullah Khateeb",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Ali Al Bulayhi",
+     "name_ar": null,
+     "display_name": "Ali Al Bulayhi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Andrei Girotto",
+     "name_ar": null,
+     "display_name": "Andrei Girotto",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "B. Mensah",
+     "name_ar": null,
+     "display_name": "B. Mensah",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Coba da Costa",
+     "name_ar": null,
+     "display_name": "Coba da Costa",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "E. Spertsyan",
+     "name_ar": null,
+     "display_name": "E. Spertsyan",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Faisal Al Abdulwahed",
+     "name_ar": null,
+     "display_name": "Faisal Al Abdulwahed",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24713,
+     "name_en": "Al Fateh",
+     "name_ar": "الفتح",
+     "display_name": "الفتح",
+     "short_name_en": "Fateh",
+     "slug": "al-fateh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Feras Al Brikan",
+     "name_ar": null,
+     "display_name": "Feras Al Brikan",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Galeno",
+     "name_ar": null,
+     "display_name": "Galeno",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "H. Aouar",
+     "name_ar": null,
+     "display_name": "H. Aouar",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "I. Gueye",
+     "name_ar": null,
+     "display_name": "I. Gueye",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "J. Hendry",
+     "name_ar": null,
+     "display_name": "J. Hendry",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Khalid Al Ghannam",
+     "name_ar": null,
+     "display_name": "Khalid Al Ghannam",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Leandro Antunes",
+     "name_ar": null,
+     "display_name": "Leandro Antunes",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24716,
+     "name_en": "Al Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض",
+     "short_name_en": "Riyadh",
+     "slug": "al-riyadh",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "M. Batshuayi",
+     "name_ar": null,
+     "display_name": "M. Batshuayi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Matheus Gonçalves",
+     "name_ar": null,
+     "display_name": "Matheus Gonçalves",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Mohammed Al Qahtani",
+     "name_ar": null,
+     "display_name": "Mohammed Al Qahtani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "N. Bajrami",
+     "name_ar": null,
+     "display_name": "N. Bajrami",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Omar Mascarell",
+     "name_ar": null,
+     "display_name": "Omar Mascarell",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "S. Pinas",
+     "name_ar": null,
+     "display_name": "S. Pinas",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "T. Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "is_al_hilal": true,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Turki Al Ammar",
+     "name_ar": null,
+     "display_name": "Turki Al Ammar",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 55,
+    "player": {
+     "name_en": "Y. El Bahraoui",
+     "name_ar": null,
+     "display_name": "Y. El Bahraoui",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 2,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "A. Bah",
+     "name_ar": null,
+     "display_name": "A. Bah",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "A. El Mahdioui",
+     "name_ar": null,
+     "display_name": "A. El Mahdioui",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "A. Fulgini",
+     "name_ar": null,
+     "display_name": "A. Fulgini",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "A. Sayoud",
+     "name_ar": null,
+     "display_name": "A. Sayoud",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 1,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "A. Seck",
+     "name_ar": null,
+     "display_name": "A. Seck",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Abdulaziz Al Elewai",
+     "name_ar": null,
+     "display_name": "Abdulaziz Al Elewai",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Abdulaziz Al Othman",
+     "name_ar": null,
+     "display_name": "Abdulaziz Al Othman",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Abdulelah Al Malki",
+     "name_ar": null,
+     "display_name": "Abdulelah Al Malki",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Abdullah Matuq",
+     "name_ar": null,
+     "display_name": "Abdullah Matuq",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Abdulrahman Al Dosari",
+     "name_ar": null,
+     "display_name": "Abdulrahman Al Dosari",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Ahmed Al Nakhli",
+     "name_ar": null,
+     "display_name": "Ahmed Al Nakhli",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Ahmed Al Shamrani",
+     "name_ar": null,
+     "display_name": "Ahmed Al Shamrani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Alaa Al Hejji",
+     "name_ar": null,
+     "display_name": "Alaa Al Hejji",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Alfa Semedo",
+     "name_ar": null,
+     "display_name": "Alfa Semedo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "B. Mugisha",
+     "name_ar": null,
+     "display_name": "B. Mugisha",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "Bassam Al Hurayji",
+     "name_ar": null,
+     "display_name": "Bassam Al Hurayji",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "C. Bassogog",
+     "name_ar": null,
+     "display_name": "C. Bassogog",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 83,
+    "player": {
+     "name_en": "C. Bonsu Baah",
+     "name_ar": null,
+     "display_name": "C. Bonsu Baah",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 1,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   }
+  ]
+ }
+}

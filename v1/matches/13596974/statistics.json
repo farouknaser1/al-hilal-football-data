@@ -1,0 +1,148 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-29T22:00:12Z",
+ "updated_at": "2026-12-29T22:00:10Z",
+ "source": "SportAPI.ai",
+ "source_endpoints": [
+  "GET /fixtures/{id}/stats"
+ ],
+ "source_updated_at": null,
+ "season": "2026/27",
+ "locale": "ar",
+ "availability": {
+  "status": "available",
+  "is_stale": false,
+  "reason": null
+ },
+ "data": {
+  "match_id": 13596974,
+  "home": {
+   "team": {
+    "id": 24716,
+    "name_en": "Al Riyadh",
+    "name_ar": "الرياض",
+    "display_name": "الرياض",
+    "short_name_en": "Riyadh",
+    "slug": "al-riyadh",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   "possession": null,
+   "shots": 5,
+   "shots_on_target": 3,
+   "shots_off_target": 2,
+   "fouls": 11,
+   "passes": 302,
+   "pass_accuracy": 76.2,
+   "tackles": 12,
+   "tackle_success": 66.7,
+   "saves": 9,
+   "yellow_cards": 1
+  },
+  "away": {
+   "team": {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   "possession": null,
+   "shots": 30,
+   "shots_on_target": 13,
+   "shots_off_target": 17,
+   "fouls": 11,
+   "passes": 585,
+   "pass_accuracy": 87.0,
+   "tackles": 8,
+   "tackle_success": 62.5,
+   "saves": 0,
+   "yellow_cards": 3
+  },
+  "items": [
+   {
+    "key": "shots",
+    "name_en": "Shots",
+    "name_ar": "التسديدات",
+    "unit": "count",
+    "home": 5.0,
+    "away": 30.0
+   },
+   {
+    "key": "shots_on_target",
+    "name_en": "Shots on target",
+    "name_ar": "التسديدات على المرمى",
+    "unit": "count",
+    "home": 3.0,
+    "away": 13.0
+   },
+   {
+    "key": "shots_off_target",
+    "name_en": "Shots off target",
+    "name_ar": "التسديدات خارج المرمى",
+    "unit": "count",
+    "home": 2.0,
+    "away": 17.0
+   },
+   {
+    "key": "fouls",
+    "name_en": "Fouls",
+    "name_ar": "الأخطاء",
+    "unit": "count",
+    "home": 11.0,
+    "away": 11.0
+   },
+   {
+    "key": "passes",
+    "name_en": "Passes",
+    "name_ar": "التمريرات",
+    "unit": "count",
+    "home": 302.0,
+    "away": 585.0
+   },
+   {
+    "key": "pass_accuracy",
+    "name_en": "Pass accuracy",
+    "name_ar": "دقة التمرير",
+    "unit": "percent",
+    "home": 76.2,
+    "away": 87.0
+   },
+   {
+    "key": "tackles",
+    "name_en": "Tackles",
+    "name_ar": "التدخلات",
+    "unit": "count",
+    "home": 12.0,
+    "away": 8.0
+   },
+   {
+    "key": "tackle_success",
+    "name_en": "Tackle success",
+    "name_ar": "نجاح التدخلات",
+    "unit": "percent",
+    "home": 66.7,
+    "away": 62.5
+   },
+   {
+    "key": "saves",
+    "name_en": "Saves",
+    "name_ar": "التصديات",
+    "unit": "count",
+    "home": 9.0,
+    "away": 0.0
+   },
+   {
+    "key": "yellow_cards",
+    "name_en": "Yellow cards",
+    "name_ar": "البطاقات الصفراء",
+    "unit": "count",
+    "home": 1.0,
+    "away": 3.0
+   }
+  ]
+ }
+}
