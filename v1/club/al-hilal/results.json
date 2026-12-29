@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:17:24Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -132,7 +132,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "score": {
@@ -178,7 +178,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-11T14:50:00Z",
     "match_date": "2026-12-11",
     "status": {
      "code": "FT",
@@ -213,10 +213,25 @@
      "home": 2,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "draw",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Hazem Club Stadium",
+      "name_ar": null,
+      "display_name": "Al-Hazem Club Stadium"
+     },
+     "city": {
+      "name_en": "Ar Rass",
+      "name_ar": null,
+      "display_name": "Ar Rass"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -236,8 +251,12 @@
      "slug": "afc-champions-league-elite"
     },
     "season": null,
-    "stage": null,
-    "kickoff_utc": null,
+    "stage": {
+     "name_en": "League Stage - West Region",
+     "name_ar": null,
+     "display_name": "League Stage - West Region"
+    },
+    "kickoff_utc": "2026-12-07T18:15:00Z",
     "match_date": "2026-12-07",
     "status": {
      "code": "FT",
@@ -263,7 +282,7 @@
      "name_en": "Al Ain",
      "name_ar": "العين",
      "display_name": "العين",
-     "short_name_en": null,
+     "short_name_en": "Al Ain",
      "slug": "al-ain",
      "logo_path": null,
      "is_al_hilal": false
@@ -272,10 +291,25 @@
      "home": 1,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -324,7 +358,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1150,7 +1184,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": {
@@ -2566,7 +2600,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": {

@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "PublicVideo": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "channel_id": {
+          "title": "Channel Id",
+          "type": "string"
+        },
+        "channel_title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Channel Title"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "published_at": {
+          "format": "date-time",
+          "title": "Published At",
+          "type": "string"
+        },
+        "duration_seconds": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Duration Seconds"
+        },
+        "live_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "live",
+                "upcoming"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Live Status"
+        },
+        "live_status_ar": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Live Status Ar"
+        },
+        "scheduled_start_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Scheduled Start At"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "embed_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Embed Url"
+        },
+        "thumbnail_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Thumbnail Url"
+        },
+        "thumbnail_medium_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Thumbnail Medium Url"
+        },
+        "view_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "View Count"
+        },
+        "like_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Like Count"
+        },
+        "comment_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Comment Count"
+        }
+      },
+      "required": [
+        "id",
+        "channel_id",
+        "channel_title",
+        "title",
+        "description",
+        "published_at",
+        "duration_seconds",
+        "live_status",
+        "live_status_ar",
+        "scheduled_start_at",
+        "url",
+        "embed_url",
+        "thumbnail_url",
+        "thumbnail_medium_url",
+        "view_count",
+        "like_count",
+        "comment_count"
+      ],
+      "title": "PublicVideo",
+      "type": "object"
+    },
+    "VideoList": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "videos": {
+          "items": {
+            "$ref": "#/$defs/PublicVideo"
+          },
+          "title": "Videos",
+          "type": "array"
+        }
+      },
+      "required": [
+        "count",
+        "videos"
+      ],
+      "title": "VideoList",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/VideoList"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "video-list (v1)",
+  "type": "object"
+}

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:17:24Z",
+ "updated_at": "2026-12-29T22:17:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /players/{slug}",
@@ -913,12 +913,368 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
-    "season_statistics": null,
-    "career_statistics": null,
-    "recent_matches": [],
-    "next_match": null
+    "profile_status": "available",
+    "profile_updated_at": "2026-12-29T22:17:20Z",
+    "season_statistics": {
+     "appearances": 20,
+     "starts": 20,
+     "minutes": 1692,
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shots_on_target": 0,
+     "passes": 421,
+     "pass_accuracy": 88.1,
+     "chances_created": 0,
+     "tackles": 0,
+     "fouls": 0,
+     "fouls_won": 0,
+     "saves": 45,
+     "yellow_cards": 0,
+     "red_cards": 0
+    },
+    "career_statistics": {
+     "appearances": 65,
+     "starts": 65,
+     "minutes": 5832,
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shots_on_target": 0,
+     "passes": 1427,
+     "pass_accuracy": 83.2,
+     "chances_created": 0,
+     "tackles": 0,
+     "fouls": 0,
+     "fouls_won": null,
+     "saves": 125,
+     "yellow_cards": null,
+     "red_cards": null
+    },
+    "recent_matches": [
+     {
+      "match_id": 13596974,
+      "date": "2026-12-21",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 4,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 72,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 18812115,
+      "date": "2026-12-17",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 18597910,
+      "date": "2026-12-11",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 18399088,
+      "date": "2026-12-03",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 15914796,
+      "date": "2026-11-28",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 0,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 17917176,
+      "date": "2026-11-17",
+      "competition": {
+       "id": null,
+       "name_en": "CAF Africa Cup of Nations Qualifiers",
+       "name_ar": null,
+       "display_name": "CAF Africa Cup of Nations Qualifiers",
+       "provider_name": "CAF Africa Cup of Nations Qualifiers",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Niger",
+       "name_ar": null,
+       "display_name": "Niger"
+      },
+      "away_team": {
+       "name_en": "Morocco",
+       "name_ar": null,
+       "display_name": "Morocco"
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 16857263,
+      "date": "2026-11-13",
+      "competition": {
+       "id": null,
+       "name_en": "CAF Africa Cup of Nations Qualifiers",
+       "name_ar": null,
+       "display_name": "CAF Africa Cup of Nations Qualifiers",
+       "provider_name": "CAF Africa Cup of Nations Qualifiers",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Morocco",
+       "name_ar": null,
+       "display_name": "Morocco"
+      },
+      "away_team": {
+       "name_en": "Niger",
+       "name_ar": null,
+       "display_name": "Niger"
+      },
+      "home_score": 5,
+      "away_score": 1,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 15329193,
+      "date": "2026-10-31",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 14511114,
+      "date": "2026-10-23",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 13715793,
+      "date": "2026-10-19",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     }
+    ],
+    "next_match": {
+     "date": "2027-01-01",
+     "kickoff_utc": "2027-01-01T16:30:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Nassr",
+      "name_ar": "النصر",
+      "display_name": "النصر"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {
@@ -939,12 +1295,368 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
-    "season_statistics": null,
-    "career_statistics": null,
-    "recent_matches": [],
-    "next_match": null
+    "profile_status": "available",
+    "profile_updated_at": "2026-12-29T22:17:21Z",
+    "season_statistics": {
+     "appearances": 16,
+     "starts": 16,
+     "minutes": 1280,
+     "goals": 0,
+     "assists": 4,
+     "shots": 11,
+     "shots_on_target": 3,
+     "passes": 717,
+     "pass_accuracy": 87.6,
+     "chances_created": 0,
+     "tackles": 26,
+     "fouls": 14,
+     "fouls_won": 24,
+     "saves": 0,
+     "yellow_cards": 1,
+     "red_cards": 0
+    },
+    "career_statistics": {
+     "appearances": 50,
+     "starts": 49,
+     "minutes": 4268,
+     "goals": 1,
+     "assists": 6,
+     "shots": 26,
+     "shots_on_target": 7,
+     "passes": 2286,
+     "pass_accuracy": 87.9,
+     "chances_created": 0,
+     "tackles": 128,
+     "fouls": 34,
+     "fouls_won": null,
+     "saves": 0,
+     "yellow_cards": null,
+     "red_cards": null
+    },
+    "recent_matches": [
+     {
+      "match_id": 13596974,
+      "date": "2026-12-21",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 4,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 72,
+      "goals": 0,
+      "assists": 1,
+      "shots": 0
+     },
+     {
+      "match_id": 18812115,
+      "date": "2026-12-17",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1
+     },
+     {
+      "match_id": 18597910,
+      "date": "2026-12-11",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 18399088,
+      "date": "2026-12-03",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 80,
+      "goals": 0,
+      "assists": 0,
+      "shots": 2
+     },
+     {
+      "match_id": 15914796,
+      "date": "2026-11-28",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 0,
+      "goals": 0,
+      "assists": 1,
+      "shots": 2
+     },
+     {
+      "match_id": 15329193,
+      "date": "2026-10-31",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 3
+     },
+     {
+      "match_id": 14511114,
+      "date": "2026-10-23",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 13715793,
+      "date": "2026-10-19",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 1,
+      "shots": 0
+     },
+     {
+      "match_id": 12518430,
+      "date": "2026-10-10",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Ittihad",
+       "name_ar": "الاتحاد",
+       "display_name": "الاتحاد"
+      },
+      "home_score": 3,
+      "away_score": 2,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 11616834,
+      "date": "2026-09-12",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Taawoun",
+       "name_ar": "التعاون",
+       "display_name": "التعاون"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 6,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 54,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     }
+    ],
+    "next_match": {
+     "date": "2027-01-01",
+     "kickoff_utc": "2027-01-01T16:30:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Nassr",
+      "name_ar": "النصر",
+      "display_name": "النصر"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {
@@ -965,12 +1677,368 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
-    "season_statistics": null,
-    "career_statistics": null,
-    "recent_matches": [],
-    "next_match": null
+    "profile_status": "available",
+    "profile_updated_at": "2026-12-29T22:17:21Z",
+    "season_statistics": {
+     "appearances": 20,
+     "starts": 17,
+     "minutes": 1403,
+     "goals": 0,
+     "assists": 1,
+     "shots": 21,
+     "shots_on_target": 4,
+     "passes": 949,
+     "pass_accuracy": 89.1,
+     "chances_created": 0,
+     "tackles": 28,
+     "fouls": 18,
+     "fouls_won": 2,
+     "saves": 0,
+     "yellow_cards": 1,
+     "red_cards": 0
+    },
+    "career_statistics": {
+     "appearances": 50,
+     "starts": 44,
+     "minutes": 3623,
+     "goals": 1,
+     "assists": 3,
+     "shots": 34,
+     "shots_on_target": 7,
+     "passes": 2291,
+     "pass_accuracy": 88.1,
+     "chances_created": 1,
+     "tackles": 83,
+     "fouls": 44,
+     "fouls_won": null,
+     "saves": 0,
+     "yellow_cards": null,
+     "red_cards": null
+    },
+    "recent_matches": [
+     {
+      "match_id": 13596974,
+      "date": "2026-12-21",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Riyadh",
+       "name_ar": "الرياض",
+       "display_name": "الرياض"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 4,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1
+     },
+     {
+      "match_id": 18812115,
+      "date": "2026-12-17",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1
+     },
+     {
+      "match_id": 18597910,
+      "date": "2026-12-11",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Kholood",
+       "name_ar": "الخلود",
+       "display_name": "الخلود"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 5
+     },
+     {
+      "match_id": 18399088,
+      "date": "2026-12-03",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Diriyah",
+       "name_ar": "الدرعية",
+       "display_name": "الدرعية"
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 2
+     },
+     {
+      "match_id": 15914796,
+      "date": "2026-11-28",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Ettifaq",
+       "name_ar": "الاتفاق",
+       "display_name": "الاتفاق"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 0,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1
+     },
+     {
+      "match_id": 17339596,
+      "date": "2026-11-16",
+      "competition": {
+       "id": null,
+       "name_en": "CAF Africa Cup of Nations Qualifiers",
+       "name_ar": null,
+       "display_name": "CAF Africa Cup of Nations Qualifiers",
+       "provider_name": "CAF Africa Cup of Nations Qualifiers",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Sudan",
+       "name_ar": null,
+       "display_name": "Sudan"
+      },
+      "away_team": {
+       "name_en": "Senegal",
+       "name_ar": null,
+       "display_name": "Senegal"
+      },
+      "home_score": 2,
+      "away_score": 4,
+      "status": "FT",
+      "is_starter": false,
+      "minutes_played": 0,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 16857281,
+      "date": "2026-11-12",
+      "competition": {
+       "id": null,
+       "name_en": "CAF Africa Cup of Nations Qualifiers",
+       "name_ar": null,
+       "display_name": "CAF Africa Cup of Nations Qualifiers",
+       "provider_name": "CAF Africa Cup of Nations Qualifiers",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Senegal",
+       "name_ar": null,
+       "display_name": "Senegal"
+      },
+      "away_team": {
+       "name_en": "Sudan",
+       "name_ar": null,
+       "display_name": "Sudan"
+      },
+      "home_score": 4,
+      "away_score": 1,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 15329193,
+      "date": "2026-10-31",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 2
+     },
+     {
+      "match_id": 14511114,
+      "date": "2026-10-23",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Qadsiah",
+       "name_ar": "القادسية",
+       "display_name": "القادسية"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0
+     },
+     {
+      "match_id": 13715793,
+      "date": "2026-10-19",
+      "competition": {
+       "id": null,
+       "name_en": "Saudi Pro League",
+       "name_ar": "دوري روشن السعودي",
+       "display_name": "دوري روشن السعودي",
+       "provider_name": "Saudi Arabian League",
+       "slug": null
+      },
+      "home_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "away_team": {
+       "name_en": "Al Hazem",
+       "name_ar": "الحزم",
+       "display_name": "الحزم"
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT",
+      "is_starter": true,
+      "minutes_played": 90,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1
+     }
+    ],
+    "next_match": {
+     "date": "2027-01-01",
+     "kickoff_utc": "2027-01-01T16:30:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Nassr",
+      "name_ar": "النصر",
+      "display_name": "النصر"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {

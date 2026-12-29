@@ -1,0 +1,249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Availability": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "not_yet_published",
+            "unavailable",
+            "not_collected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "is_stale": {
+          "title": "Is Stale",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "is_stale",
+        "reason"
+      ],
+      "title": "Availability",
+      "type": "object"
+    },
+    "ChannelList": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "channels": {
+          "items": {
+            "$ref": "#/$defs/PublicChannel"
+          },
+          "title": "Channels",
+          "type": "array"
+        }
+      },
+      "required": [
+        "count",
+        "channels"
+      ],
+      "title": "ChannelList",
+      "type": "object"
+    },
+    "PublicChannel": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "slug": {
+          "title": "Slug",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "handle": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Handle"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "thumbnail_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Thumbnail Url"
+        },
+        "subscriber_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Subscriber Count"
+        },
+        "video_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Video Count"
+        },
+        "view_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "View Count"
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "handle",
+        "description",
+        "url",
+        "thumbnail_url",
+        "subscriber_count",
+        "video_count",
+        "view_count"
+      ],
+      "title": "PublicChannel",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Updated At"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "source_endpoints": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Endpoints",
+      "type": "array"
+    },
+    "source_updated_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Updated At"
+    },
+    "season": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Season"
+    },
+    "locale": {
+      "const": "ar",
+      "default": "ar",
+      "title": "Locale",
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/Availability"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ChannelList"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "generated_at",
+    "updated_at",
+    "source",
+    "source_endpoints",
+    "source_updated_at",
+    "season",
+    "availability",
+    "data"
+  ],
+  "title": "video-channels (v1)",
+  "type": "object"
+}

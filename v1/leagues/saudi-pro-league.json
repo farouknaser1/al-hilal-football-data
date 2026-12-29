@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:17:24Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -38,7 +38,7 @@
     "display_name": "أبها",
     "short_name_en": "Abha",
     "slug": "abha",
-    "logo_path": null,
+    "logo_path": "assets/teams/1339646.png",
     "is_al_hilal": false
    },
    {
@@ -48,7 +48,7 @@
     "display_name": "الأهلي",
     "short_name_en": "Ahli",
     "slug": "al-ahli",
-    "logo_path": null,
+    "logo_path": "assets/teams/24670.png",
     "is_al_hilal": false
    },
    {
@@ -58,7 +58,7 @@
     "display_name": "الدرعية",
     "short_name_en": "Diriyah",
     "slug": "al-diriyah",
-    "logo_path": null,
+    "logo_path": "assets/teams/1339195.png",
     "is_al_hilal": false
    },
    {

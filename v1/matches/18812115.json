@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:17:24Z",
  "updated_at": "2026-12-29T22:00:09Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -55,7 +55,7 @@
     "display_name": "أبها",
     "short_name_en": "Abha",
     "slug": "abha",
-    "logo_path": null,
+    "logo_path": "assets/teams/1339646.png",
     "is_al_hilal": false
    },
    "score": {

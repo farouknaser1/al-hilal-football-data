@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:17:24Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -235,7 +235,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": {
@@ -766,7 +766,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "score": {
@@ -815,7 +815,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "away": {
@@ -923,7 +923,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "away": {
@@ -987,7 +987,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1000,65 +1000,6 @@
     "venue": null,
     "al_hilal": null,
     "detail_path": null
-   },
-   {
-    "id": 18597910,
-    "competition": {
-     "id": 87,
-     "name_en": "Saudi Pro League",
-     "name_ar": "دوري روشن السعودي",
-     "display_name": "دوري روشن السعودي",
-     "provider_name": "Saudi Arabian League",
-     "slug": "saudi-pro-league"
-    },
-    "season": "2026/27",
-    "stage": null,
-    "kickoff_utc": null,
-    "match_date": "2026-12-11",
-    "status": {
-     "code": "FT",
-     "name_en": "Full-time",
-     "name_ar": "انتهت",
-     "minute": null,
-     "is_live": false,
-     "is_finished": true,
-     "live_valid_until": null
-    },
-    "home": {
-     "id": 24586,
-     "name_en": "Al Kholood",
-     "name_ar": "الخلود",
-     "display_name": "الخلود",
-     "short_name_en": "Al Kholood",
-     "slug": "al-kholood",
-     "logo_path": null,
-     "is_al_hilal": false
-    },
-    "away": {
-     "id": 24674,
-     "name_en": "Al Hilal",
-     "name_ar": "الهلال",
-     "display_name": "الهلال",
-     "short_name_en": "Hilal",
-     "slug": "al-hilal",
-     "logo_path": "assets/teams/24674.png",
-     "is_al_hilal": true
-    },
-    "score": {
-     "home": 2,
-     "away": 2
-    },
-    "half_time_score": null,
-    "penalty_score": null,
-    "winner": "draw",
-    "venue": null,
-    "al_hilal": {
-     "side": "away",
-     "side_ar": "خارج أرضه",
-     "outcome": "draw",
-     "outcome_ar": "تعادل"
-    },
-    "detail_path": "matches/18597910.json"
    },
    {
     "id": 18597912,
@@ -1113,6 +1054,80 @@
     "venue": null,
     "al_hilal": null,
     "detail_path": null
+   },
+   {
+    "id": 18597910,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-11T14:50:00Z",
+    "match_date": "2026-12-11",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 2,
+     "away": 2
+    },
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Hazem Club Stadium",
+      "name_ar": null,
+      "display_name": "Al-Hazem Club Stadium"
+     },
+     "city": {
+      "name_en": "Ar Rass",
+      "name_ar": null,
+      "display_name": "Ar Rass"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "draw",
+     "outcome_ar": "تعادل"
+    },
+    "detail_path": "matches/18597910.json"
    },
    {
     "id": 18597907,
@@ -1306,7 +1321,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1640,7 +1655,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1714,7 +1729,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1778,60 +1793,6 @@
     "half_time_score": null,
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
-    "al_hilal": null,
-    "detail_path": null
-   },
-   {
-    "id": 13596975,
-    "competition": {
-     "id": 87,
-     "name_en": "Saudi Pro League",
-     "name_ar": "دوري روشن السعودي",
-     "display_name": "دوري روشن السعودي",
-     "provider_name": "Saudi Arabian League",
-     "slug": "saudi-pro-league"
-    },
-    "season": "2026/27",
-    "stage": null,
-    "kickoff_utc": null,
-    "match_date": "2026-12-21",
-    "status": {
-     "code": "FT",
-     "name_en": "Full-time",
-     "name_ar": "انتهت",
-     "minute": null,
-     "is_live": false,
-     "is_finished": true,
-     "live_valid_until": null
-    },
-    "home": {
-     "id": 24588,
-     "name_en": "Al Ittihad",
-     "name_ar": "الاتحاد",
-     "display_name": "الاتحاد",
-     "short_name_en": "Ittihad",
-     "slug": "al-ittihad",
-     "logo_path": null,
-     "is_al_hilal": false
-    },
-    "away": {
-     "id": 24717,
-     "name_en": "Al Shabab",
-     "name_ar": "الشباب",
-     "display_name": "الشباب",
-     "short_name_en": "Shabab",
-     "slug": "al-shabab",
-     "logo_path": null,
-     "is_al_hilal": false
-    },
-    "score": {
-     "home": 4,
-     "away": 4
-    },
-    "half_time_score": null,
-    "penalty_score": null,
-    "winner": "draw",
     "venue": null,
     "al_hilal": null,
     "detail_path": null
@@ -1909,6 +1870,60 @@
      "outcome_ar": "فوز"
     },
     "detail_path": "matches/13596974.json"
+   },
+   {
+    "id": 13596975,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-21T17:00:00Z",
+    "match_date": "2026-12-21",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 4,
+     "away": 4
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
    },
    {
     "id": 19574064,
@@ -2093,7 +2108,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2154,7 +2169,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2314,7 +2329,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2688,7 +2703,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2698,7 +2713,7 @@
      "display_name": "الدرعية",
      "short_name_en": "Diriyah",
      "slug": "al-diriyah",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2749,7 +2764,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2892,7 +2907,7 @@
      "display_name": "أبها",
      "short_name_en": "Abha",
      "slug": "abha",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2902,7 +2917,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -3062,7 +3077,7 @@
      "display_name": "الأهلي",
      "short_name_en": "Ahli",
      "slug": "al-ahli",
-     "logo_path": null,
+     "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
     "away": {

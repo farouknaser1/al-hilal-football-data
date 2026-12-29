@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-29T22:17:24Z",
+ "updated_at": "2026-12-29T22:17:18Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-12-29T01:17:06Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -25,7 +27,7 @@
    },
    "season": "2026/27",
    "stage": null,
-   "kickoff_utc": null,
+   "kickoff_utc": "2026-12-11T14:50:00Z",
    "match_date": "2026-12-11",
    "status": {
     "code": "FT",
@@ -60,10 +62,25 @@
     "home": 2,
     "away": 2
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 1,
+    "away": 0
+   },
    "penalty_score": null,
    "winner": "draw",
-   "venue": null,
+   "venue": {
+    "stadium": {
+     "name_en": "Al-Hazem Club Stadium",
+     "name_ar": null,
+     "display_name": "Al-Hazem Club Stadium"
+    },
+    "city": {
+     "name_en": "Ar Rass",
+     "name_ar": null,
+     "display_name": "Ar Rass"
+    },
+    "basis": "home_club_stadium"
+   },
    "al_hilal": {
     "side": "away",
     "side_ar": "خارج أرضه",
@@ -72,21 +89,31 @@
    },
    "detail_path": "matches/18597910.json"
   },
-  "home_coach": null,
-  "away_coach": null,
-  "kickoff_basis": null,
+  "home_coach": {
+   "name_en": "Des Buckingham",
+   "name_ar": null,
+   "display_name": "Des Buckingham",
+   "name_ar_status": null
+  },
+  "away_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/18597910/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/18597910/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/18597910/statistics.json",
-    "status": "not_collected"
+    "status": "available"
    }
   }
  }

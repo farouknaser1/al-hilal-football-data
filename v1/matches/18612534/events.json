@@ -1,16 +1,220 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-29T22:17:24Z",
+ "updated_at": "2026-12-29T22:17:18Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18612534,
+  "count": 7,
+  "events": [
+   {
+    "id": 24198399,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": "Al Ain",
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 53,
+    "stoppage_minute": null,
+    "minute_label": "53'",
+    "player": {
+     "name_en": "Mohamed Abbas",
+     "name_ar": null,
+     "display_name": "Mohamed Abbas",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 24198400,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": "Al Ain",
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 72,
+    "stoppage_minute": null,
+    "minute_label": "72'",
+    "player": {
+     "name_en": "Amadu Niang",
+     "name_ar": null,
+     "display_name": "Amadu Niang",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 24198401,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": "Al Ain",
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 77,
+    "stoppage_minute": null,
+    "minute_label": "77'",
+    "player": {
+     "name_en": "Rafael Rodrigues",
+     "name_ar": null,
+     "display_name": "Rafael Rodrigues",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 24198402,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": "Al Ain",
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 78,
+    "stoppage_minute": null,
+    "minute_label": "78'",
+    "player": {
+     "name_en": "Jonathan Santos",
+     "name_ar": null,
+     "display_name": "Jonathan Santos",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 24198403,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339505,
+     "name_en": "Al Ain",
+     "name_ar": "العين",
+     "display_name": "العين",
+     "short_name_en": "Al Ain",
+     "slug": "al-ain",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 87,
+    "stoppage_minute": null,
+    "minute_label": "87'",
+    "player": null,
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 24198404,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 88,
+    "stoppage_minute": null,
+    "minute_label": "88'",
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 24198405,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 90,
+    "stoppage_minute": 2,
+    "minute_label": "90'+2",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   }
+  ]
+ }
 }
