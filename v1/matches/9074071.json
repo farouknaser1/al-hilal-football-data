@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-29T22:33:36Z",
  "updated_at": null,
  "source": "SportAPI.ai",
  "source_endpoints": [],
@@ -53,7 +53,7 @@
     "display_name": "الفيصلي",
     "short_name_en": "Faisaly",
     "slug": "al-faisaly",
-    "logo_path": null,
+    "logo_path": "assets/teams/2368223.png",
     "is_al_hilal": false
    },
    "score": {

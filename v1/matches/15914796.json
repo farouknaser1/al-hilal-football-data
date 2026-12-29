@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-29T22:33:36Z",
+ "updated_at": "2026-12-29T22:33:27Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-12-29T01:15:23Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -25,7 +27,7 @@
    },
    "season": "2026/27",
    "stage": null,
-   "kickoff_utc": null,
+   "kickoff_utc": "2026-11-28T14:20:00Z",
    "match_date": "2026-11-28",
    "status": {
     "code": "FT",
@@ -43,7 +45,7 @@
     "display_name": "الاتفاق",
     "short_name_en": "Ettifaq",
     "slug": "al-ettifaq",
-    "logo_path": null,
+    "logo_path": "assets/teams/24714.png",
     "is_al_hilal": false
    },
    "away": {
@@ -60,10 +62,25 @@
     "home": 1,
     "away": 3
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 1,
+    "away": 1
+   },
    "penalty_score": null,
    "winner": "away",
-   "venue": null,
+   "venue": {
+    "stadium": {
+     "name_en": "Al-Ettifaq Club Stadium",
+     "name_ar": null,
+     "display_name": "Al-Ettifaq Club Stadium"
+    },
+    "city": {
+     "name_en": "Dammam",
+     "name_ar": "الدمام",
+     "display_name": "الدمام"
+    },
+    "basis": "home_club_stadium"
+   },
    "al_hilal": {
     "side": "away",
     "side_ar": "خارج أرضه",
@@ -72,21 +89,31 @@
    },
    "detail_path": "matches/15914796.json"
   },
-  "home_coach": null,
-  "away_coach": null,
-  "kickoff_basis": null,
+  "home_coach": {
+   "name_en": "Arthur Papas",
+   "name_ar": null,
+   "display_name": "Arthur Papas",
+   "name_ar_status": null
+  },
+  "away_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/15914796/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/15914796/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/15914796/statistics.json",
-    "status": "not_collected"
+    "status": "available"
    }
   }
  }

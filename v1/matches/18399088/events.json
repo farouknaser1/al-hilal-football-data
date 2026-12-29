@@ -1,16 +1,634 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-29T22:33:36Z",
+ "updated_at": "2026-12-29T22:33:27Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": "2026/27",
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18399088,
+  "count": 19,
+  "events": [
+   {
+    "id": 23931005,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 19,
+    "stoppage_minute": null,
+    "minute_label": "19'",
+    "player": {
+     "name_en": "Taher Wadi",
+     "name_ar": null,
+     "display_name": "Taher Wadi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 23931004,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 23,
+    "stoppage_minute": null,
+    "minute_label": "23'",
+    "player": {
+     "name_en": "Nasser Al Dawsari",
+     "name_ar": "ناصر الدوسري",
+     "display_name": "ناصر الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60271
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 23931001,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 39,
+    "stoppage_minute": null,
+    "minute_label": "39'",
+    "player": {
+     "name_en": "O. Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 25269162,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 39,
+    "stoppage_minute": null,
+    "minute_label": "39'",
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23931222,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 46,
+    "stoppage_minute": null,
+    "minute_label": "46'",
+    "player": {
+     "name_en": "Abdulaziz Al Faraj",
+     "name_ar": null,
+     "display_name": "Abdulaziz Al Faraj",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Taher Wadi",
+     "name_ar": null,
+     "display_name": "Taher Wadi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23931002,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 52,
+    "stoppage_minute": null,
+    "minute_label": "52'",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 25269164,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 52,
+    "stoppage_minute": null,
+    "minute_label": "52'",
+    "player": {
+     "name_en": "O. Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23931221,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 64,
+    "stoppage_minute": null,
+    "minute_label": "64'",
+    "player": {
+     "name_en": "Hussain Al Sibyani",
+     "name_ar": null,
+     "display_name": "Hussain Al Sibyani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "B. Djimsiti",
+     "name_ar": null,
+     "display_name": "B. Djimsiti",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23931224,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 65,
+    "stoppage_minute": null,
+    "minute_label": "65'",
+    "player": {
+     "name_en": "Qasem Lajami",
+     "name_ar": null,
+     "display_name": "Qasem Lajami",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Sultan Farhan",
+     "name_ar": null,
+     "display_name": "Sultan Farhan",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23931003,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 69,
+    "stoppage_minute": null,
+    "minute_label": "69'",
+    "player": {
+     "name_en": "T. Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 25269163,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 69,
+    "stoppage_minute": null,
+    "minute_label": "69'",
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23931217,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "Mohamed Kanno",
+     "name_ar": "محمد كنو",
+     "display_name": "محمد كنو",
+     "name_ar_status": "common_usage",
+     "id": 60270
+    },
+    "player_out": {
+     "name_en": "Nasser Al Dawsari",
+     "name_ar": "ناصر الدوسري",
+     "display_name": "ناصر الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60271
+    },
+    "detail": null
+   },
+   {
+    "id": 23931220,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "Salem Al Dawsari",
+     "name_ar": "سالم الدوسري",
+     "display_name": "سالم الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60267
+    },
+    "player_out": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "detail": null
+   },
+   {
+    "id": 23931216,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 80,
+    "stoppage_minute": null,
+    "minute_label": "80'",
+    "player": {
+     "name_en": "Hamad Al Yami",
+     "name_ar": "حمد اليامي",
+     "display_name": "حمد اليامي",
+     "name_ar_status": "common_usage",
+     "id": 60260
+    },
+    "player_out": {
+     "name_en": "Mohammed Mahzari",
+     "name_ar": null,
+     "display_name": "Mohammed Mahzari",
+     "name_ar_status": null,
+     "id": 60262
+    },
+    "detail": null
+   },
+   {
+    "id": 23931223,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 80,
+    "stoppage_minute": null,
+    "minute_label": "80'",
+    "player": {
+     "name_en": "Hussain Al Qahtani",
+     "name_ar": null,
+     "display_name": "Hussain Al Qahtani",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "E. Millot",
+     "name_ar": null,
+     "display_name": "E. Millot",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23931225,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 80,
+    "stoppage_minute": null,
+    "minute_label": "80'",
+    "player": {
+     "name_en": "Abdulelah Al Malki",
+     "name_ar": null,
+     "display_name": "Abdulelah Al Malki",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "I. Gueye",
+     "name_ar": null,
+     "display_name": "I. Gueye",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23931219,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 81,
+    "stoppage_minute": null,
+    "minute_label": "81'",
+    "player": {
+     "name_en": "M. Meïté",
+     "name_ar": null,
+     "display_name": "M. Meïté",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "O. Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "detail": null
+   },
+   {
+    "id": 23931218,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 87,
+    "stoppage_minute": null,
+    "minute_label": "87'",
+    "player": {
+     "name_en": "Sabri Dahal",
+     "name_ar": null,
+     "display_name": "Sabri Dahal",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "detail": null
+   },
+   {
+    "id": 23931006,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "minute": 90,
+    "stoppage_minute": 2,
+    "minute_label": "90'+2",
+    "player": {
+     "name_en": "Abdulelah Al Malki",
+     "name_ar": null,
+     "display_name": "Abdulelah Al Malki",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   }
+  ]
+ }
 }

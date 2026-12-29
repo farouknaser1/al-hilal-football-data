@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:17:24Z",
+ "generated_at": "2026-12-29T22:33:36Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -58,7 +58,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "score": {
@@ -648,7 +648,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "score": {
@@ -679,7 +679,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-11-28T14:20:00Z",
     "match_date": "2026-11-28",
     "status": {
      "code": "FT",
@@ -697,7 +697,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "away": {
@@ -714,10 +714,25 @@
      "home": 1,
      "away": 3
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Ettifaq Club Stadium",
+      "name_ar": null,
+      "display_name": "Al-Ettifaq Club Stadium"
+     },
+     "city": {
+      "name_en": "Dammam",
+      "name_ar": "الدمام",
+      "display_name": "الدمام"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -738,7 +753,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-03T17:30:00Z",
     "match_date": "2026-12-03",
     "status": {
      "code": "FT",
@@ -773,10 +788,25 @@
      "home": 3,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -869,7 +899,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1041,7 +1071,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1159,7 +1189,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1331,7 +1361,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1429,7 +1459,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1573,7 +1603,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-17T14:45:00Z",
     "match_date": "2026-12-17",
     "status": {
      "code": "FT",
@@ -1701,7 +1731,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-18T13:00:00Z",
     "match_date": "2026-12-18",
     "status": {
      "code": "FT",
@@ -1755,7 +1785,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-18T14:45:00Z",
     "match_date": "2026-12-18",
     "status": {
      "code": "FT",
@@ -1783,7 +1813,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1955,7 +1985,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2118,7 +2148,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2278,7 +2308,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2533,7 +2563,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2584,7 +2614,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2815,7 +2845,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "score": null,

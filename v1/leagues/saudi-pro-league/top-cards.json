@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:17:24Z",
+ "generated_at": "2026-12-29T22:33:36Z",
  "updated_at": "2026-12-29T22:00:08Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -70,7 +70,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -124,7 +124,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -151,7 +151,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -745,7 +745,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1231,7 +1231,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1420,7 +1420,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1555,7 +1555,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1609,7 +1609,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1852,7 +1852,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1879,7 +1879,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1933,7 +1933,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2014,7 +2014,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2203,7 +2203,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2230,7 +2230,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2257,7 +2257,7 @@
      "display_name": "الاتفاق",
      "short_name_en": "Ettifaq",
      "slug": "al-ettifaq",
-     "logo_path": null,
+     "logo_path": "assets/teams/24714.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2311,7 +2311,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2338,7 +2338,7 @@
      "display_name": "الفتح",
      "short_name_en": "Fateh",
      "slug": "al-fateh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2365,7 +2365,7 @@
      "display_name": "الفيصلي",
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
-     "logo_path": null,
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,

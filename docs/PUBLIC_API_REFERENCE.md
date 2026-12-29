@@ -34,6 +34,7 @@ The JSON Schemas in `schemas/` are the exact contract.
 | `/v1/matches/{match-id}/events.json` | Goals, assists, cards, substitutions | Every 15 min when live |
 | `/v1/matches/{match-id}/lineups.json` | Starting XI and substitutes | From 75 min before kickoff until published |
 | `/v1/matches/{match-id}/statistics.json` | Team statistics | Every 15 min when live |
+| `/v1/news/al-hilal.json`, `/v1/news/saudi-pro-league.json` | Arabic headlines, see [NEWS.md](NEWS.md) | Every 30 min |
 | `/v1/videos/latest.json`, `/v1/videos/channels.json` | YouTube videos, see [VIDEOS.md](VIDEOS.md) | Every 30 min to daily |
 | `/v1/meta/data-status.json` | Freshness, failures and quota | Hourly, or with any change |
 | `/v1/assets/teams/{team-id}.png` | Club logo; use the `logo_path` you are given | Monthly |
@@ -49,7 +50,7 @@ Required in every file. "or null" marks values that can be missing; the key itse
 | `schema_version` | integer | `1` |
 | `generated_at` | UTC time | When this file was written |
 | `updated_at` | UTC time or null | When its content last changed at the provider |
-| `source` | string | `SportAPI.ai`, or `YouTube` in `/v1/videos/` |
+| `source` | string | `SportAPI.ai`, `YouTube` in `/v1/videos/`, or `Arabic news publishers (RSS)` in `/v1/news/` |
 | `source_endpoints` | array of string | Provider endpoints the data came from |
 | `source_updated_at` | UTC time or null | The provider's own timestamp, where it gives one |
 | `season` | string or null | For example `2026/27` |

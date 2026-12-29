@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:17:24Z",
- "updated_at": "2026-12-29T22:17:24Z",
+ "generated_at": "2026-12-29T22:33:36Z",
+ "updated_at": "2026-12-29T22:33:36Z",
  "source": "SportAPI.ai",
  "source_endpoints": [],
  "source_updated_at": null,
@@ -16,15 +16,15 @@
   "overall": "ok",
   "overall_ar": "البيانات محدّثة",
   "mode": "normal",
-  "last_run_at": "2026-12-29T22:17:17Z",
-  "last_full_success_at": "2026-12-29T22:17:17Z",
+  "last_run_at": "2026-12-29T22:33:26Z",
+  "last_full_success_at": "2026-12-29T22:33:26Z",
   "expected_interval_minutes": 15,
   "client_stale_after_minutes": 150,
   "quota": {
    "level": "normal",
-   "daily_used": 59,
+   "daily_used": 77,
    "daily_budget": 800,
-   "monthly_used": 59,
+   "monthly_used": 77,
    "monthly_budget": 6000
   },
   "datasets": [
