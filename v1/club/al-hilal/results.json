@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T17:17:01Z",
+ "generated_at": "2026-12-30T22:48:27Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -906,11 +906,15 @@
      "name_ar": "دوري أبطال آسيا للنخبة",
      "display_name": "دوري أبطال آسيا للنخبة",
      "provider_name": "AFC Champions League Elite",
-     "slug": null
+     "slug": "afc-champions-league-elite"
     },
     "season": null,
-    "stage": null,
-    "kickoff_utc": null,
+    "stage": {
+     "name_en": "League Stage - West Region",
+     "name_ar": null,
+     "display_name": "League Stage - West Region"
+    },
+    "kickoff_utc": "2026-10-13T16:00:00Z",
     "match_date": "2026-10-13",
     "status": {
      "code": "FT",
@@ -926,8 +930,8 @@
      "name_en": "Al Sadd",
      "name_ar": "السد",
      "display_name": "السد",
-     "short_name_en": null,
-     "slug": null,
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
      "logo_path": null,
      "is_al_hilal": false
     },
@@ -945,7 +949,10 @@
      "home": 0,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
     "venue": null,
@@ -969,7 +976,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-10-10T18:00:00Z",
     "match_date": "2026-10-10",
     "status": {
      "code": "FT",
@@ -1004,10 +1011,25 @@
      "home": 3,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 2,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -1105,7 +1127,7 @@
      "display_name": "التعاون",
      "short_name_en": "Taawoun",
      "slug": "al-taawoun",
-     "logo_path": null,
+     "logo_path": "assets/teams/24675.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1998,8 +2020,8 @@
      "name_en": "Al Sadd",
      "name_ar": "السد",
      "display_name": "السد",
-     "short_name_en": null,
-     "slug": null,
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
      "logo_path": null,
      "is_al_hilal": false
     },
@@ -2118,7 +2140,7 @@
      "display_name": "التعاون",
      "short_name_en": "Taawoun",
      "slug": "al-taawoun",
-     "logo_path": null,
+     "logo_path": "assets/teams/24675.png",
      "is_al_hilal": false
     },
     "score": {
@@ -2344,7 +2366,7 @@
      "display_name": "التعاون",
      "short_name_en": "Taawoun",
      "slug": "al-taawoun",
-     "logo_path": null,
+     "logo_path": "assets/teams/24675.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2639,7 +2661,7 @@
      "display_name": "الأخدود",
      "short_name_en": null,
      "slug": null,
-     "logo_path": null,
+     "logo_path": "assets/teams/24712.png",
      "is_al_hilal": false
     },
     "away": {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-30T22:48:27Z",
  "updated_at": null,
  "source": "SportAPI.ai",
  "source_endpoints": [],
@@ -41,8 +41,8 @@
     "name_en": "Al Sadd",
     "name_ar": "السد",
     "display_name": "السد",
-    "short_name_en": null,
-    "slug": null,
+    "short_name_en": "Sadd",
+    "slug": "al-sadd",
     "logo_path": null,
     "is_al_hilal": false
    },

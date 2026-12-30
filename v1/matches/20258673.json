@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T09:31:55Z",
- "updated_at": "2026-12-29T22:00:09Z",
+ "generated_at": "2026-12-30T22:48:27Z",
+ "updated_at": "2026-12-30T22:48:12Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/{id}"
  ],
- "source_updated_at": "2026-12-29T01:07:16Z",
+ "source_updated_at": "2026-12-30T01:07:23Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {

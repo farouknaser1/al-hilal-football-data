@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T17:17:01Z",
+ "generated_at": "2026-12-30T22:48:27Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -198,7 +198,7 @@
     "display_name": "التعاون",
     "short_name_en": "Taawoun",
     "slug": "al-taawoun",
-    "logo_path": null,
+    "logo_path": "assets/teams/24675.png",
     "is_al_hilal": false
    },
    {
