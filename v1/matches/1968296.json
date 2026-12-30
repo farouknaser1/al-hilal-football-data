@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-30T02:18:33Z",
  "updated_at": null,
  "source": "SportAPI.ai",
  "source_endpoints": [],
@@ -43,7 +43,7 @@
     "display_name": "الحزم",
     "short_name_en": "Hazem",
     "slug": "al-hazem",
-    "logo_path": null,
+    "logo_path": "assets/teams/24589.png",
     "is_al_hilal": false
    },
    "away": {

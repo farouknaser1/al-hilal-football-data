@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-30T02:18:33Z",
  "updated_at": null,
  "source": "SportAPI.ai",
  "source_endpoints": [],
@@ -41,7 +41,7 @@
     "name_en": "Shabab Al Ahli",
     "name_ar": "شباب الأهلي",
     "display_name": "شباب الأهلي",
-    "short_name_en": null,
+    "short_name_en": "Shabab Al Ahli",
     "slug": "shabab-al-ahli",
     "logo_path": null,
     "is_al_hilal": false

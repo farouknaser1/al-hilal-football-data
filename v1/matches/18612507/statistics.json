@@ -1,16 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-30T02:18:33Z",
+ "updated_at": "2026-12-30T02:18:26Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/stats"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "unavailable",
   "is_stale": false,
-  "reason": null
+  "reason": "not_supplied_by_provider"
  },
  "data": null
 }

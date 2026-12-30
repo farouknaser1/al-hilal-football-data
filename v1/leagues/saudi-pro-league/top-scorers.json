@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:33:36Z",
+ "generated_at": "2026-12-30T02:18:33Z",
  "updated_at": "2026-12-29T22:00:07Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -70,7 +70,7 @@
      "display_name": "الاتحاد",
      "short_name_en": "Ittihad",
      "slug": "al-ittihad",
-     "logo_path": null,
+     "logo_path": "assets/teams/24588.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -394,7 +394,7 @@
      "display_name": "الاتحاد",
      "short_name_en": "Ittihad",
      "slug": "al-ittihad",
-     "logo_path": null,
+     "logo_path": "assets/teams/24588.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -448,7 +448,7 @@
      "display_name": "الاتحاد",
      "short_name_en": "Ittihad",
      "slug": "al-ittihad",
-     "logo_path": null,
+     "logo_path": "assets/teams/24588.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -610,7 +610,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -691,7 +691,7 @@
      "display_name": "الفيحاء",
      "short_name_en": "Fayha",
      "slug": "al-fayha",
-     "logo_path": null,
+     "logo_path": "assets/teams/24673.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -772,7 +772,7 @@
      "display_name": "الفيحاء",
      "short_name_en": "Fayha",
      "slug": "al-fayha",
-     "logo_path": null,
+     "logo_path": "assets/teams/24673.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -907,7 +907,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1096,7 +1096,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1231,7 +1231,7 @@
      "display_name": "الفيحاء",
      "short_name_en": "Fayha",
      "slug": "al-fayha",
-     "logo_path": null,
+     "logo_path": "assets/teams/24673.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1258,7 +1258,7 @@
      "display_name": "الفيحاء",
      "short_name_en": "Fayha",
      "slug": "al-fayha",
-     "logo_path": null,
+     "logo_path": "assets/teams/24673.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1366,7 +1366,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1879,7 +1879,7 @@
      "display_name": "الاتحاد",
      "short_name_en": "Ittihad",
      "slug": "al-ittihad",
-     "logo_path": null,
+     "logo_path": "assets/teams/24588.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2257,7 +2257,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2338,7 +2338,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2527,7 +2527,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2554,7 +2554,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2608,7 +2608,7 @@
      "display_name": "الفيحاء",
      "short_name_en": "Fayha",
      "slug": "al-fayha",
-     "logo_path": null,
+     "logo_path": "assets/teams/24673.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2635,7 +2635,7 @@
      "display_name": "الحزم",
      "short_name_en": "Hazem",
      "slug": "al-hazem",
-     "logo_path": null,
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,

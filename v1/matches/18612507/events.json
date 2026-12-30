@@ -1,16 +1,197 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-30T02:18:33Z",
+ "updated_at": "2026-12-30T02:18:26Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18612507,
+  "count": 6,
+  "events": [
+   {
+    "id": 23303314,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 21,
+    "stoppage_minute": null,
+    "minute_label": "21'",
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23303315,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 28,
+    "stoppage_minute": null,
+    "minute_label": "28'",
+    "player": {
+     "name_en": "Gabriel Martinelli",
+     "name_ar": "غابرييل مارتينيلي",
+     "display_name": "غابرييل مارتينيلي",
+     "name_ar_status": "common_usage",
+     "id": 60278
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23303316,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 4968785,
+     "name_en": "Neftchi Fergana",
+     "name_ar": null,
+     "display_name": "Neftchi Fergana",
+     "short_name_en": "Neftchi Fergana",
+     "slug": "neftchi-fergana",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 50,
+    "stoppage_minute": null,
+    "minute_label": "50'",
+    "player": {
+     "name_en": "Abror Ismoilov",
+     "name_ar": null,
+     "display_name": "Abror Ismoilov",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23303317,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 64,
+    "stoppage_minute": null,
+    "minute_label": "64'",
+    "player": {
+     "name_en": "Theo Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 23303318,
+    "type": "own_goal",
+    "name_en": "Own goal",
+    "name_ar": "هدف عكسي",
+    "side": "home",
+    "team": {
+     "id": 4968785,
+     "name_en": "Neftchi Fergana",
+     "name_ar": null,
+     "display_name": "Neftchi Fergana",
+     "short_name_en": "Neftchi Fergana",
+     "slug": "neftchi-fergana",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "Yusuf Akcicek",
+     "name_ar": null,
+     "display_name": "Yusuf Akcicek",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Own Goal"
+   },
+   {
+    "id": 23303319,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 4968785,
+     "name_en": "Neftchi Fergana",
+     "name_ar": null,
+     "display_name": "Neftchi Fergana",
+     "short_name_en": "Neftchi Fergana",
+     "slug": "neftchi-fergana",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 88,
+    "stoppage_minute": null,
+    "minute_label": "88'",
+    "player": {
+     "name_en": "Ibrokhimkhalil Yuldoshev",
+     "name_ar": null,
+     "display_name": "Ibrokhimkhalil Yuldoshev",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   }
+  ]
+ }
 }

@@ -1,16 +1,197 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-30T02:18:33Z",
+ "updated_at": "2026-12-30T02:18:26Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18612504,
+  "count": 6,
+  "events": [
+   {
+    "id": 22264770,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 6,
+    "stoppage_minute": null,
+    "minute_label": "6'",
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 22264771,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 17,
+    "stoppage_minute": null,
+    "minute_label": "17'",
+    "player": {
+     "name_en": "Sabri Abdu Dahal",
+     "name_ar": null,
+     "display_name": "Sabri Abdu Dahal",
+     "name_ar_status": null,
+     "id": 60282
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 22264772,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 38,
+    "stoppage_minute": null,
+    "minute_label": "38'",
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 22264773,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1337951,
+     "name_en": "Shabab Al Ahli",
+     "name_ar": "شباب الأهلي",
+     "display_name": "شباب الأهلي",
+     "short_name_en": "Shabab Al Ahli",
+     "slug": "shabab-al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 43,
+    "stoppage_minute": null,
+    "minute_label": "43'",
+    "player": {
+     "name_en": "Sardar Azmoun",
+     "name_ar": null,
+     "display_name": "Sardar Azmoun",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 22264774,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 46,
+    "stoppage_minute": null,
+    "minute_label": "46'",
+    "player": {
+     "name_en": "Ollie Watkins",
+     "name_ar": "أولي واتكينز",
+     "display_name": "أولي واتكينز",
+     "name_ar_status": "common_usage",
+     "id": 60277
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 22264775,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1337951,
+     "name_en": "Shabab Al Ahli",
+     "name_ar": "شباب الأهلي",
+     "display_name": "شباب الأهلي",
+     "short_name_en": "Shabab Al Ahli",
+     "slug": "shabab-al-ahli",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "Igor Gomes",
+     "name_ar": null,
+     "display_name": "Igor Gomes",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   }
+  ]
+ }
 }

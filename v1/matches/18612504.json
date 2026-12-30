@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-30T02:18:33Z",
+ "updated_at": "2026-12-30T02:18:26Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-11-03T20:08:16Z",
  "season": null,
  "locale": "ar",
  "availability": {
@@ -24,8 +26,12 @@
     "slug": "afc-champions-league-elite"
    },
    "season": null,
-   "stage": null,
-   "kickoff_utc": null,
+   "stage": {
+    "name_en": "League Stage - West Region",
+    "name_ar": null,
+    "display_name": "League Stage - West Region"
+   },
+   "kickoff_utc": "2026-11-03T18:15:00Z",
    "match_date": "2026-11-03",
    "status": {
     "code": "FT",
@@ -51,7 +57,7 @@
     "name_en": "Shabab Al Ahli",
     "name_ar": "شباب الأهلي",
     "display_name": "شباب الأهلي",
-    "short_name_en": null,
+    "short_name_en": "Shabab Al Ahli",
     "slug": "shabab-al-ahli",
     "logo_path": null,
     "is_al_hilal": false
@@ -60,10 +66,25 @@
     "home": 2,
     "away": 0
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 1,
+    "away": 0
+   },
    "penalty_score": null,
    "winner": "home",
-   "venue": null,
+   "venue": {
+    "stadium": {
+     "name_en": "Kingdom Arena",
+     "name_ar": "المملكة أرينا",
+     "display_name": "المملكة أرينا"
+    },
+    "city": {
+     "name_en": "Riyadh",
+     "name_ar": "الرياض",
+     "display_name": "الرياض"
+    },
+    "basis": "home_club_stadium"
+   },
    "al_hilal": {
     "side": "home",
     "side_ar": "على أرضه",
@@ -72,21 +93,26 @@
    },
    "detail_path": "matches/18612504.json"
   },
-  "home_coach": null,
+  "home_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
   "away_coach": null,
-  "kickoff_basis": null,
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/18612504/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/18612504/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/18612504/statistics.json",
-    "status": "not_collected"
+    "status": "unavailable"
    }
   }
  }
