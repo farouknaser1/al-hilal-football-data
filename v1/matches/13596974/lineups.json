@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-30T17:17:01Z",
  "updated_at": "2026-12-29T22:00:10Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -24,7 +24,7 @@
     "display_name": "الرياض",
     "short_name_en": "Riyadh",
     "slug": "al-riyadh",
-    "logo_path": null,
+    "logo_path": "assets/teams/24716.png",
     "is_al_hilal": false
    },
    "starting_xi": [

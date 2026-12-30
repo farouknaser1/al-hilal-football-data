@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T09:31:55Z",
+ "generated_at": "2026-12-30T17:17:01Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -48,7 +48,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "away": {
@@ -762,7 +762,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-10-23T18:00:00Z",
     "match_date": "2026-10-23",
     "status": {
      "code": "FT",
@@ -780,7 +780,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "away": {
@@ -797,10 +797,25 @@
      "home": 2,
      "away": 3
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Aramco Stadium",
+      "name_ar": null,
+      "display_name": "Aramco Stadium"
+     },
+     "city": {
+      "name_en": "Khobar",
+      "name_ar": "الخبر",
+      "display_name": "الخبر"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -821,7 +836,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-10-19T18:00:00Z",
     "match_date": "2026-10-19",
     "status": {
      "code": "FT",
@@ -856,10 +871,25 @@
      "home": 1,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -1193,7 +1223,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2255,7 +2285,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2727,7 +2757,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "away": {

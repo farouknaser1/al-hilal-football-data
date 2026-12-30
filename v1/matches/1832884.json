@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
+ "generated_at": "2026-12-30T17:17:01Z",
  "updated_at": null,
  "source": "SportAPI.ai",
  "source_endpoints": [],
@@ -43,7 +43,7 @@
     "display_name": "الشباب",
     "short_name_en": "Shabab",
     "slug": "al-shabab",
-    "logo_path": null,
+    "logo_path": "assets/teams/24717.png",
     "is_al_hilal": false
    },
    "away": {

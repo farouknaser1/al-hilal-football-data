@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T09:31:55Z",
+ "generated_at": "2026-12-30T17:17:01Z",
  "updated_at": "2026-12-29T22:00:08Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -313,7 +313,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -340,7 +340,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -367,7 +367,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -448,7 +448,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -475,7 +475,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -664,7 +664,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -691,7 +691,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -718,7 +718,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -961,7 +961,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1150,7 +1150,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1339,7 +1339,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1474,7 +1474,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1528,7 +1528,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1663,7 +1663,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1906,7 +1906,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2392,7 +2392,7 @@
      "display_name": "الشباب",
      "short_name_en": "Shabab",
      "slug": "al-shabab",
-     "logo_path": null,
+     "logo_path": "assets/teams/24717.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2527,7 +2527,7 @@
      "display_name": "القادسية",
      "short_name_en": "Qadsiah",
      "slug": "al-qadsiah",
-     "logo_path": null,
+     "logo_path": "assets/teams/24715.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2608,7 +2608,7 @@
      "display_name": "الرياض",
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
-     "logo_path": null,
+     "logo_path": "assets/teams/24716.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
