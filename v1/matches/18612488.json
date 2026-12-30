@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-30T09:31:55Z",
+ "updated_at": "2026-12-30T09:31:45Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-10-27T20:13:31Z",
  "season": null,
  "locale": "ar",
  "availability": {
@@ -24,8 +26,12 @@
     "slug": "afc-champions-league-elite"
    },
    "season": null,
-   "stage": null,
-   "kickoff_utc": null,
+   "stage": {
+    "name_en": "League Stage - West Region",
+    "name_ar": null,
+    "display_name": "League Stage - West Region"
+   },
+   "kickoff_utc": "2026-10-27T18:15:00Z",
    "match_date": "2026-10-27",
    "status": {
     "code": "FT",
@@ -41,7 +47,7 @@
     "name_en": "Al-Shamal",
     "name_ar": "الشمال",
     "display_name": "الشمال",
-    "short_name_en": null,
+    "short_name_en": "Al-Shamal",
     "slug": "al-shamal",
     "logo_path": null,
     "is_al_hilal": false
@@ -60,7 +66,10 @@
     "home": 3,
     "away": 1
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 1,
+    "away": 1
+   },
    "penalty_score": null,
    "winner": "home",
    "venue": null,
@@ -73,20 +82,25 @@
    "detail_path": "matches/18612488.json"
   },
   "home_coach": null,
-  "away_coach": null,
-  "kickoff_basis": null,
+  "away_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/18612488/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/18612488/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/18612488/statistics.json",
-    "status": "not_collected"
+    "status": "unavailable"
    }
   }
  }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
+ "generated_at": "2026-12-30T09:31:55Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -196,7 +196,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "away": {
@@ -622,7 +622,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-10-31T18:00:00Z",
     "match_date": "2026-10-31",
     "status": {
      "code": "FT",
@@ -657,10 +657,25 @@
      "home": 2,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -680,8 +695,12 @@
      "slug": "afc-champions-league-elite"
     },
     "season": null,
-    "stage": null,
-    "kickoff_utc": null,
+    "stage": {
+     "name_en": "League Stage - West Region",
+     "name_ar": null,
+     "display_name": "League Stage - West Region"
+    },
+    "kickoff_utc": "2026-10-27T18:15:00Z",
     "match_date": "2026-10-27",
     "status": {
      "code": "FT",
@@ -697,7 +716,7 @@
      "name_en": "Al-Shamal",
      "name_ar": "الشمال",
      "display_name": "الشمال",
-     "short_name_en": null,
+     "short_name_en": "Al-Shamal",
      "slug": "al-shamal",
      "logo_path": null,
      "is_al_hilal": false
@@ -716,7 +735,10 @@
      "home": 3,
      "away": 1
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "home",
     "venue": null,
@@ -1289,7 +1311,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1702,7 +1724,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1761,7 +1783,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2007,7 +2029,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "score": {

@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": "2026-12-29T22:00:08Z",
+ "generated_at": "2026-12-30T09:31:55Z",
+ "updated_at": "2026-12-30T09:31:44Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/{id}"
  ],
- "source_updated_at": "2026-12-29T01:01:16Z",
+ "source_updated_at": "2026-12-30T01:01:11Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -45,7 +45,7 @@
     "display_name": "النصر",
     "short_name_en": "Nassr",
     "slug": "al-nassr",
-    "logo_path": null,
+    "logo_path": "assets/teams/24590.png",
     "is_al_hilal": false
    },
    "away": {

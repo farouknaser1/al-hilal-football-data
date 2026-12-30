@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
+ "generated_at": "2026-12-30T09:31:55Z",
  "updated_at": "2026-12-29T22:00:07Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -97,7 +97,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -151,7 +151,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -421,7 +421,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -502,7 +502,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -529,7 +529,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -637,7 +637,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1123,7 +1123,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1285,7 +1285,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1312,7 +1312,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1393,7 +1393,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1528,7 +1528,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1582,7 +1582,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -1744,7 +1744,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2122,7 +2122,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2149,7 +2149,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2311,7 +2311,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2392,7 +2392,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
@@ -2500,7 +2500,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,

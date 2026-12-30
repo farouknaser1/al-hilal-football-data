@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
- "updated_at": "2026-12-30T02:18:29Z",
+ "generated_at": "2026-12-30T09:31:55Z",
+ "updated_at": "2026-12-30T09:31:50Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -24,8 +24,100 @@
  "data": {
   "topic": "al-hilal",
   "topic_ar": "أخبار الهلال",
-  "count": 21,
+  "count": 26,
   "articles": [
+   {
+    "id": "c083186f42cb9f08",
+    "title": "نايف القاضي: النصر فنيًا أفضل من الهلال وأكثر استقرارًا في أدائه.. فيديو",
+    "url": "https://slaati.com/2026/12/30/p2889782.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T09:21:19Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "bc397f632a04f529",
+    "title": "العمري: أرى النصر أقرب للتعادل مع الهلال.. فيديو",
+    "url": "https://slaati.com/2026/12/30/p2889779.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T09:02:34Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "3d6a7a901fbce93e",
+    "title": "أحمد العقيل: مشكلة الهلال تكمن في صعوبة التنبؤ بطريقة لعب لاعبيه .. فيديو",
+    "url": "https://slaati.com/2026/12/30/p2889776.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T08:49:58Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "dd4c0cf58dbc2469",
+    "title": "سلاح يتفوق به النصر السعودي على الهلال قبل الديربي",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%84%D8%A7%D8%AD-%D9%8A%D8%AA%D9%81%D9%88%D9%82-%D8%A8%D9%87-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2026-12-30T08:33:35Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "6f14e57ddd14dcb2",
+    "title": "خاص.. محاولات اللحظة الأخيرة للاحتفاظ بمحترف الهلال السعودي",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AE%D8%A7%D8%B5-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%AD%D8%B8%D8%A9-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%B8-%D8%A8%D9%85%D8%AD%D8%AA%D8%B1%D9%81-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2026-12-30T08:01:14Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "fc6320adf77232f0",
+    "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
+    "url": "https://aawsat.com/node/5358366",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2026-12-30T07:40:43Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
    {
     "id": "fd1b420f774848cf",
     "title": "عودة حذرة.. هل يشارك سالم الدوسري أمام النصر؟",
@@ -131,22 +223,6 @@
     "published_at": "2026-12-29T20:25:13Z",
     "topics": [
      "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "dc3934851dd0b234",
-    "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
-    "url": "https://aawsat.com/node/5358235",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-29T19:33:50Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
     ],
     "image_url": null
    },

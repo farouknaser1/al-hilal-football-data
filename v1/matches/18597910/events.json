@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:17:24Z",
+ "generated_at": "2026-12-30T09:31:55Z",
  "updated_at": "2026-12-29T22:17:18Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -31,7 +31,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 24,
@@ -66,7 +66,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 33,
@@ -95,7 +95,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 33,
@@ -124,7 +124,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 46,
@@ -159,7 +159,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 49,
@@ -194,7 +194,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 55,
@@ -496,7 +496,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 89,
@@ -566,7 +566,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 90,
@@ -595,7 +595,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "minute": 90,

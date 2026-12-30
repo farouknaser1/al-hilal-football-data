@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
- "updated_at": "2026-12-30T02:18:29Z",
+ "generated_at": "2026-12-30T09:31:55Z",
+ "updated_at": "2026-12-30T09:31:50Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -24,8 +24,85 @@
  "data": {
   "topic": "saudi-pro-league",
   "topic_ar": "أخبار دوري روشن",
-  "count": 39,
+  "count": 43,
   "articles": [
+   {
+    "id": "92c68524cc8fedf4",
+    "title": "«الخليج» يفاوض الصادق… ويترقب اللعب في «أرامكو»",
+    "url": "https://aawsat.com/node/5358407",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2026-12-30T09:02:45Z",
+    "topics": [
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "dd4c0cf58dbc2469",
+    "title": "سلاح يتفوق به النصر السعودي على الهلال قبل الديربي",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B3%D9%84%D8%A7%D8%AD-%D9%8A%D8%AA%D9%81%D9%88%D9%82-%D8%A8%D9%87-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2026-12-30T08:33:35Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "fc6320adf77232f0",
+    "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
+    "url": "https://aawsat.com/node/5358366",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2026-12-30T07:40:43Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "fa770b6a5caea33a",
+    "title": "الاتحاد يستعيد خدمات ريتشارد ريوس قبل مواجهة التعاون",
+    "url": "https://slaati.com/2026/12/30/p2889760.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T07:34:20Z",
+    "topics": [
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "8d7c24d0b27c6289",
+    "title": "قرار نهائي من لجنة الحكام بشأن لقطة تداخل عواد أمان على كاراسكو.. فيديو",
+    "url": "https://slaati.com/2026/12/30/p2889757.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T07:10:50Z",
+    "topics": [
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
    {
     "id": "cb69bc8996f69d10",
     "title": "6 قرارات بدائية.. أخطاء تحكيمية لا تغتفر في دوري روشن",
@@ -265,22 +342,6 @@
     },
     "published_at": "2026-12-29T19:37:22Z",
     "topics": [
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "dc3934851dd0b234",
-    "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
-    "url": "https://aawsat.com/node/5358235",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-29T19:33:50Z",
-    "topics": [
-     "al-hilal",
      "saudi-pro-league"
     ],
     "image_url": null

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
+ "generated_at": "2026-12-30T09:31:55Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -166,7 +166,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "away": {
@@ -620,7 +620,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-10-31T18:00:00Z",
     "match_date": "2026-10-31",
     "status": {
      "code": "FT",
@@ -655,10 +655,25 @@
      "home": 2,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -827,7 +842,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-10T12:30:00Z",
     "match_date": "2026-12-10",
     "status": {
      "code": "FT",
@@ -881,7 +896,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-10T14:45:00Z",
     "match_date": "2026-12-10",
     "status": {
      "code": "FT",
@@ -909,7 +924,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "score": {
@@ -935,7 +950,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-10T17:30:00Z",
     "match_date": "2026-12-10",
     "status": {
      "code": "FT",
@@ -978,60 +993,6 @@
     "detail_path": null
    },
    {
-    "id": 18597909,
-    "competition": {
-     "id": 87,
-     "name_en": "Saudi Pro League",
-     "name_ar": "دوري روشن السعودي",
-     "display_name": "دوري روشن السعودي",
-     "provider_name": "Saudi Arabian League",
-     "slug": "saudi-pro-league"
-    },
-    "season": "2026/27",
-    "stage": null,
-    "kickoff_utc": null,
-    "match_date": "2026-12-11",
-    "status": {
-     "code": "FT",
-     "name_en": "Full-time",
-     "name_ar": "انتهت",
-     "minute": null,
-     "is_live": false,
-     "is_finished": true,
-     "live_valid_until": null
-    },
-    "home": {
-     "id": 24588,
-     "name_en": "Al Ittihad",
-     "name_ar": "الاتحاد",
-     "display_name": "الاتحاد",
-     "short_name_en": "Ittihad",
-     "slug": "al-ittihad",
-     "logo_path": "assets/teams/24588.png",
-     "is_al_hilal": false
-    },
-    "away": {
-     "id": 24670,
-     "name_en": "Al Ahli",
-     "name_ar": "الأهلي",
-     "display_name": "الأهلي",
-     "short_name_en": "Ahli",
-     "slug": "al-ahli",
-     "logo_path": "assets/teams/24670.png",
-     "is_al_hilal": false
-    },
-    "score": {
-     "home": 1,
-     "away": 1
-    },
-    "half_time_score": null,
-    "penalty_score": null,
-    "winner": "draw",
-    "venue": null,
-    "al_hilal": null,
-    "detail_path": null
-   },
-   {
     "id": 18597912,
     "competition": {
      "id": 87,
@@ -1043,7 +1004,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-11T11:40:00Z",
     "match_date": "2026-12-11",
     "status": {
      "code": "FT",
@@ -1115,7 +1076,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1160,6 +1121,114 @@
     "detail_path": "matches/18597910.json"
    },
    {
+    "id": 18597909,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-11T17:30:00Z",
+    "match_date": "2026-12-11",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": "assets/teams/24588.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": "assets/teams/24670.png",
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 18597914,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-12-12T12:40:00Z",
+    "match_date": "2026-12-12",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 0,
+     "away": 0
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
     "id": 18597907,
     "competition": {
      "id": 87,
@@ -1171,7 +1240,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-12T14:25:00Z",
     "match_date": "2026-12-12",
     "status": {
      "code": "FT",
@@ -1225,7 +1294,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-12-12T16:00:00Z",
     "match_date": "2026-12-12",
     "status": {
      "code": "FT",
@@ -1243,7 +1312,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1263,60 +1332,6 @@
     "half_time_score": null,
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
-    "al_hilal": null,
-    "detail_path": null
-   },
-   {
-    "id": 18597914,
-    "competition": {
-     "id": 87,
-     "name_en": "Saudi Pro League",
-     "name_ar": "دوري روشن السعودي",
-     "display_name": "دوري روشن السعودي",
-     "provider_name": "Saudi Arabian League",
-     "slug": "saudi-pro-league"
-    },
-    "season": "2026/27",
-    "stage": null,
-    "kickoff_utc": null,
-    "match_date": "2026-12-12",
-    "status": {
-     "code": "FT",
-     "name_en": "Full-time",
-     "name_ar": "انتهت",
-     "minute": null,
-     "is_live": false,
-     "is_finished": true,
-     "live_valid_until": null
-    },
-    "home": {
-     "id": 24672,
-     "name_en": "NEOM",
-     "name_ar": "نيوم",
-     "display_name": "نيوم",
-     "short_name_en": "NEOM",
-     "slug": "neom",
-     "logo_path": null,
-     "is_al_hilal": false
-    },
-    "away": {
-     "id": 24675,
-     "name_en": "Al Taawoun",
-     "name_ar": "التعاون",
-     "display_name": "التعاون",
-     "short_name_en": "Taawoun",
-     "slug": "al-taawoun",
-     "logo_path": null,
-     "is_al_hilal": false
-    },
-    "score": {
-     "home": 0,
-     "away": 0
-    },
-    "half_time_score": null,
-    "penalty_score": null,
-    "winner": "draw",
     "venue": null,
     "al_hilal": null,
     "detail_path": null
@@ -1469,7 +1484,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1577,7 +1592,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "score": {
@@ -1749,7 +1764,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2036,7 +2051,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2240,7 +2255,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2420,7 +2435,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2512,7 +2527,7 @@
      "display_name": "الخلود",
      "short_name_en": "Al Kholood",
      "slug": "al-kholood",
-     "logo_path": null,
+     "logo_path": "assets/teams/24586.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2573,7 +2588,7 @@
      "display_name": "النصر",
      "short_name_en": "Nassr",
      "slug": "al-nassr",
-     "logo_path": null,
+     "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -2682,7 +2697,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "away": {
@@ -2998,7 +3013,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "score": null,
@@ -3185,7 +3200,7 @@
      "display_name": "الخليج",
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
-     "logo_path": null,
+     "logo_path": "assets/teams/24587.png",
      "is_al_hilal": false
     },
     "score": null,
