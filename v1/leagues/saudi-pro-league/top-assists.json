@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
- "updated_at": "2026-12-29T22:00:07Z",
+ "generated_at": "2026-12-31T18:52:45Z",
+ "updated_at": "2026-12-31T18:52:35Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /leagues/{id}/topassists"
@@ -104,6 +104,33 @@
     "goals": null,
     "penalties": null,
     "assists": 5,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 4,
+    "player": {
+     "name_en": "Álvaro Medrán",
+     "name_ar": null,
+     "display_name": "Álvaro Medrán",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": "assets/teams/24714.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": null,
+    "penalties": null,
+    "assists": 4,
     "yellow_cards": null,
     "red_cards": null,
     "total_cards": null
@@ -325,7 +352,34 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
+    "player": {
+     "name_en": "A. Sayoud",
+     "name_ar": null,
+     "display_name": "A. Sayoud",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": "assets/teams/24589.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": null,
+    "penalties": null,
+    "assists": 3,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 13,
     "player": {
      "name_en": "Abdulaziz Al Bishi",
      "name_ar": null,
@@ -352,34 +406,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
-    "player": {
-     "name_en": "Álvaro Medrán",
-     "name_ar": null,
-     "display_name": "Álvaro Medrán",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 24714,
-     "name_en": "Al Ettifaq",
-     "name_ar": "الاتفاق",
-     "display_name": "الاتفاق",
-     "short_name_en": "Ettifaq",
-     "slug": "al-ettifaq",
-     "logo_path": "assets/teams/24714.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": null,
-    "penalties": null,
-    "assists": 3,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Ângelo",
      "name_ar": null,
@@ -406,7 +433,34 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
+    "player": {
+     "name_en": "B. Celina",
+     "name_ar": null,
+     "display_name": "B. Celina",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": "assets/teams/24714.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": null,
+    "penalties": null,
+    "assists": 3,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 13,
     "player": {
      "name_en": "C. Bonsu Baah",
      "name_ar": null,
@@ -433,7 +487,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "H. Aouar",
      "name_ar": null,
@@ -460,7 +514,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "J. Domingues",
      "name_ar": null,
@@ -487,7 +541,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Jaime Seoane",
      "name_ar": null,
@@ -514,7 +568,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Óscar Rodríguez",
      "name_ar": null,
@@ -541,7 +595,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "R. Martínez",
      "name_ar": null,
@@ -568,7 +622,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "S. Benrahma",
      "name_ar": null,
@@ -595,7 +649,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Saud Al Rashed",
      "name_ar": null,
@@ -622,7 +676,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Sultan Mandash",
      "name_ar": "سلطان مندش",
@@ -649,7 +703,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "T. Reijnders",
      "name_ar": null,
@@ -676,7 +730,7 @@
     "total_cards": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "player": {
      "name_en": "Trincão",
      "name_ar": null,
@@ -703,7 +757,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "A. Koné",
      "name_ar": null,
@@ -730,7 +784,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "A. Lacazette",
      "name_ar": null,
@@ -757,34 +811,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
-    "player": {
-     "name_en": "A. Sayoud",
-     "name_ar": null,
-     "display_name": "A. Sayoud",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 24589,
-     "name_en": "Al Hazem",
-     "name_ar": "الحزم",
-     "display_name": "الحزم",
-     "short_name_en": "Hazem",
-     "slug": "al-hazem",
-     "logo_path": "assets/teams/24589.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": null,
-    "penalties": null,
-    "assists": 2,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Abdulaziz Al Faraj",
      "name_ar": null,
@@ -811,7 +838,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Abdullah Al Hamddan",
      "name_ar": null,
@@ -838,7 +865,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Ahmed Al Ghamdi",
      "name_ar": null,
@@ -865,7 +892,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Ahmed Al Nakhli",
      "name_ar": null,
@@ -892,7 +919,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Ahmed Al Shamrani",
      "name_ar": null,
@@ -919,7 +946,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Ahmed Bamasud",
      "name_ar": null,
@@ -946,7 +973,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Alexandre Mendy",
      "name_ar": null,
@@ -973,34 +1000,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
-    "player": {
-     "name_en": "B. Celina",
-     "name_ar": null,
-     "display_name": "B. Celina",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 24714,
-     "name_en": "Al Ettifaq",
-     "name_ar": "الاتفاق",
-     "display_name": "الاتفاق",
-     "short_name_en": "Ettifaq",
-     "slug": "al-ettifaq",
-     "logo_path": "assets/teams/24714.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": null,
-    "penalties": null,
-    "assists": 2,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "B. Mensah",
      "name_ar": null,
@@ -1027,7 +1027,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "D. Núñez",
      "name_ar": null,
@@ -1054,7 +1054,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "G. Ilenikhena",
      "name_ar": null,
@@ -1081,7 +1081,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Haroune Camara",
      "name_ar": null,
@@ -1108,7 +1108,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "J. Brownhill",
      "name_ar": null,
@@ -1135,7 +1135,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Jason",
      "name_ar": null,
@@ -1162,7 +1162,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Khalil Al Absi",
      "name_ar": null,
@@ -1189,7 +1189,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "M. Camara",
      "name_ar": null,
@@ -1216,7 +1216,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "M. Retegui",
      "name_ar": null,
@@ -1243,7 +1243,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Marwan Al Sahafi",
      "name_ar": null,
@@ -1270,7 +1270,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Mohammed Al Kuwaykibi",
      "name_ar": null,
@@ -1297,7 +1297,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Mohammed Al Qahtani",
      "name_ar": null,
@@ -1324,7 +1324,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Muhammad Sawaan",
      "name_ar": null,
@@ -1351,7 +1351,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Muhannad Al Shanqiti",
      "name_ar": null,
@@ -1378,7 +1378,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Nacho",
      "name_ar": null,
@@ -1405,7 +1405,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "O. Watkins",
      "name_ar": "أولي واتكينز",
@@ -1432,7 +1432,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "R. Ríos",
      "name_ar": null,
@@ -1459,7 +1459,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Ramzi Solan",
      "name_ar": null,
@@ -1486,7 +1486,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "S. Milinković-Savić",
      "name_ar": "سيرجي ميلينكوفيتش سافيتش",
@@ -1513,7 +1513,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Samú Costa",
      "name_ar": null,
@@ -1540,7 +1540,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "T. Bongonda",
      "name_ar": null,
@@ -1567,7 +1567,7 @@
     "total_cards": null
    },
    {
-    "rank": 26,
+    "rank": 28,
     "player": {
      "name_en": "Y. Carrasco",
      "name_ar": null,

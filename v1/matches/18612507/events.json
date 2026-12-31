@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
+ "generated_at": "2026-12-31T18:52:45Z",
  "updated_at": "2026-12-30T02:18:26Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -89,7 +89,7 @@
      "display_name": "Neftchi Fergana",
      "short_name_en": "Neftchi Fergana",
      "slug": "neftchi-fergana",
-     "logo_path": null,
+     "logo_path": "assets/teams/4968785.png",
      "is_al_hilal": false
     },
     "minute": 50,
@@ -147,7 +147,7 @@
      "display_name": "Neftchi Fergana",
      "short_name_en": "Neftchi Fergana",
      "slug": "neftchi-fergana",
-     "logo_path": null,
+     "logo_path": "assets/teams/4968785.png",
      "is_al_hilal": false
     },
     "minute": 70,
@@ -176,7 +176,7 @@
      "display_name": "Neftchi Fergana",
      "short_name_en": "Neftchi Fergana",
      "slug": "neftchi-fergana",
-     "logo_path": null,
+     "logo_path": "assets/teams/4968785.png",
      "is_al_hilal": false
     },
     "minute": 88,

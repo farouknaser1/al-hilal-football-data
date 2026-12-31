@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T11:11:19Z",
- "updated_at": "2026-12-31T11:11:19Z",
+ "generated_at": "2026-12-31T18:52:45Z",
+ "updated_at": "2026-12-31T18:52:45Z",
  "source": "SportAPI.ai",
  "source_endpoints": [],
  "source_updated_at": null,
@@ -15,16 +15,16 @@
  "data": {
   "overall": "ok",
   "overall_ar": "البيانات محدّثة",
-  "mode": "normal",
-  "last_run_at": "2026-12-31T11:11:08Z",
-  "last_full_success_at": "2026-12-31T11:11:08Z",
+  "mode": "league_day",
+  "last_run_at": "2026-12-31T18:52:33Z",
+  "last_full_success_at": "2026-12-31T18:52:33Z",
   "expected_interval_minutes": 15,
   "client_stale_after_minutes": 150,
   "quota": {
    "level": "normal",
-   "daily_used": 48,
+   "daily_used": 74,
    "daily_budget": 800,
-   "monthly_used": 228,
+   "monthly_used": 254,
    "monthly_budget": 6000
   },
   "datasets": [
@@ -38,7 +38,7 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-31T11:11:09Z",
+    "last_success_at": "2026-12-31T18:52:34Z",
     "last_changed_at": "2026-12-29T22:00:03Z",
     "last_error": null
    },
@@ -75,7 +75,7 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-31T11:11:09Z",
+    "last_success_at": "2026-12-31T18:52:34Z",
     "last_changed_at": "2026-12-29T22:00:04Z",
     "last_error": null
    },
@@ -86,8 +86,8 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-31T11:11:09Z",
-    "last_changed_at": "2026-12-29T22:00:03Z",
+    "last_success_at": "2026-12-31T18:52:34Z",
+    "last_changed_at": "2026-12-31T18:52:34Z",
     "last_error": null
    },
    {
@@ -97,8 +97,8 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-31T11:11:09Z",
-    "last_changed_at": "2026-12-31T11:11:09Z",
+    "last_success_at": "2026-12-31T18:52:34Z",
+    "last_changed_at": "2026-12-31T18:52:34Z",
     "last_error": null
    },
    {
@@ -108,8 +108,8 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-30T22:48:15Z",
-    "last_changed_at": "2026-12-29T22:00:07Z",
+    "last_success_at": "2026-12-31T18:52:35Z",
+    "last_changed_at": "2026-12-31T18:52:35Z",
     "last_error": null
    },
    {
@@ -119,8 +119,8 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-30T22:48:16Z",
-    "last_changed_at": "2026-12-29T22:00:07Z",
+    "last_success_at": "2026-12-31T18:52:35Z",
+    "last_changed_at": "2026-12-31T18:52:35Z",
     "last_error": null
    },
    {
@@ -130,8 +130,8 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2026-12-30T22:48:16Z",
-    "last_changed_at": "2026-12-29T22:00:08Z",
+    "last_success_at": "2026-12-31T18:52:35Z",
+    "last_changed_at": "2026-12-31T18:52:35Z",
     "last_error": null
    }
   ],

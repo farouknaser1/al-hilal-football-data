@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T11:11:19Z",
- "updated_at": "2026-12-31T11:11:19Z",
+ "generated_at": "2026-12-31T18:52:45Z",
+ "updated_at": "2026-12-31T18:52:45Z",
  "source": "SportAPI.ai",
  "source_endpoints": [],
  "source_updated_at": null,
@@ -63,8 +63,8 @@
     "schema_path": "../schemas/players.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:13Z",
-    "content_hash": "957c60e51f568748771ebf226352c6c26eb314dafd9cb0f80dd1fac14f5f73d7"
+    "updated_at": "2026-12-31T18:52:39Z",
+    "content_hash": "6a112d1c7cdfd0111767581a883fdeb68c689b67e974ba4936789a03309bf337"
    },
    {
     "path": "club/al-hilal/results.json",
@@ -72,7 +72,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-29T22:00:04Z",
-    "content_hash": "4739d38e6d507b7df5a4515a32c9ca77955007106e645fcc962e49c3768d3dd4"
+    "content_hash": "62f48309ebdae92f8cc3dc583eab96c7dd788bd6093f4ff52c69e832cd325d4e"
    },
    {
     "path": "club/al-hilal/squad.json",
@@ -87,8 +87,8 @@
     "schema_path": "../schemas/ranking.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-29T22:00:07Z",
-    "content_hash": "c44dd424a791dee80e209642bbdb33f48e0ec0fa61323bb6e6d1ef85b7c3db46"
+    "updated_at": "2026-12-31T18:52:35Z",
+    "content_hash": "b244cabd29c609387a6bfb4593bddba2bcbdcb5bb21ead67566f775c2a7072b8"
    },
    {
     "path": "leagues/saudi-pro-league.json",
@@ -103,72 +103,72 @@
     "schema_path": "../schemas/match-list.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:09Z",
-    "content_hash": "a97f325f00ea85259ec52f28806e314bc7dccd669361ce8e2c5744a50883436f"
+    "updated_at": "2026-12-31T18:52:34Z",
+    "content_hash": "97b0ec06770ea3482faf92b99596651e71c1209495197bc52fc2b0edc56900e4"
    },
    {
     "path": "leagues/saudi-pro-league/standings.json",
     "schema_path": "../schemas/standings.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-29T22:00:03Z",
-    "content_hash": "4294473996eb04d493ae2a5736beaffca2f31ca4b6a00a46ae9b7d4c55fd02a8"
+    "updated_at": "2026-12-31T18:52:34Z",
+    "content_hash": "1e8966602ef29f5ee1421c578c09bf4c86b68218d8d40d0d70a43ade3df542c9"
    },
    {
     "path": "leagues/saudi-pro-league/top-assists.json",
     "schema_path": "../schemas/ranking.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-29T22:00:07Z",
-    "content_hash": "2fa4d7025acdd0038b0c019a30c4277c49a450faab1093c0fe36c0ad6b7b4f67"
+    "updated_at": "2026-12-31T18:52:35Z",
+    "content_hash": "da0bcbca7a06235b5539e4988306ac5f749b7b081b543796387a825e3a323976"
    },
    {
     "path": "leagues/saudi-pro-league/top-cards.json",
     "schema_path": "../schemas/ranking.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-29T22:00:08Z",
-    "content_hash": "d3d4591fe8ae1a8a208f55aebcfa59fd6b28767c97241d047b307f9c43300dff"
+    "updated_at": "2026-12-31T18:52:35Z",
+    "content_hash": "4fa6cee8ff49d19670af25157300aefe3e1edf9a7a94f1c06659acbd50e8a914"
    },
    {
     "path": "leagues/saudi-pro-league/top-scorers.json",
     "schema_path": "../schemas/ranking.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-29T22:00:07Z",
-    "content_hash": "f9ed54d38cd4cc81cc24c5e2ed002479d36898f88e6914937bc07ba1674b12b7"
+    "updated_at": "2026-12-31T18:52:35Z",
+    "content_hash": "7dca3dcca4422c71b92dec9cf5d4f3238f3f0f2d4d7aedcf126edd9d2de547f5"
    },
    {
     "path": "matches/10266599.json",
     "schema_path": "../schemas/match.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "ce66b4d6a30fb3c72ce01d82a2d0e5593a919c0a1a24f6190db2778614d776ba"
+    "updated_at": "2026-12-31T18:52:35Z",
+    "content_hash": "47c6f0b78f2413f5b222373478647f7c581aaca15a9a3158bf2d81748dcd7f08"
    },
    {
     "path": "matches/10266599/events.json",
     "schema_path": "../schemas/match-events.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "216c1b0732617d2596d495916adcab8735a5a78bf1888fcc7d40431aa8c1168c"
    },
    {
     "path": "matches/10266599/lineups.json",
     "schema_path": "../schemas/match-lineups.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "b1085847429a18ccdc2fbe0ef34a3e314a5cc6ac6f1b6704471f3448d5ef5c0f"
    },
    {
     "path": "matches/10266599/statistics.json",
     "schema_path": "../schemas/match-statistics.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "6af9d3b67171dadfac9041fdcc5b56ef220369d4f00f080bac6a6d201c60248b"
    },
    {
     "path": "matches/10503821.json",
@@ -1168,7 +1168,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-30T02:18:26Z",
-    "content_hash": "e895efe0283ce78fcecffc3eb7174adf4b69ba99919005ec89d52678360877f0"
+    "content_hash": "a63be6bb5efaf44d50656b6f3af9439d9218d6330d63f75bd49ae28b6117e2dc"
    },
    {
     "path": "matches/18612507/events.json",
@@ -1176,7 +1176,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-30T02:18:26Z",
-    "content_hash": "2d2f9c71a36a48b27687b7b64c7209d37506c36f8e0c2dd2391a179c2a871251"
+    "content_hash": "65bc07b834362787fa4eae87db367c38327d2b6e7aa549d817ded59f262f8bc4"
    },
    {
     "path": "matches/18612507/lineups.json",
@@ -1184,7 +1184,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-30T02:18:27Z",
-    "content_hash": "1cc499f9c1a62abaa067fed950df8c4f8d8d473175f5b6b428b6d19d7ef28d2f"
+    "content_hash": "3611b76d460d100e32e5cdb34795e024e791da32bfa1364a4adf5a3ec253d77b"
    },
    {
     "path": "matches/18612507/statistics.json",
@@ -1200,7 +1200,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-29T22:17:18Z",
-    "content_hash": "b13b2ab2c503a5e83ab7fd07f4970ae6c4cbb2ff147fd985cfe8276b5d49d575"
+    "content_hash": "869b8027781977d0a74432b9fc3e98f8be0dc6211bb60001a0c2d7a4cdafd4d2"
    },
    {
     "path": "matches/18612534/events.json",
@@ -1208,7 +1208,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-29T22:17:18Z",
-    "content_hash": "36d18467843f056f4b78df3e451e0bd0b3fad3f350186cea644ef34d78088a49"
+    "content_hash": "d58e463b00852f67a4b8f18d8b4ddcab729042e2dfe20c6bd8544599376e1f6e"
    },
    {
     "path": "matches/18612534/lineups.json",
@@ -1216,7 +1216,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": "2026-12-29T22:17:19Z",
-    "content_hash": "67b11e53c4943be3d36c71240ae881213573d40b80f821e8e2a9005ccb7e256b"
+    "content_hash": "ac1252a75bed1c26d66d1f60fa7b7fd585fbdbe89bfe1420affddc6ff12093e1"
    },
    {
     "path": "matches/18612534/statistics.json",
@@ -1296,7 +1296,7 @@
     "status": "available",
     "is_stale": false,
     "updated_at": null,
-    "content_hash": "2ee16ef294766924a898407a4d08ba8a4f259a1071066cb84e231f66b75d470f"
+    "content_hash": "c4c2e5b3595468733a4ff2a645fb0b6032e3da4a10e3c3ee49c69375e20c2b6d"
    },
    {
     "path": "matches/1967880/events.json",
@@ -1711,39 +1711,39 @@
     "schema_path": "../schemas/match.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "7a9652b7454ba373944019f1d72b76ed3098390e45b48df2f4827950b758cb96"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "fdaf5e109c0c372a6aabfd8f40a456a423cf073315634ab0db40bd4f1992fdd3"
    },
    {
     "path": "matches/9653279/events.json",
     "schema_path": "../schemas/match-events.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "a752e14df67c9806afe50ae04689cac08442ce936b625ae4fac3fb2afe76a01e"
    },
    {
     "path": "matches/9653279/lineups.json",
     "schema_path": "../schemas/match-lineups.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:37Z",
+    "content_hash": "b164a5749300c90fde8f54778e7b904ddba806c1903756d50f638fa7e22c6e65"
    },
    {
     "path": "matches/9653279/statistics.json",
     "schema_path": "../schemas/match-statistics.schema.json",
-    "status": "not_collected",
+    "status": "available",
     "is_stale": false,
-    "updated_at": null,
-    "content_hash": "4fd782637a9138e4c77d0467b1c9ddfd48c5eb4146dea044ccf4d1e5cd10491d"
+    "updated_at": "2026-12-31T18:52:36Z",
+    "content_hash": "14da5e625238b8fb15ccb8d6f35ed3c238eb7bbe8216c0eb57e2bd61656ad832"
    },
    {
     "path": "meta/data-status.json",
     "schema_path": "../schemas/data-status.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:19Z",
+    "updated_at": "2026-12-31T18:52:45Z",
     "content_hash": null
    },
    {
@@ -1751,16 +1751,16 @@
     "schema_path": "../schemas/news-list.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:15Z",
-    "content_hash": "f6419824775924ed0cadcae0f0c463dad5212955a3c2a9dfaefe599d653412e2"
+    "updated_at": "2026-12-31T18:52:41Z",
+    "content_hash": "d90f69d2e2b2e9ee410fc36f4321c9f2e3ca296288a647170adc7eb29571cf02"
    },
    {
     "path": "news/saudi-pro-league.json",
     "schema_path": "../schemas/news-list.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:15Z",
-    "content_hash": "fc55f9307334ac5498bd43f1ea8455732b40831f6da137b2e0c0d93a18bc62bc"
+    "updated_at": "2026-12-31T18:52:41Z",
+    "content_hash": "c7ff3a113a52a98212fb76d2df035137cb0a1476d88e92f653812b8814f8cdba"
    },
    {
     "path": "videos/channels.json",
@@ -1775,8 +1775,8 @@
     "schema_path": "../schemas/video-list.schema.json",
     "status": "available",
     "is_stale": false,
-    "updated_at": "2026-12-31T11:11:13Z",
-    "content_hash": "2faf4254e7c536773482deb2b17e7056a02f438ed2ced6331308998caff49be8"
+    "updated_at": "2026-12-31T18:52:39Z",
+    "content_hash": "8ae30e88c01cb48d35a088b092a98db04a2263a777a36dbb2c21930a5f2ee2db"
    }
   ]
  }

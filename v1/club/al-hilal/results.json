@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T11:11:19Z",
+ "generated_at": "2026-12-31T18:52:45Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -284,7 +284,7 @@
      "display_name": "العين",
      "short_name_en": "Al Ain",
      "slug": "al-ain",
-     "logo_path": null,
+     "logo_path": "assets/teams/1339505.png",
      "is_al_hilal": false
     },
     "score": {
@@ -500,7 +500,7 @@
      "display_name": "Neftchi Fergana",
      "short_name_en": "Neftchi Fergana",
      "slug": "neftchi-fergana",
-     "logo_path": null,
+     "logo_path": "assets/teams/4968785.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1350,7 +1350,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-09-01T18:00:00Z",
     "match_date": "2026-09-01",
     "status": {
      "code": "FT",
@@ -1385,10 +1385,25 @@
      "home": 3,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 2,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -1409,7 +1424,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-08-28T18:00:00Z",
     "match_date": "2026-08-28",
     "status": {
      "code": "FT",
@@ -1444,10 +1459,25 @@
      "home": 1,
      "away": 5
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 5
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Prince Nayef Sports City Stadium",
+      "name_ar": null,
+      "display_name": "Prince Nayef Sports City Stadium"
+     },
+     "city": {
+      "name_en": "Saihat",
+      "name_ar": "سيهات",
+      "display_name": "سيهات"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -2027,7 +2057,7 @@
      "display_name": "ضمك",
      "short_name_en": null,
      "slug": null,
-     "logo_path": null,
+     "logo_path": "assets/teams/24671.png",
      "is_al_hilal": false
     },
     "score": {
