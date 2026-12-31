@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
- "updated_at": "2026-12-30T22:48:22Z",
+ "generated_at": "2026-12-31T03:08:42Z",
+ "updated_at": "2026-12-31T03:08:38Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -24,8 +24,103 @@
  "data": {
   "topic": "al-hilal",
   "topic_ar": "أخبار الهلال",
-  "count": 62,
+  "count": 69,
   "articles": [
+   {
+    "id": "cc27e58f634ae0a3",
+    "title": "عكس النصر.. جهاز الهلال في أزمة بسبب كثرة النجوم قبل الديربي",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%83%D8%B3-%D8%A7%D9%84%D9%86%D8%B5%D8%B1--%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%94%D8%B2%D9%85%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%83%D8%AB%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A/bltb71900c1f81752c7",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2026-12-30T23:27:23Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "5972f89a27744dcc",
+    "title": "عدنان جستنيه ينتقد صفقة فينالدوم ويطالب باستقطاب مالكوم.. فيديو",
+    "url": "https://slaati.com/2026/12/31/p2889990.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T23:20:25Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "407d82cd217c2323",
+    "title": "عبدالله فلاته: الدوري يحتاج فوز النصر على الهلال لمزيد من الإثارة.. فيديو",
+    "url": "https://slaati.com/2026/12/31/p2889986.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T23:17:23Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "2ce6c1c91b1b03c7",
+    "title": "شكوك حول مشاركة راكان الغامدي مع النصر أمام الهلال",
+    "url": "https://slaati.com/2026/12/31/p2889988.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T23:09:49Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "d6703cd949b7caf7",
+    "title": "من النجوم إلى الشباب.. إصابة جديدة تهز النصر قبل ديربي الهلال",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8--%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/blt729735eebf0341bc",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2026-12-30T23:04:44Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f22c3b691ba1411b",
+    "title": "الغيامة: إصابات النصر تزيد صعوبة مهمته قبل الديربي .. فيديو",
+    "url": "https://slaati.com/2026/12/31/p2889983.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2026-12-30T22:51:39Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
    {
     "id": "c63e222ff0434d1e",
     "title": "النصر والهلال يحاولان كسر عادة متكررة ترافق ديربي الأول بارك",
@@ -86,6 +181,21 @@
     "topics": [
      "al-hilal",
      "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "3a6fd321dc863e33",
+    "title": "راكان أزمة.. سالم يناور",
+    "url": "https://arriyadiyah.com/908228",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2026-12-30T22:09:26Z",
+    "topics": [
+     "al-hilal"
     ],
     "image_url": null
    },

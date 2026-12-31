@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
- "updated_at": null,
+ "generated_at": "2026-12-31T03:08:42Z",
+ "updated_at": "2026-12-31T03:08:34Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-12-11T01:07:35Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -25,7 +27,7 @@
    },
    "season": "2026/27",
    "stage": null,
-   "kickoff_utc": null,
+   "kickoff_utc": "2026-09-12T15:50:00Z",
    "match_date": "2026-09-12",
    "status": {
     "code": "FT",
@@ -60,10 +62,25 @@
     "home": 0,
     "away": 6
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 0,
+    "away": 3
+   },
    "penalty_score": null,
    "winner": "away",
-   "venue": null,
+   "venue": {
+    "stadium": {
+     "name_en": "King Abdullah Sport City Stadium",
+     "name_ar": null,
+     "display_name": "King Abdullah Sport City Stadium"
+    },
+    "city": {
+     "name_en": "Burayda",
+     "name_ar": null,
+     "display_name": "Burayda"
+    },
+    "basis": "home_club_stadium"
+   },
    "al_hilal": {
     "side": "away",
     "side_ar": "خارج أرضه",
@@ -72,21 +89,31 @@
    },
    "detail_path": "matches/11616834.json"
   },
-  "home_coach": null,
-  "away_coach": null,
-  "kickoff_basis": null,
+  "home_coach": {
+   "name_en": "Vuk Rašović",
+   "name_ar": null,
+   "display_name": "Vuk Rašović",
+   "name_ar_status": null
+  },
+  "away_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/11616834/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/11616834/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/11616834/statistics.json",
-    "status": "not_collected"
+    "status": "available"
    }
   }
  }

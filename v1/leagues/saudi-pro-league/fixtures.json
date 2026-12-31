@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
+ "generated_at": "2026-12-31T03:08:42Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -384,7 +384,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-09-12T15:50:00Z",
     "match_date": "2026-09-12",
     "status": {
      "code": "FT",
@@ -419,10 +419,25 @@
      "home": 0,
      "away": 6
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 3
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "King Abdullah Sport City Stadium",
+      "name_ar": null,
+      "display_name": "King Abdullah Sport City Stadium"
+     },
+     "city": {
+      "name_en": "Burayda",
+      "name_ar": null,
+      "display_name": "Burayda"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",

@@ -1,16 +1,668 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2026-12-31T03:08:42Z",
+ "updated_at": "2026-12-31T03:08:35Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/lineups"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18612456,
+  "home": {
+   "team": {
+    "id": 24674,
+    "name_en": "Al Hilal",
+    "name_ar": "الهلال",
+    "display_name": "الهلال",
+    "short_name_en": "Hilal",
+    "slug": "al-hilal",
+    "logo_path": "assets/teams/24674.png",
+    "is_al_hilal": true
+   },
+   "starting_xi": [
+    {
+     "player": {
+      "name_en": "Yassine Bounou",
+      "name_ar": "ياسين بونو",
+      "display_name": "ياسين بونو",
+      "name_ar_status": "common_usage",
+      "id": 60252
+     },
+     "position_en": "Goalkeeper",
+     "position_ar": "حارس مرمى",
+     "shirt_number": 37,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Mohammed Mahzari",
+      "name_ar": null,
+      "display_name": "Mohammed Mahzari",
+      "name_ar_status": null,
+      "id": 60262
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 2,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Nasser Al-Dawsari",
+      "name_ar": "ناصر الدوسري",
+      "display_name": "ناصر الدوسري",
+      "name_ar_status": "common_usage",
+      "id": 60271
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 6,
+     "is_captain": false,
+     "minutes_played": 66
+    },
+    {
+     "player": {
+      "name_en": "Rúben Neves",
+      "name_ar": "روبن نيفيز",
+      "display_name": "روبن نيفيز",
+      "name_ar_status": "common_usage",
+      "id": 60268
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 8,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Kalidou Koulibaly",
+      "name_ar": "كاليدو كوليبالي",
+      "display_name": "كاليدو كوليبالي",
+      "name_ar_status": "common_usage",
+      "id": 60256
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 3,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Yusuf Akcicek",
+      "name_ar": null,
+      "display_name": "Yusuf Akcicek",
+      "name_ar_status": null,
+      "id": 60263
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 4,
+     "is_captain": false,
+     "minutes_played": 66
+    },
+    {
+     "player": {
+      "name_en": "Sergej Milinkovic-Savic",
+      "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+      "display_name": "سيرجي ميلينكوفيتش سافيتش",
+      "name_ar_status": "common_usage",
+      "id": 60269
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 22,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Saïmon Bouabré",
+      "name_ar": null,
+      "display_name": "Saïmon Bouabré",
+      "name_ar_status": null,
+      "id": 60275
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 70,
+     "is_captain": false,
+     "minutes_played": 66
+    },
+    {
+     "player": {
+      "name_en": "Kader Meïté",
+      "name_ar": null,
+      "display_name": "Kader Meïté",
+      "name_ar_status": null,
+      "id": 60283
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 75,
+     "is_captain": false,
+     "minutes_played": 81
+    },
+    {
+     "player": {
+      "name_en": "Gabriel Martinelli",
+      "name_ar": "غابرييل مارتينيلي",
+      "display_name": "غابرييل مارتينيلي",
+      "name_ar_status": "common_usage",
+      "id": 60278
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 7,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Crysencio Summerville",
+      "name_ar": null,
+      "display_name": "Crysencio Summerville",
+      "name_ar_status": null,
+      "id": 60279
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 38,
+     "is_captain": false,
+     "minutes_played": 90
+    }
+   ],
+   "substitutes": [
+    {
+     "player": {
+      "name_en": "Mohammed Al-Yami",
+      "name_ar": "محمد اليامي",
+      "display_name": "محمد اليامي",
+      "name_ar_status": "common_usage",
+      "id": 60254
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 17,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Murad Al Hawsawi",
+      "name_ar": null,
+      "display_name": "Murad Al Hawsawi",
+      "name_ar_status": null,
+      "id": 60276
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 18,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Moteb Al-Harbi",
+      "name_ar": "متعب الحربي",
+      "display_name": "متعب الحربي",
+      "name_ar_status": "common_usage",
+      "id": 60261
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 24,
+     "is_captain": false,
+     "minutes_played": 24
+    },
+    {
+     "player": {
+      "name_en": "Sultan Mandash",
+      "name_ar": "سلطان مندش",
+      "display_name": "سلطان مندش",
+      "name_ar_status": "common_usage",
+      "id": 60280
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 27,
+     "is_captain": false,
+     "minutes_played": 24
+    },
+    {
+     "player": {
+      "name_en": "Mohamed Kanno",
+      "name_ar": "محمد كنو",
+      "display_name": "محمد كنو",
+      "name_ar_status": "common_usage",
+      "id": 60270
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 28,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Mohammed Al-Owais",
+      "name_ar": "محمد العويس",
+      "display_name": "محمد العويس",
+      "name_ar_status": "common_usage",
+      "id": 60253
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 33,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Mohammed Al-Sarnoukh",
+      "name_ar": null,
+      "display_name": "Mohammed Al-Sarnoukh",
+      "name_ar_status": null,
+      "id": 60266
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 73,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Nawaf Al-Habshi",
+      "name_ar": null,
+      "display_name": "Nawaf Al-Habshi",
+      "name_ar_status": null,
+      "id": 60274
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 77,
+     "is_captain": false,
+     "minutes_played": 9
+    },
+    {
+     "player": {
+      "name_en": "Hassan Al-Tambakti",
+      "name_ar": "حسان تمبكتي",
+      "display_name": "حسان تمبكتي",
+      "name_ar_status": "common_usage",
+      "id": 60258
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 87,
+     "is_captain": false,
+     "minutes_played": 24
+    },
+    {
+     "player": {
+      "name_en": "Abdullah Safoud Alemzi",
+      "name_ar": null,
+      "display_name": "Abdullah Safoud Alemzi",
+      "name_ar_status": null,
+      "id": 60272
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 93,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Suhayb Alzaid",
+      "name_ar": null,
+      "display_name": "Suhayb Alzaid",
+      "name_ar_status": null,
+      "id": 60273
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 96,
+     "is_captain": false,
+     "minutes_played": 0
+    }
+   ]
+  },
+  "away": {
+   "team": {
+    "id": 2367372,
+    "name_en": "Al Gharafa",
+    "name_ar": "الغرافة",
+    "display_name": "الغرافة",
+    "short_name_en": "Gharafa",
+    "slug": "al-gharafa",
+    "logo_path": null,
+    "is_al_hilal": false
+   },
+   "starting_xi": [
+    {
+     "player": {
+      "name_en": "Ahmed Kone",
+      "name_ar": null,
+      "display_name": "Ahmed Kone",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Goalkeeper",
+     "position_ar": "حارس مرمى",
+     "shirt_number": 31,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Abdulrahman Faiz Al Rashidi",
+      "name_ar": null,
+      "display_name": "Abdulrahman Faiz Al Rashidi",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 2,
+     "is_captain": false,
+     "minutes_played": 62
+    },
+    {
+     "player": {
+      "name_en": "Saifeldeen Fadlalla",
+      "name_ar": null,
+      "display_name": "Saifeldeen Fadlalla",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 23,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Seydou Sano",
+      "name_ar": null,
+      "display_name": "Seydou Sano",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 4,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Jang Hyun-Soo",
+      "name_ar": null,
+      "display_name": "Jang Hyun-Soo",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 20,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Ayoub Al-Oui",
+      "name_ar": null,
+      "display_name": "Ayoub Al-Oui",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Defender",
+     "position_ar": "مدافع",
+     "shirt_number": 18,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Fabricio Diaz",
+      "name_ar": null,
+      "display_name": "Fabricio Diaz",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 29,
+     "is_captain": false,
+     "minutes_played": 82
+    },
+    {
+     "player": {
+      "name_en": "Ferjani Sassi",
+      "name_ar": null,
+      "display_name": "Ferjani Sassi",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Midfielder",
+     "position_ar": "لاعب وسط",
+     "shirt_number": 13,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Frank Magri",
+      "name_ar": null,
+      "display_name": "Frank Magri",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 9,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Ismaël Bennacer",
+      "name_ar": null,
+      "display_name": "Ismaël Bennacer",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 10,
+     "is_captain": false,
+     "minutes_played": 90
+    },
+    {
+     "player": {
+      "name_en": "Adam Ounas",
+      "name_ar": null,
+      "display_name": "Adam Ounas",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Striker",
+     "position_ar": "مهاجم صريح",
+     "shirt_number": 96,
+     "is_captain": false,
+     "minutes_played": 69
+    }
+   ],
+   "substitutes": [
+    {
+     "player": {
+      "name_en": "Khalifa Abu Baker",
+      "name_ar": null,
+      "display_name": "Khalifa Abu Baker",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 1,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Dame Traoré",
+      "name_ar": null,
+      "display_name": "Dame Traoré",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 6,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Florinel Coman",
+      "name_ar": null,
+      "display_name": "Florinel Coman",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 7,
+     "is_captain": false,
+     "minutes_played": 28
+    },
+    {
+     "player": {
+      "name_en": "Amro Abdelfatah",
+      "name_ar": null,
+      "display_name": "Amro Abdelfatah",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 11,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Abdirashid Saeed Hassan",
+      "name_ar": null,
+      "display_name": "Abdirashid Saeed Hassan",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 22,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Rayyan Al Ali",
+      "name_ar": null,
+      "display_name": "Rayyan Al Ali",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 26,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Mason Holgate",
+      "name_ar": null,
+      "display_name": "Mason Holgate",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 27,
+     "is_captain": false,
+     "minutes_played": 8
+    },
+    {
+     "player": {
+      "name_en": "Mahmood Gamal",
+      "name_ar": null,
+      "display_name": "Mahmood Gamal",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 34,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Rayyan Faragalla",
+      "name_ar": null,
+      "display_name": "Rayyan Faragalla",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 49,
+     "is_captain": false,
+     "minutes_played": 0
+    },
+    {
+     "player": {
+      "name_en": "Alaaeddin Hassan",
+      "name_ar": null,
+      "display_name": "Alaaeddin Hassan",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 90,
+     "is_captain": false,
+     "minutes_played": 21
+    },
+    {
+     "player": {
+      "name_en": "Amjed Nasar Mohamed",
+      "name_ar": null,
+      "display_name": "Amjed Nasar Mohamed",
+      "name_ar_status": null,
+      "id": null
+     },
+     "position_en": "Substitute",
+     "position_ar": "بديل",
+     "shirt_number": 97,
+     "is_captain": false,
+     "minutes_played": 0
+    }
+   ]
+  }
+ }
 }
