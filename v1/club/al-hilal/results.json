@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T03:08:42Z",
+ "generated_at": "2026-12-31T11:11:19Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -718,7 +718,7 @@
      "display_name": "الشمال",
      "short_name_en": "Al-Shamal",
      "slug": "al-shamal",
-     "logo_path": null,
+     "logo_path": "assets/teams/4968787.png",
      "is_al_hilal": false
     },
     "away": {
@@ -932,7 +932,7 @@
      "display_name": "السد",
      "short_name_en": "Sadd",
      "slug": "al-sadd",
-     "logo_path": null,
+     "logo_path": "assets/teams/1338473.png",
      "is_al_hilal": false
     },
     "away": {
@@ -1202,7 +1202,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-09-07T18:00:00Z",
     "match_date": "2026-09-07",
     "status": {
      "code": "FT",
@@ -1237,10 +1237,25 @@
      "home": 0,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 2
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",
@@ -1261,7 +1276,7 @@
     },
     "season": "2026/27",
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-09-04T18:00:00Z",
     "match_date": "2026-09-04",
     "status": {
      "code": "FT",
@@ -1296,10 +1311,25 @@
      "home": 0,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Shabab Club Stadium, Riyadh",
+      "name_ar": null,
+      "display_name": "Al-Shabab Club Stadium, Riyadh"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -2056,7 +2086,7 @@
      "display_name": "السد",
      "short_name_en": "Sadd",
      "slug": "al-sadd",
-     "logo_path": null,
+     "logo_path": "assets/teams/1338473.png",
      "is_al_hilal": false
     },
     "score": {

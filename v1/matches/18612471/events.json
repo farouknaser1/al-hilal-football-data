@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
+ "generated_at": "2026-12-31T11:11:19Z",
  "updated_at": "2026-12-30T22:48:17Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -31,7 +31,7 @@
      "display_name": "السد",
      "short_name_en": "Sadd",
      "slug": "al-sadd",
-     "logo_path": null,
+     "logo_path": "assets/teams/1338473.png",
      "is_al_hilal": false
     },
     "minute": 18,
@@ -170,7 +170,7 @@
      "display_name": "السد",
      "short_name_en": "Sadd",
      "slug": "al-sadd",
-     "logo_path": null,
+     "logo_path": "assets/teams/1338473.png",
      "is_al_hilal": false
     },
     "minute": 90,
