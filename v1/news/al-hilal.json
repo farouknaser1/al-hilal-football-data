@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T00:15:52Z",
- "updated_at": "2027-01-01T00:15:48Z",
+ "generated_at": "2027-01-01T07:07:19Z",
+ "updated_at": "2027-01-01T07:07:14Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -26,6 +26,22 @@
   "topic_ar": "أخبار الهلال",
   "count": 100,
   "articles": [
+   {
+    "id": "c9e123433257ec4a",
+    "title": "موعد مباراة الهلال والنصر اليوم في الدوري السعودي 2026-27",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-2026-27",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-01T07:00:29Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
    {
     "id": "7ea4b9ea96f8c6bb",
     "title": "حكام الديربي... ماذا تقول أرقام 6 عقود؟",
@@ -1574,22 +1590,6 @@
     "published_at": "2026-12-30T08:01:14Z",
     "topics": [
      "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "fc6320adf77232f0",
-    "title": "ديربي الرياض... كيف انقلبت موازين التفوق التاريخي؟",
-    "url": "https://aawsat.com/node/5358366",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-30T07:40:43Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
     ],
     "image_url": null
    }
