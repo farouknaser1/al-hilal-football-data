@@ -1,16 +1,634 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-01T00:15:52Z",
+ "updated_at": "2027-01-01T00:15:44Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": "2026/27",
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 9074071,
+  "count": 19,
+  "events": [
+   {
+    "id": 22711110,
+    "type": "penalty_goal",
+    "name_en": "Penalty goal",
+    "name_ar": "هدف من ركلة جزاء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 19,
+    "stoppage_minute": null,
+    "minute_label": "19'",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Penalty"
+   },
+   {
+    "id": 22711111,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 26,
+    "stoppage_minute": null,
+    "minute_label": "26'",
+    "player": {
+     "name_en": "Malcom",
+     "name_ar": null,
+     "display_name": "Malcom",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 22711112,
+    "type": "penalty_goal",
+    "name_en": "Penalty goal",
+    "name_ar": "هدف من ركلة جزاء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 28,
+    "stoppage_minute": null,
+    "minute_label": "28'",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": "Penalty"
+   },
+   {
+    "id": 18976985,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 59,
+    "stoppage_minute": null,
+    "minute_label": "59'",
+    "player": {
+     "name_en": "Jaime Seoane",
+     "name_ar": null,
+     "display_name": "Jaime Seoane",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 22711114,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 59,
+    "stoppage_minute": null,
+    "minute_label": "59'",
+    "player": {
+     "name_en": "Alexandre Mendy",
+     "name_ar": null,
+     "display_name": "Alexandre Mendy",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 18976987,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 62,
+    "stoppage_minute": null,
+    "minute_label": "62'",
+    "player": {
+     "name_en": "Abdullah Al Mogren",
+     "name_ar": null,
+     "display_name": "Abdullah Al Mogren",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 18976986,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 64,
+    "stoppage_minute": null,
+    "minute_label": "64'",
+    "player": {
+     "name_en": "C. Bassogog",
+     "name_ar": null,
+     "display_name": "C. Bassogog",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 22711115,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 64,
+    "stoppage_minute": null,
+    "minute_label": "64'",
+    "player": {
+     "name_en": "T. Bongonda",
+     "name_ar": null,
+     "display_name": "T. Bongonda",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 23541277,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 65,
+    "stoppage_minute": null,
+    "minute_label": "65'",
+    "player": {
+     "name_en": "Ahmad Al Mhemaid",
+     "name_ar": null,
+     "display_name": "Ahmad Al Mhemaid",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Abdullah Al Mogren",
+     "name_ar": null,
+     "display_name": "Abdullah Al Mogren",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23541276,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "M. Meïté",
+     "name_ar": null,
+     "display_name": "M. Meïté",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23541275,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 71,
+    "stoppage_minute": null,
+    "minute_label": "71'",
+    "player": {
+     "name_en": "Nasser Al Dawsari",
+     "name_ar": "ناصر الدوسري",
+     "display_name": "ناصر الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60271
+    },
+    "player_out": {
+     "name_en": "Mohamed Kanno",
+     "name_ar": "محمد كنو",
+     "display_name": "محمد كنو",
+     "name_ar_status": "common_usage",
+     "id": 60270
+    },
+    "detail": null
+   },
+   {
+    "id": 23541278,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 71,
+    "stoppage_minute": null,
+    "minute_label": "71'",
+    "player": {
+     "name_en": "A. Ella",
+     "name_ar": null,
+     "display_name": "A. Ella",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Abdulrahman Al Sharif",
+     "name_ar": null,
+     "display_name": "Abdulrahman Al Sharif",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23541280,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 71,
+    "stoppage_minute": null,
+    "minute_label": "71'",
+    "player": {
+     "name_en": "Eid Al Muwallad",
+     "name_ar": null,
+     "display_name": "Eid Al Muwallad",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "T. Bongonda",
+     "name_ar": null,
+     "display_name": "T. Bongonda",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23541279,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "Ayman Fallatah",
+     "name_ar": null,
+     "display_name": "Ayman Fallatah",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "Jaime Seoane",
+     "name_ar": null,
+     "display_name": "Jaime Seoane",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 23541281,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "away",
+    "team": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "Saud Haddad",
+     "name_ar": null,
+     "display_name": "Saud Haddad",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": {
+     "name_en": "C. Bassogog",
+     "name_ar": null,
+     "display_name": "C. Bassogog",
+     "name_ar_status": null,
+     "id": null
+    },
+    "detail": null
+   },
+   {
+    "id": 22711113,
+    "type": "penalty_goal",
+    "name_en": "Penalty goal",
+    "name_ar": "هدف من ركلة جزاء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 82,
+    "stoppage_minute": null,
+    "minute_label": "82'",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": "Penalty"
+   },
+   {
+    "id": 23541273,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 84,
+    "stoppage_minute": null,
+    "minute_label": "84'",
+    "player": {
+     "name_en": "Meshal Al Dawood",
+     "name_ar": null,
+     "display_name": "Meshal Al Dawood",
+     "name_ar_status": null,
+     "id": 60265
+    },
+    "player_out": {
+     "name_en": "Ali Lajami",
+     "name_ar": "علي لاجامي",
+     "display_name": "علي لاجامي",
+     "name_ar_status": "common_usage",
+     "id": 60259
+    },
+    "detail": null
+   },
+   {
+    "id": 23541274,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 84,
+    "stoppage_minute": null,
+    "minute_label": "84'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": {
+     "name_en": "C. Summerville",
+     "name_ar": null,
+     "display_name": "C. Summerville",
+     "name_ar_status": null,
+     "id": 60279
+    },
+    "detail": null
+   },
+   {
+    "id": 23541272,
+    "type": "substitution",
+    "name_en": "Substitution",
+    "name_ar": "تبديل",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 89,
+    "stoppage_minute": null,
+    "minute_label": "89'",
+    "player": {
+     "name_en": "Murad Al Hawsawi",
+     "name_ar": null,
+     "display_name": "Murad Al Hawsawi",
+     "name_ar_status": null,
+     "id": 60276
+    },
+    "player_out": {
+     "name_en": "Moteb Al Harbi",
+     "name_ar": "متعب الحربي",
+     "display_name": "متعب الحربي",
+     "name_ar_status": "common_usage",
+     "id": 60261
+    },
+    "detail": null
+   }
+  ]
+ }
 }

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T22:48:27Z",
- "updated_at": "2026-12-30T22:48:20Z",
+ "generated_at": "2027-01-01T00:15:52Z",
+ "updated_at": "2027-01-01T00:15:46Z",
  "source": "YouTube",
  "source_endpoints": [
   "youtube/v3/channels"
@@ -26,8 +26,8 @@
     "url": "https://www.youtube.com/channel/UChM_8YeNCava2-OSbgbpe_w",
     "thumbnail_url": "https://yt3.ggpht.com/zGyeJ15NYj87QHWDmtEjSKkkIs-OtLpy2W6Ft2_cPdaFFdmRdVEla3MOk29I7VHKK22rDdZ7=s800-c-k-c0x00ffffff-no-rj",
     "subscriber_count": 2640000,
-    "video_count": 5249,
-    "view_count": 843360796
+    "video_count": 5251,
+    "view_count": 843596854
    }
   ]
  }

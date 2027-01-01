@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T18:52:45Z",
- "updated_at": "2026-12-31T18:52:39Z",
+ "generated_at": "2027-01-01T00:15:52Z",
+ "updated_at": "2027-01-01T00:15:46Z",
  "source": "YouTube",
  "source_endpoints": [
   "youtube/v3/playlistItems",
@@ -19,6 +19,44 @@
   "count": 100,
   "videos": [
    {
+    "id": "kTkdmhon3yc",
+    "channel_id": "UChM_8YeNCava2-OSbgbpe_w",
+    "channel_title": "نادي الهلال السعودي - AlHilal Saudi Club",
+    "title": "نختتم التحضيرات لأولى مواجهات العام الجديد ⚽️✅",
+    "description": "‏‏🎥 اشترك في قناة نادي الهلال عبر \"يوتيوب\" وكن في قلب الحدث مع الزعماء 💙\n\nhttps://www.youtube.com/@alhilal/featured?sub_confirmation=1\n\n📲 تابع منصات التواصل الاجتماعي لنادي #الهلال عبر:\n\nإكس: https://x.com/alhilal_fc\nإنستقرام: https://www.instagram.com/alhilal/\nسناب شات: https://www.snapchat.com/alhilal/\nتيك توك: https://www.tiktok.com/@alhilal                                    \n فيس بوك: https://www.facebook.com/AlhilalFC/",
+    "published_at": "2026-12-31T21:12:48Z",
+    "duration_seconds": 117,
+    "live_status": "none",
+    "live_status_ar": null,
+    "scheduled_start_at": null,
+    "url": "https://www.youtube.com/watch?v=kTkdmhon3yc",
+    "embed_url": "https://www.youtube.com/embed/kTkdmhon3yc",
+    "thumbnail_url": "https://i.ytimg.com/vi/kTkdmhon3yc/maxresdefault.jpg",
+    "thumbnail_medium_url": "https://i.ytimg.com/vi/kTkdmhon3yc/mqdefault.jpg",
+    "view_count": 3616,
+    "like_count": 337,
+    "comment_count": 30
+   },
+   {
+    "id": "ZPq_TNjIVpw",
+    "channel_id": "UChM_8YeNCava2-OSbgbpe_w",
+    "channel_title": "نادي الهلال السعودي - AlHilal Saudi Club",
+    "title": "A new year and endless ambition 🎬💙",
+    "description": "",
+    "published_at": "2026-12-31T20:57:51Z",
+    "duration_seconds": 35,
+    "live_status": "none",
+    "live_status_ar": null,
+    "scheduled_start_at": null,
+    "url": "https://www.youtube.com/watch?v=ZPq_TNjIVpw",
+    "embed_url": "https://www.youtube.com/embed/ZPq_TNjIVpw",
+    "thumbnail_url": "https://i.ytimg.com/vi/ZPq_TNjIVpw/maxresdefault.jpg",
+    "thumbnail_medium_url": "https://i.ytimg.com/vi/ZPq_TNjIVpw/mqdefault.jpg",
+    "view_count": 2084,
+    "like_count": 298,
+    "comment_count": 14
+   },
+   {
     "id": "6ctYUDNYbBo",
     "channel_id": "UChM_8YeNCava2-OSbgbpe_w",
     "channel_title": "نادي الهلال السعودي - AlHilal Saudi Club",
@@ -33,9 +71,9 @@
     "embed_url": "https://www.youtube.com/embed/6ctYUDNYbBo",
     "thumbnail_url": "https://i.ytimg.com/vi/6ctYUDNYbBo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/6ctYUDNYbBo/mqdefault.jpg",
-    "view_count": 55714,
-    "like_count": 1558,
-    "comment_count": 67
+    "view_count": 61961,
+    "like_count": 1618,
+    "comment_count": 69
    },
    {
     "id": "HYjsUuasTLk",
@@ -52,8 +90,8 @@
     "embed_url": "https://www.youtube.com/embed/HYjsUuasTLk",
     "thumbnail_url": "https://i.ytimg.com/vi/HYjsUuasTLk/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/HYjsUuasTLk/mqdefault.jpg",
-    "view_count": 15684,
-    "like_count": 583,
+    "view_count": 16177,
+    "like_count": 590,
     "comment_count": 27
    },
    {
@@ -71,8 +109,8 @@
     "embed_url": "https://www.youtube.com/embed/CSsf3IecN9g",
     "thumbnail_url": "https://i.ytimg.com/vi/CSsf3IecN9g/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/CSsf3IecN9g/mqdefault.jpg",
-    "view_count": 16274,
-    "like_count": 588,
+    "view_count": 16430,
+    "like_count": 593,
     "comment_count": 35
    },
    {
@@ -90,8 +128,8 @@
     "embed_url": "https://www.youtube.com/embed/ZYE3V89VyfM",
     "thumbnail_url": "https://i.ytimg.com/vi/ZYE3V89VyfM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/ZYE3V89VyfM/mqdefault.jpg",
-    "view_count": 14795,
-    "like_count": 589,
+    "view_count": 14977,
+    "like_count": 594,
     "comment_count": 33
    },
    {
@@ -109,9 +147,9 @@
     "embed_url": "https://www.youtube.com/embed/JDX1KcmYbsg",
     "thumbnail_url": "https://i.ytimg.com/vi/JDX1KcmYbsg/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/JDX1KcmYbsg/mqdefault.jpg",
-    "view_count": 28707,
-    "like_count": 1032,
-    "comment_count": 32
+    "view_count": 29095,
+    "like_count": 1035,
+    "comment_count": 31
    },
    {
     "id": "vqJOSz3f79c",
@@ -128,8 +166,8 @@
     "embed_url": "https://www.youtube.com/embed/vqJOSz3f79c",
     "thumbnail_url": "https://i.ytimg.com/vi/vqJOSz3f79c/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/vqJOSz3f79c/mqdefault.jpg",
-    "view_count": 49390,
-    "like_count": 1385,
+    "view_count": 49637,
+    "like_count": 1389,
     "comment_count": 63
    },
    {
@@ -147,8 +185,8 @@
     "embed_url": "https://www.youtube.com/embed/vB9dQPu0oPw",
     "thumbnail_url": "https://i.ytimg.com/vi/vB9dQPu0oPw/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/vB9dQPu0oPw/mqdefault.jpg",
-    "view_count": 31540,
-    "like_count": 1339,
+    "view_count": 32063,
+    "like_count": 1347,
     "comment_count": 27
    },
    {
@@ -166,8 +204,8 @@
     "embed_url": "https://www.youtube.com/embed/3RUJYWJ5Beo",
     "thumbnail_url": "https://i.ytimg.com/vi/3RUJYWJ5Beo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/3RUJYWJ5Beo/mqdefault.jpg",
-    "view_count": 13844,
-    "like_count": 1134,
+    "view_count": 14049,
+    "like_count": 1138,
     "comment_count": 31
    },
    {
@@ -185,8 +223,8 @@
     "embed_url": "https://www.youtube.com/embed/aFN_zusmDe8",
     "thumbnail_url": "https://i.ytimg.com/vi/aFN_zusmDe8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/aFN_zusmDe8/mqdefault.jpg",
-    "view_count": 19603,
-    "like_count": 923,
+    "view_count": 19823,
+    "like_count": 926,
     "comment_count": 30
    },
    {
@@ -204,8 +242,8 @@
     "embed_url": "https://www.youtube.com/embed/mG4ixH_3oGs",
     "thumbnail_url": "https://i.ytimg.com/vi/mG4ixH_3oGs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/mG4ixH_3oGs/mqdefault.jpg",
-    "view_count": 12048,
-    "like_count": 514,
+    "view_count": 12154,
+    "like_count": 517,
     "comment_count": 28
    },
    {
@@ -223,8 +261,8 @@
     "embed_url": "https://www.youtube.com/embed/k_EniKjVYz0",
     "thumbnail_url": "https://i.ytimg.com/vi/k_EniKjVYz0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/k_EniKjVYz0/mqdefault.jpg",
-    "view_count": 21671,
-    "like_count": 1256,
+    "view_count": 21833,
+    "like_count": 1257,
     "comment_count": 61
    },
    {
@@ -242,8 +280,8 @@
     "embed_url": "https://www.youtube.com/embed/rMyDBmzSAJ4",
     "thumbnail_url": "https://i.ytimg.com/vi/rMyDBmzSAJ4/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/rMyDBmzSAJ4/mqdefault.jpg",
-    "view_count": 13492,
-    "like_count": 580,
+    "view_count": 13537,
+    "like_count": 583,
     "comment_count": 47
    },
    {
@@ -261,7 +299,7 @@
     "embed_url": "https://www.youtube.com/embed/ntbJChSnA9A",
     "thumbnail_url": "https://i.ytimg.com/vi/ntbJChSnA9A/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/ntbJChSnA9A/mqdefault.jpg",
-    "view_count": 19149,
+    "view_count": 19267,
     "like_count": 844,
     "comment_count": 27
    },
@@ -280,7 +318,7 @@
     "embed_url": "https://www.youtube.com/embed/S_19mIA8YW8",
     "thumbnail_url": "https://i.ytimg.com/vi/S_19mIA8YW8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/S_19mIA8YW8/mqdefault.jpg",
-    "view_count": 19607,
+    "view_count": 19714,
     "like_count": 886,
     "comment_count": 22
    },
@@ -299,7 +337,7 @@
     "embed_url": "https://www.youtube.com/embed/vUlE8V5a570",
     "thumbnail_url": "https://i.ytimg.com/vi/vUlE8V5a570/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/vUlE8V5a570/mqdefault.jpg",
-    "view_count": 10251,
+    "view_count": 10338,
     "like_count": 783,
     "comment_count": 13
    },
@@ -318,8 +356,8 @@
     "embed_url": "https://www.youtube.com/embed/RH7ntL1iSL0",
     "thumbnail_url": "https://i.ytimg.com/vi/RH7ntL1iSL0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/RH7ntL1iSL0/mqdefault.jpg",
-    "view_count": 24293,
-    "like_count": 912,
+    "view_count": 24348,
+    "like_count": 913,
     "comment_count": 50
    },
    {
@@ -337,8 +375,8 @@
     "embed_url": "https://www.youtube.com/embed/IKv17y6mgKY",
     "thumbnail_url": "https://i.ytimg.com/vi/IKv17y6mgKY/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/IKv17y6mgKY/mqdefault.jpg",
-    "view_count": 47213,
-    "like_count": 986,
+    "view_count": 47592,
+    "like_count": 991,
     "comment_count": 57
    },
    {
@@ -356,7 +394,7 @@
     "embed_url": "https://www.youtube.com/embed/hv0u9g0gIXI",
     "thumbnail_url": "https://i.ytimg.com/vi/hv0u9g0gIXI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/hv0u9g0gIXI/mqdefault.jpg",
-    "view_count": 22567,
+    "view_count": 22695,
     "like_count": 1032,
     "comment_count": 30
    },
@@ -375,7 +413,7 @@
     "embed_url": "https://www.youtube.com/embed/8d3-cuybteU",
     "thumbnail_url": "https://i.ytimg.com/vi/8d3-cuybteU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/8d3-cuybteU/mqdefault.jpg",
-    "view_count": 10051,
+    "view_count": 10114,
     "like_count": 990,
     "comment_count": 33
    },
@@ -394,8 +432,8 @@
     "embed_url": "https://www.youtube.com/embed/NM98kkRYdbA",
     "thumbnail_url": "https://i.ytimg.com/vi/NM98kkRYdbA/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/NM98kkRYdbA/mqdefault.jpg",
-    "view_count": 8236,
-    "like_count": 296,
+    "view_count": 8309,
+    "like_count": 298,
     "comment_count": 16
    },
    {
@@ -413,8 +451,8 @@
     "embed_url": "https://www.youtube.com/embed/IeQls4QRF0U",
     "thumbnail_url": "https://i.ytimg.com/vi/IeQls4QRF0U/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/IeQls4QRF0U/mqdefault.jpg",
-    "view_count": 17682,
-    "like_count": 646,
+    "view_count": 17718,
+    "like_count": 648,
     "comment_count": 30
    },
    {
@@ -432,9 +470,9 @@
     "embed_url": "https://www.youtube.com/embed/g7pW8vpTnTU",
     "thumbnail_url": "https://i.ytimg.com/vi/g7pW8vpTnTU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/g7pW8vpTnTU/mqdefault.jpg",
-    "view_count": 77380,
-    "like_count": 2032,
-    "comment_count": 132
+    "view_count": 77595,
+    "like_count": 2037,
+    "comment_count": 133
    },
    {
     "id": "GNLRv1Q9YF0",
@@ -451,8 +489,8 @@
     "embed_url": "https://www.youtube.com/embed/GNLRv1Q9YF0",
     "thumbnail_url": "https://i.ytimg.com/vi/GNLRv1Q9YF0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/GNLRv1Q9YF0/mqdefault.jpg",
-    "view_count": 102575,
-    "like_count": 2321,
+    "view_count": 103990,
+    "like_count": 2333,
     "comment_count": 50
    },
    {
@@ -470,8 +508,8 @@
     "embed_url": "https://www.youtube.com/embed/Sfnp4jMrej0",
     "thumbnail_url": "https://i.ytimg.com/vi/Sfnp4jMrej0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Sfnp4jMrej0/mqdefault.jpg",
-    "view_count": 32064,
-    "like_count": 675,
+    "view_count": 32126,
+    "like_count": 677,
     "comment_count": 53
    },
    {
@@ -489,7 +527,7 @@
     "embed_url": "https://www.youtube.com/embed/_GImwCD9B5Y",
     "thumbnail_url": "https://i.ytimg.com/vi/_GImwCD9B5Y/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/_GImwCD9B5Y/mqdefault.jpg",
-    "view_count": 70741,
+    "view_count": 70995,
     "like_count": 2065,
     "comment_count": 93
    },
@@ -508,8 +546,8 @@
     "embed_url": "https://www.youtube.com/embed/z2sKWDXkLkg",
     "thumbnail_url": "https://i.ytimg.com/vi/z2sKWDXkLkg/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/z2sKWDXkLkg/mqdefault.jpg",
-    "view_count": 60744,
-    "like_count": 1515,
+    "view_count": 60918,
+    "like_count": 1516,
     "comment_count": 54
    },
    {
@@ -527,8 +565,8 @@
     "embed_url": "https://www.youtube.com/embed/40tKh2u3wkI",
     "thumbnail_url": "https://i.ytimg.com/vi/40tKh2u3wkI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/40tKh2u3wkI/mqdefault.jpg",
-    "view_count": 35415,
-    "like_count": 805,
+    "view_count": 35471,
+    "like_count": 806,
     "comment_count": 16
    },
    {
@@ -546,8 +584,8 @@
     "embed_url": "https://www.youtube.com/embed/YxjfBicHf_w",
     "thumbnail_url": "https://i.ytimg.com/vi/YxjfBicHf_w/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/YxjfBicHf_w/mqdefault.jpg",
-    "view_count": 8080,
-    "like_count": 369,
+    "view_count": 8087,
+    "like_count": 370,
     "comment_count": 30
    },
    {
@@ -565,7 +603,7 @@
     "embed_url": "https://www.youtube.com/embed/Sg0Z09Rfsvs",
     "thumbnail_url": "https://i.ytimg.com/vi/Sg0Z09Rfsvs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Sg0Z09Rfsvs/mqdefault.jpg",
-    "view_count": 12286,
+    "view_count": 12312,
     "like_count": 1013,
     "comment_count": 28
    },
@@ -584,8 +622,8 @@
     "embed_url": "https://www.youtube.com/embed/2uULAUMAVSo",
     "thumbnail_url": "https://i.ytimg.com/vi/2uULAUMAVSo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/2uULAUMAVSo/mqdefault.jpg",
-    "view_count": 18507,
-    "like_count": 665,
+    "view_count": 18526,
+    "like_count": 667,
     "comment_count": 37
    },
    {
@@ -603,8 +641,8 @@
     "embed_url": "https://www.youtube.com/embed/Ws4L_2p0Fs4",
     "thumbnail_url": "https://i.ytimg.com/vi/Ws4L_2p0Fs4/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Ws4L_2p0Fs4/mqdefault.jpg",
-    "view_count": 69904,
-    "like_count": 1769,
+    "view_count": 70028,
+    "like_count": 1771,
     "comment_count": 27
    },
    {
@@ -622,8 +660,8 @@
     "embed_url": "https://www.youtube.com/embed/FGBXxnnS34o",
     "thumbnail_url": "https://i.ytimg.com/vi/FGBXxnnS34o/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/FGBXxnnS34o/mqdefault.jpg",
-    "view_count": 13547,
-    "like_count": 514,
+    "view_count": 13557,
+    "like_count": 515,
     "comment_count": 29
    },
    {
@@ -641,8 +679,8 @@
     "embed_url": "https://www.youtube.com/embed/xm1rNFvSWKI",
     "thumbnail_url": "https://i.ytimg.com/vi/xm1rNFvSWKI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/xm1rNFvSWKI/mqdefault.jpg",
-    "view_count": 72841,
-    "like_count": 1624,
+    "view_count": 72953,
+    "like_count": 1626,
     "comment_count": 20
    },
    {
@@ -660,8 +698,8 @@
     "embed_url": "https://www.youtube.com/embed/Mf0Xj7X-_QY",
     "thumbnail_url": "https://i.ytimg.com/vi/Mf0Xj7X-_QY/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Mf0Xj7X-_QY/mqdefault.jpg",
-    "view_count": 92110,
-    "like_count": 1817,
+    "view_count": 92599,
+    "like_count": 1821,
     "comment_count": 29
    },
    {
@@ -679,8 +717,8 @@
     "embed_url": "https://www.youtube.com/embed/eiiDMgIsvQs",
     "thumbnail_url": "https://i.ytimg.com/vi/eiiDMgIsvQs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/eiiDMgIsvQs/mqdefault.jpg",
-    "view_count": 8541,
-    "like_count": 234,
+    "view_count": 8594,
+    "like_count": 236,
     "comment_count": 15
    },
    {
@@ -698,8 +736,8 @@
     "embed_url": "https://www.youtube.com/embed/CK7q8695KUE",
     "thumbnail_url": "https://i.ytimg.com/vi/CK7q8695KUE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/CK7q8695KUE/mqdefault.jpg",
-    "view_count": 36836,
-    "like_count": 520,
+    "view_count": 36906,
+    "like_count": 521,
     "comment_count": 50
    },
    {
@@ -717,7 +755,7 @@
     "embed_url": "https://www.youtube.com/embed/hEln93TkV9k",
     "thumbnail_url": "https://i.ytimg.com/vi/hEln93TkV9k/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/hEln93TkV9k/mqdefault.jpg",
-    "view_count": 55995,
+    "view_count": 56028,
     "like_count": 1284,
     "comment_count": 20
    },
@@ -736,7 +774,7 @@
     "embed_url": "https://www.youtube.com/embed/yofLW0_ky_s",
     "thumbnail_url": "https://i.ytimg.com/vi/yofLW0_ky_s/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/yofLW0_ky_s/mqdefault.jpg",
-    "view_count": 12765,
+    "view_count": 12778,
     "like_count": 781,
     "comment_count": 18
    },
@@ -755,8 +793,8 @@
     "embed_url": "https://www.youtube.com/embed/jTUfA_XVgqQ",
     "thumbnail_url": "https://i.ytimg.com/vi/jTUfA_XVgqQ/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/jTUfA_XVgqQ/mqdefault.jpg",
-    "view_count": 14198,
-    "like_count": 561,
+    "view_count": 14203,
+    "like_count": 562,
     "comment_count": 26
    },
    {
@@ -774,8 +812,8 @@
     "embed_url": "https://www.youtube.com/embed/n9lK4oilGpQ",
     "thumbnail_url": "https://i.ytimg.com/vi/n9lK4oilGpQ/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/n9lK4oilGpQ/mqdefault.jpg",
-    "view_count": 23688,
-    "like_count": 1093,
+    "view_count": 23734,
+    "like_count": 1096,
     "comment_count": 32
    },
    {
@@ -793,8 +831,8 @@
     "embed_url": "https://www.youtube.com/embed/yhI8DYyKiSU",
     "thumbnail_url": "https://i.ytimg.com/vi/yhI8DYyKiSU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/yhI8DYyKiSU/mqdefault.jpg",
-    "view_count": 6529,
-    "like_count": 306,
+    "view_count": 6548,
+    "like_count": 307,
     "comment_count": 11
    },
    {
@@ -812,7 +850,7 @@
     "embed_url": "https://www.youtube.com/embed/VQh7vH8GCjw",
     "thumbnail_url": "https://i.ytimg.com/vi/VQh7vH8GCjw/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/VQh7vH8GCjw/mqdefault.jpg",
-    "view_count": 13703,
+    "view_count": 13743,
     "like_count": 1286,
     "comment_count": 28
    },
@@ -831,8 +869,8 @@
     "embed_url": "https://www.youtube.com/embed/EOtr4I-v4jU",
     "thumbnail_url": "https://i.ytimg.com/vi/EOtr4I-v4jU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/EOtr4I-v4jU/mqdefault.jpg",
-    "view_count": 15975,
-    "like_count": 1222,
+    "view_count": 16005,
+    "like_count": 1223,
     "comment_count": 26
    },
    {
@@ -850,8 +888,8 @@
     "embed_url": "https://www.youtube.com/embed/aPqIJ6LkfCw",
     "thumbnail_url": "https://i.ytimg.com/vi/aPqIJ6LkfCw/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/aPqIJ6LkfCw/mqdefault.jpg",
-    "view_count": 60349,
-    "like_count": 1468,
+    "view_count": 60398,
+    "like_count": 1469,
     "comment_count": 58
    },
    {
@@ -869,8 +907,8 @@
     "embed_url": "https://www.youtube.com/embed/oZzqiWx2vUE",
     "thumbnail_url": "https://i.ytimg.com/vi/oZzqiWx2vUE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/oZzqiWx2vUE/mqdefault.jpg",
-    "view_count": 30214,
-    "like_count": 611,
+    "view_count": 30269,
+    "like_count": 612,
     "comment_count": 35
    },
    {
@@ -888,8 +926,8 @@
     "embed_url": "https://www.youtube.com/embed/Iz0kCrBQBlM",
     "thumbnail_url": "https://i.ytimg.com/vi/Iz0kCrBQBlM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Iz0kCrBQBlM/mqdefault.jpg",
-    "view_count": 6591,
-    "like_count": 430,
+    "view_count": 6600,
+    "like_count": 431,
     "comment_count": 20
    },
    {
@@ -907,8 +945,8 @@
     "embed_url": "https://www.youtube.com/embed/otQi91WwxdM",
     "thumbnail_url": "https://i.ytimg.com/vi/otQi91WwxdM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/otQi91WwxdM/mqdefault.jpg",
-    "view_count": 11532,
-    "like_count": 598,
+    "view_count": 11566,
+    "like_count": 599,
     "comment_count": 37
    },
    {
@@ -926,7 +964,7 @@
     "embed_url": "https://www.youtube.com/embed/LA-K1eXCsgM",
     "thumbnail_url": "https://i.ytimg.com/vi/LA-K1eXCsgM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/LA-K1eXCsgM/mqdefault.jpg",
-    "view_count": 13100,
+    "view_count": 13126,
     "like_count": 1164,
     "comment_count": 31
    },
@@ -945,8 +983,8 @@
     "embed_url": "https://www.youtube.com/embed/ddMsRPE4geE",
     "thumbnail_url": "https://i.ytimg.com/vi/ddMsRPE4geE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/ddMsRPE4geE/mqdefault.jpg",
-    "view_count": 8743,
-    "like_count": 465,
+    "view_count": 8744,
+    "like_count": 466,
     "comment_count": 28
    },
    {
@@ -964,8 +1002,8 @@
     "embed_url": "https://www.youtube.com/embed/c9bGAsJXNiI",
     "thumbnail_url": "https://i.ytimg.com/vi/c9bGAsJXNiI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/c9bGAsJXNiI/mqdefault.jpg",
-    "view_count": 55484,
-    "like_count": 1829,
+    "view_count": 55533,
+    "like_count": 1830,
     "comment_count": 79
    },
    {
@@ -983,8 +1021,8 @@
     "embed_url": "https://www.youtube.com/embed/1KbNdPw0IJo",
     "thumbnail_url": "https://i.ytimg.com/vi/1KbNdPw0IJo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/1KbNdPw0IJo/mqdefault.jpg",
-    "view_count": 61826,
-    "like_count": 892,
+    "view_count": 61864,
+    "like_count": 893,
     "comment_count": 66
    },
    {
@@ -1002,8 +1040,8 @@
     "embed_url": "https://www.youtube.com/embed/9ofHzjLqlzs",
     "thumbnail_url": "https://i.ytimg.com/vi/9ofHzjLqlzs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/9ofHzjLqlzs/mqdefault.jpg",
-    "view_count": 29718,
-    "like_count": 1092,
+    "view_count": 29739,
+    "like_count": 1093,
     "comment_count": 34
    },
    {
@@ -1021,7 +1059,7 @@
     "embed_url": "https://www.youtube.com/embed/s6-1dDLuEok",
     "thumbnail_url": "https://i.ytimg.com/vi/s6-1dDLuEok/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/s6-1dDLuEok/mqdefault.jpg",
-    "view_count": 58707,
+    "view_count": 58720,
     "like_count": 2057,
     "comment_count": 83
    },
@@ -1040,8 +1078,8 @@
     "embed_url": "https://www.youtube.com/embed/tyetmmXmduY",
     "thumbnail_url": "https://i.ytimg.com/vi/tyetmmXmduY/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/tyetmmXmduY/mqdefault.jpg",
-    "view_count": 61875,
-    "like_count": 1846,
+    "view_count": 61933,
+    "like_count": 1847,
     "comment_count": 69
    },
    {
@@ -1059,7 +1097,7 @@
     "embed_url": "https://www.youtube.com/embed/0ugIH-yxtTE",
     "thumbnail_url": "https://i.ytimg.com/vi/0ugIH-yxtTE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/0ugIH-yxtTE/mqdefault.jpg",
-    "view_count": 27060,
+    "view_count": 27074,
     "like_count": 951,
     "comment_count": 16
    },
@@ -1078,8 +1116,8 @@
     "embed_url": "https://www.youtube.com/embed/JTTv92U8pWA",
     "thumbnail_url": "https://i.ytimg.com/vi/JTTv92U8pWA/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/JTTv92U8pWA/mqdefault.jpg",
-    "view_count": 12831,
-    "like_count": 503,
+    "view_count": 12833,
+    "like_count": 504,
     "comment_count": 41
    },
    {
@@ -1097,7 +1135,7 @@
     "embed_url": "https://www.youtube.com/embed/hdv_vGJbFAY",
     "thumbnail_url": "https://i.ytimg.com/vi/hdv_vGJbFAY/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/hdv_vGJbFAY/mqdefault.jpg",
-    "view_count": 12633,
+    "view_count": 12639,
     "like_count": 1363,
     "comment_count": 43
    },
@@ -1116,8 +1154,8 @@
     "embed_url": "https://www.youtube.com/embed/OFT3TogfSDU",
     "thumbnail_url": "https://i.ytimg.com/vi/OFT3TogfSDU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/OFT3TogfSDU/mqdefault.jpg",
-    "view_count": 11138,
-    "like_count": 519,
+    "view_count": 11141,
+    "like_count": 520,
     "comment_count": 34
    },
    {
@@ -1135,7 +1173,7 @@
     "embed_url": "https://www.youtube.com/embed/f3ModpFqap8",
     "thumbnail_url": "https://i.ytimg.com/vi/f3ModpFqap8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/f3ModpFqap8/mqdefault.jpg",
-    "view_count": 55131,
+    "view_count": 55181,
     "like_count": 1677,
     "comment_count": 53
    },
@@ -1154,8 +1192,8 @@
     "embed_url": "https://www.youtube.com/embed/rsXM7DPY3rE",
     "thumbnail_url": "https://i.ytimg.com/vi/rsXM7DPY3rE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/rsXM7DPY3rE/mqdefault.jpg",
-    "view_count": 27297,
-    "like_count": 917,
+    "view_count": 27323,
+    "like_count": 918,
     "comment_count": 38
    },
    {
@@ -1174,7 +1212,7 @@
     "thumbnail_url": "https://i.ytimg.com/vi/Bda_LavodEo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/Bda_LavodEo/mqdefault.jpg",
     "view_count": 10799,
-    "like_count": 498,
+    "like_count": 499,
     "comment_count": 25
    },
    {
@@ -1192,7 +1230,7 @@
     "embed_url": "https://www.youtube.com/embed/DIoNrTMkf8Y",
     "thumbnail_url": "https://i.ytimg.com/vi/DIoNrTMkf8Y/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/DIoNrTMkf8Y/mqdefault.jpg",
-    "view_count": 15579,
+    "view_count": 15584,
     "like_count": 883,
     "comment_count": 18
    },
@@ -1211,7 +1249,7 @@
     "embed_url": "https://www.youtube.com/embed/-XQqF6aAsDQ",
     "thumbnail_url": "https://i.ytimg.com/vi/-XQqF6aAsDQ/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/-XQqF6aAsDQ/mqdefault.jpg",
-    "view_count": 13332,
+    "view_count": 13337,
     "like_count": 1150,
     "comment_count": 14
    },
@@ -1230,8 +1268,8 @@
     "embed_url": "https://www.youtube.com/embed/I-D4c91vRP8",
     "thumbnail_url": "https://i.ytimg.com/vi/I-D4c91vRP8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/I-D4c91vRP8/mqdefault.jpg",
-    "view_count": 149613,
-    "like_count": 3083,
+    "view_count": 150192,
+    "like_count": 3091,
     "comment_count": 77
    },
    {
@@ -1249,7 +1287,7 @@
     "embed_url": "https://www.youtube.com/embed/euf6eMAUvgw",
     "thumbnail_url": "https://i.ytimg.com/vi/euf6eMAUvgw/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/euf6eMAUvgw/mqdefault.jpg",
-    "view_count": 8856,
+    "view_count": 8865,
     "like_count": 705,
     "comment_count": 12
    },
@@ -1268,8 +1306,8 @@
     "embed_url": "https://www.youtube.com/embed/jVpTiSnqzGk",
     "thumbnail_url": "https://i.ytimg.com/vi/jVpTiSnqzGk/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/jVpTiSnqzGk/mqdefault.jpg",
-    "view_count": 71572,
-    "like_count": 1262,
+    "view_count": 71645,
+    "like_count": 1263,
     "comment_count": 43
    },
    {
@@ -1287,8 +1325,8 @@
     "embed_url": "https://www.youtube.com/embed/L9Z9U72fV-0",
     "thumbnail_url": "https://i.ytimg.com/vi/L9Z9U72fV-0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/L9Z9U72fV-0/mqdefault.jpg",
-    "view_count": 4653,
-    "like_count": 386,
+    "view_count": 4664,
+    "like_count": 387,
     "comment_count": 15
    },
    {
@@ -1306,7 +1344,7 @@
     "embed_url": "https://www.youtube.com/embed/raIij3CXh7E",
     "thumbnail_url": "https://i.ytimg.com/vi/raIij3CXh7E/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/raIij3CXh7E/mqdefault.jpg",
-    "view_count": 23098,
+    "view_count": 23104,
     "like_count": 1064,
     "comment_count": 29
    },
@@ -1325,8 +1363,8 @@
     "embed_url": "https://www.youtube.com/embed/NFWcphF3tdg",
     "thumbnail_url": "https://i.ytimg.com/vi/NFWcphF3tdg/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/NFWcphF3tdg/mqdefault.jpg",
-    "view_count": 62170,
-    "like_count": 1479,
+    "view_count": 62174,
+    "like_count": 1480,
     "comment_count": 89
    },
    {
@@ -1344,8 +1382,8 @@
     "embed_url": "https://www.youtube.com/embed/aT1ZZvkBOxc",
     "thumbnail_url": "https://i.ytimg.com/vi/aT1ZZvkBOxc/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/aT1ZZvkBOxc/mqdefault.jpg",
-    "view_count": 153314,
-    "like_count": 2616,
+    "view_count": 153341,
+    "like_count": 2617,
     "comment_count": 154
    },
    {
@@ -1363,8 +1401,8 @@
     "embed_url": "https://www.youtube.com/embed/dUZRx7pHZuk",
     "thumbnail_url": "https://i.ytimg.com/vi/dUZRx7pHZuk/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/dUZRx7pHZuk/mqdefault.jpg",
-    "view_count": 8335,
-    "like_count": 415,
+    "view_count": 8337,
+    "like_count": 416,
     "comment_count": 18
    },
    {
@@ -1382,7 +1420,7 @@
     "embed_url": "https://www.youtube.com/embed/_FP8nS_XrZ0",
     "thumbnail_url": "https://i.ytimg.com/vi/_FP8nS_XrZ0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/_FP8nS_XrZ0/mqdefault.jpg",
-    "view_count": 38446,
+    "view_count": 38489,
     "like_count": 1788,
     "comment_count": 89
    },
@@ -1401,8 +1439,8 @@
     "embed_url": "https://www.youtube.com/embed/mqlqk94a6G8",
     "thumbnail_url": "https://i.ytimg.com/vi/mqlqk94a6G8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/mqlqk94a6G8/mqdefault.jpg",
-    "view_count": 10831,
-    "like_count": 592,
+    "view_count": 10843,
+    "like_count": 593,
     "comment_count": 37
    },
    {
@@ -1420,8 +1458,8 @@
     "embed_url": "https://www.youtube.com/embed/JERmG_ahPDI",
     "thumbnail_url": "https://i.ytimg.com/vi/JERmG_ahPDI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/JERmG_ahPDI/mqdefault.jpg",
-    "view_count": 11011,
-    "like_count": 497,
+    "view_count": 11013,
+    "like_count": 498,
     "comment_count": 29
    },
    {
@@ -1439,8 +1477,8 @@
     "embed_url": "https://www.youtube.com/embed/1LXIDValqR8",
     "thumbnail_url": "https://i.ytimg.com/vi/1LXIDValqR8/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/1LXIDValqR8/mqdefault.jpg",
-    "view_count": 19054,
-    "like_count": 276,
+    "view_count": 19073,
+    "like_count": 277,
     "comment_count": 18
    },
    {
@@ -1459,7 +1497,7 @@
     "thumbnail_url": "https://i.ytimg.com/vi/c_p7zo3oqlM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/c_p7zo3oqlM/mqdefault.jpg",
     "view_count": 9628,
-    "like_count": 348,
+    "like_count": 349,
     "comment_count": 14
    },
    {
@@ -1477,7 +1515,7 @@
     "embed_url": "https://www.youtube.com/embed/MxcYM9GAJcM",
     "thumbnail_url": "https://i.ytimg.com/vi/MxcYM9GAJcM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/MxcYM9GAJcM/mqdefault.jpg",
-    "view_count": 17057,
+    "view_count": 17060,
     "like_count": 1218,
     "comment_count": 30
    },
@@ -1496,7 +1534,7 @@
     "embed_url": "https://www.youtube.com/embed/lVXsBwXBdXc",
     "thumbnail_url": "https://i.ytimg.com/vi/lVXsBwXBdXc/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/lVXsBwXBdXc/mqdefault.jpg",
-    "view_count": 11254,
+    "view_count": 11264,
     "like_count": 935,
     "comment_count": 22
    },
@@ -1515,8 +1553,8 @@
     "embed_url": "https://www.youtube.com/embed/if3BovPPaTU",
     "thumbnail_url": "https://i.ytimg.com/vi/if3BovPPaTU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/if3BovPPaTU/mqdefault.jpg",
-    "view_count": 10730,
-    "like_count": 481,
+    "view_count": 10736,
+    "like_count": 482,
     "comment_count": 16
    },
    {
@@ -1534,7 +1572,7 @@
     "embed_url": "https://www.youtube.com/embed/AJGURGPpbGA",
     "thumbnail_url": "https://i.ytimg.com/vi/AJGURGPpbGA/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/AJGURGPpbGA/mqdefault.jpg",
-    "view_count": 9473,
+    "view_count": 9475,
     "like_count": 418,
     "comment_count": 25
    },
@@ -1553,8 +1591,8 @@
     "embed_url": "https://www.youtube.com/embed/P1y8QYX6GRs",
     "thumbnail_url": "https://i.ytimg.com/vi/P1y8QYX6GRs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/P1y8QYX6GRs/mqdefault.jpg",
-    "view_count": 10423,
-    "like_count": 1122,
+    "view_count": 10435,
+    "like_count": 1123,
     "comment_count": 22
    },
    {
@@ -1591,8 +1629,8 @@
     "embed_url": "https://www.youtube.com/embed/_gv_m-H8aSs",
     "thumbnail_url": "https://i.ytimg.com/vi/_gv_m-H8aSs/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/_gv_m-H8aSs/mqdefault.jpg",
-    "view_count": 38259,
-    "like_count": 757,
+    "view_count": 38320,
+    "like_count": 758,
     "comment_count": 42
    },
    {
@@ -1610,7 +1648,7 @@
     "embed_url": "https://www.youtube.com/embed/PUOfxEyOIcU",
     "thumbnail_url": "https://i.ytimg.com/vi/PUOfxEyOIcU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/PUOfxEyOIcU/mqdefault.jpg",
-    "view_count": 11894,
+    "view_count": 11900,
     "like_count": 913,
     "comment_count": 20
    },
@@ -1629,7 +1667,7 @@
     "embed_url": "https://www.youtube.com/embed/jc-3m14bBDI",
     "thumbnail_url": "https://i.ytimg.com/vi/jc-3m14bBDI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/jc-3m14bBDI/mqdefault.jpg",
-    "view_count": 56320,
+    "view_count": 56344,
     "like_count": 1435,
     "comment_count": 54
    },
@@ -1648,8 +1686,8 @@
     "embed_url": "https://www.youtube.com/embed/eCiTc8Qq5mk",
     "thumbnail_url": "https://i.ytimg.com/vi/eCiTc8Qq5mk/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/eCiTc8Qq5mk/mqdefault.jpg",
-    "view_count": 72859,
-    "like_count": 1872,
+    "view_count": 72886,
+    "like_count": 1873,
     "comment_count": 98
    },
    {
@@ -1667,7 +1705,7 @@
     "embed_url": "https://www.youtube.com/embed/wIl929-GsFo",
     "thumbnail_url": "https://i.ytimg.com/vi/wIl929-GsFo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/wIl929-GsFo/mqdefault.jpg",
-    "view_count": 35552,
+    "view_count": 35565,
     "like_count": 1061,
     "comment_count": 28
    },
@@ -1686,7 +1724,7 @@
     "embed_url": "https://www.youtube.com/embed/6ZH244J6DDY",
     "thumbnail_url": "https://i.ytimg.com/vi/6ZH244J6DDY/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/6ZH244J6DDY/mqdefault.jpg",
-    "view_count": 25799,
+    "view_count": 25825,
     "like_count": 926,
     "comment_count": 18
    },
@@ -1705,7 +1743,7 @@
     "embed_url": "https://www.youtube.com/embed/TjgZo5cOJBU",
     "thumbnail_url": "https://i.ytimg.com/vi/TjgZo5cOJBU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/TjgZo5cOJBU/mqdefault.jpg",
-    "view_count": 21080,
+    "view_count": 21089,
     "like_count": 617,
     "comment_count": 11
    },
@@ -1724,8 +1762,8 @@
     "embed_url": "https://www.youtube.com/embed/pqTizkhAahM",
     "thumbnail_url": "https://i.ytimg.com/vi/pqTizkhAahM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/pqTizkhAahM/mqdefault.jpg",
-    "view_count": 10860,
-    "like_count": 426,
+    "view_count": 10861,
+    "like_count": 427,
     "comment_count": 36
    },
    {
@@ -1743,8 +1781,8 @@
     "embed_url": "https://www.youtube.com/embed/tX1tzYsQqH0",
     "thumbnail_url": "https://i.ytimg.com/vi/tX1tzYsQqH0/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/tX1tzYsQqH0/mqdefault.jpg",
-    "view_count": 12377,
-    "like_count": 480,
+    "view_count": 12385,
+    "like_count": 481,
     "comment_count": 33
    },
    {
@@ -1762,7 +1800,7 @@
     "embed_url": "https://www.youtube.com/embed/LL4m4IFwNds",
     "thumbnail_url": "https://i.ytimg.com/vi/LL4m4IFwNds/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/LL4m4IFwNds/mqdefault.jpg",
-    "view_count": 34752,
+    "view_count": 34755,
     "like_count": 955,
     "comment_count": 45
    },
@@ -1781,8 +1819,8 @@
     "embed_url": "https://www.youtube.com/embed/dUNpf4kpjbo",
     "thumbnail_url": "https://i.ytimg.com/vi/dUNpf4kpjbo/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/dUNpf4kpjbo/mqdefault.jpg",
-    "view_count": 11504,
-    "like_count": 241,
+    "view_count": 11537,
+    "like_count": 242,
     "comment_count": 19
    },
    {
@@ -1800,7 +1838,7 @@
     "embed_url": "https://www.youtube.com/embed/5a7qF1QT9XI",
     "thumbnail_url": "https://i.ytimg.com/vi/5a7qF1QT9XI/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/5a7qF1QT9XI/mqdefault.jpg",
-    "view_count": 33589,
+    "view_count": 33593,
     "like_count": 713,
     "comment_count": 35
    },
@@ -1819,7 +1857,7 @@
     "embed_url": "https://www.youtube.com/embed/yNtiMZJuNtE",
     "thumbnail_url": "https://i.ytimg.com/vi/yNtiMZJuNtE/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/yNtiMZJuNtE/mqdefault.jpg",
-    "view_count": 13778,
+    "view_count": 13786,
     "like_count": 1037,
     "comment_count": 26
    },
@@ -1838,8 +1876,8 @@
     "embed_url": "https://www.youtube.com/embed/f9RPfW5EvQM",
     "thumbnail_url": "https://i.ytimg.com/vi/f9RPfW5EvQM/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/f9RPfW5EvQM/mqdefault.jpg",
-    "view_count": 9762,
-    "like_count": 400,
+    "view_count": 9777,
+    "like_count": 401,
     "comment_count": 32
    },
    {
@@ -1857,8 +1895,8 @@
     "embed_url": "https://www.youtube.com/embed/A_9UjQCt0oU",
     "thumbnail_url": "https://i.ytimg.com/vi/A_9UjQCt0oU/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/A_9UjQCt0oU/mqdefault.jpg",
-    "view_count": 28198,
-    "like_count": 365,
+    "view_count": 28222,
+    "like_count": 366,
     "comment_count": 49
    },
    {
@@ -1876,47 +1914,9 @@
     "embed_url": "https://www.youtube.com/embed/uRibUbFoZhc",
     "thumbnail_url": "https://i.ytimg.com/vi/uRibUbFoZhc/maxresdefault.jpg",
     "thumbnail_medium_url": "https://i.ytimg.com/vi/uRibUbFoZhc/mqdefault.jpg",
-    "view_count": 7881,
-    "like_count": 445,
+    "view_count": 7886,
+    "like_count": 446,
     "comment_count": 37
-   },
-   {
-    "id": "kYs4t-0g-jk",
-    "channel_id": "UChM_8YeNCava2-OSbgbpe_w",
-    "channel_title": "نادي الهلال السعودي - AlHilal Saudi Club",
-    "title": "🎬 الزعماء في \"فرغانة\" 💙",
-    "description": "",
-    "published_at": "2026-11-23T13:41:21Z",
-    "duration_seconds": 71,
-    "live_status": "none",
-    "live_status_ar": null,
-    "scheduled_start_at": null,
-    "url": "https://www.youtube.com/watch?v=kYs4t-0g-jk",
-    "embed_url": "https://www.youtube.com/embed/kYs4t-0g-jk",
-    "thumbnail_url": "https://i.ytimg.com/vi/kYs4t-0g-jk/maxresdefault.jpg",
-    "thumbnail_medium_url": "https://i.ytimg.com/vi/kYs4t-0g-jk/mqdefault.jpg",
-    "view_count": 17734,
-    "like_count": 1095,
-    "comment_count": 16
-   },
-   {
-    "id": "gtqzPuKaPnw",
-    "channel_id": "UChM_8YeNCava2-OSbgbpe_w",
-    "channel_title": "نادي الهلال السعودي - AlHilal Saudi Club",
-    "title": "🎥 إلى ملعب المباراة 💙",
-    "description": "",
-    "published_at": "2026-11-23T12:07:26Z",
-    "duration_seconds": 26,
-    "live_status": "none",
-    "live_status_ar": null,
-    "scheduled_start_at": null,
-    "url": "https://www.youtube.com/watch?v=gtqzPuKaPnw",
-    "embed_url": "https://www.youtube.com/embed/gtqzPuKaPnw",
-    "thumbnail_url": "https://i.ytimg.com/vi/gtqzPuKaPnw/maxresdefault.jpg",
-    "thumbnail_medium_url": "https://i.ytimg.com/vi/gtqzPuKaPnw/mqdefault.jpg",
-    "view_count": 24044,
-    "like_count": 756,
-    "comment_count": 22
    }
   ]
  }

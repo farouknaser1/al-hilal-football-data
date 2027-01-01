@@ -1,10 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T02:18:33Z",
- "updated_at": null,
+ "generated_at": "2027-01-01T00:15:52Z",
+ "updated_at": "2027-01-01T00:15:43Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
- "source_updated_at": null,
+ "source_endpoints": [
+  "GET /fixtures/{id}"
+ ],
+ "source_updated_at": "2026-11-18T01:07:21Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -25,7 +27,7 @@
    },
    "season": "2026/27",
    "stage": null,
-   "kickoff_utc": null,
+   "kickoff_utc": "2026-08-20T18:00:00Z",
    "match_date": "2026-08-20",
    "status": {
     "code": "FT",
@@ -60,7 +62,10 @@
     "home": 0,
     "away": 3
    },
-   "half_time_score": null,
+   "half_time_score": {
+    "home": 0,
+    "away": 1
+   },
    "penalty_score": null,
    "winner": "away",
    "venue": null,
@@ -72,21 +77,31 @@
    },
    "detail_path": "matches/9075041.json"
   },
-  "home_coach": null,
-  "away_coach": null,
-  "kickoff_basis": null,
+  "home_coach": {
+   "name_en": "Fábio Carille",
+   "name_ar": null,
+   "display_name": "Fábio Carille",
+   "name_ar_status": null
+  },
+  "away_coach": {
+   "name_en": "Simone Inzaghi",
+   "name_ar": "سيموني إنزاغي",
+   "display_name": "سيموني إنزاغي",
+   "name_ar_status": "common_usage"
+  },
+  "kickoff_basis": "provider_utc",
   "resources": {
    "events": {
     "path": "matches/9075041/events.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/9075041/lineups.json",
-    "status": "not_collected"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/9075041/statistics.json",
-    "status": "not_collected"
+    "status": "available"
    }
   }
  }
