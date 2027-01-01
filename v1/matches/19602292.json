@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:07:19Z",
- "updated_at": "2027-01-01T07:07:09Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:20Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/{id}"
  ],
- "source_updated_at": "2027-01-01T01:00:54Z",
+ "source_updated_at": "2027-01-01T18:28:33Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -30,12 +30,12 @@
    "kickoff_utc": "2027-01-01T16:30:00Z",
    "match_date": "2027-01-01",
    "status": {
-    "code": "SCHEDULED",
-    "name_en": "Scheduled",
-    "name_ar": "لم تبدأ",
+    "code": "FT",
+    "name_en": "Full-time",
+    "name_ar": "انتهت",
     "minute": null,
     "is_live": false,
-    "is_finished": false,
+    "is_finished": true,
     "live_valid_until": null
    },
    "home": {
@@ -58,10 +58,16 @@
     "logo_path": "assets/teams/24674.png",
     "is_al_hilal": true
    },
-   "score": null,
-   "half_time_score": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "half_time_score": {
+    "home": 0,
+    "away": 1
+   },
    "penalty_score": null,
-   "winner": null,
+   "winner": "away",
    "venue": {
     "stadium": {
      "name_en": "Al-Awwal Park",
@@ -78,8 +84,8 @@
    "al_hilal": {
     "side": "away",
     "side_ar": "خارج أرضه",
-    "outcome": null,
-    "outcome_ar": null
+    "outcome": "win",
+    "outcome_ar": "فوز"
    },
    "detail_path": "matches/19602292.json"
   },
@@ -99,15 +105,15 @@
   "resources": {
    "events": {
     "path": "matches/19602292/events.json",
-    "status": "not_yet_published"
+    "status": "available"
    },
    "lineups": {
     "path": "matches/19602292/lineups.json",
-    "status": "not_yet_published"
+    "status": "available"
    },
    "statistics": {
     "path": "matches/19602292/statistics.json",
-    "status": "not_yet_published"
+    "status": "available"
    }
   }
  }

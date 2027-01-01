@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:47:09Z",
- "updated_at": "2027-01-01T15:46:57Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /standings/{league}"
@@ -38,32 +38,15 @@
      "logo_path": "assets/teams/24674.png",
      "is_al_hilal": true
     },
-    "played": 16,
-    "won": 14,
+    "played": 17,
+    "won": 15,
     "drawn": 1,
     "lost": 1,
-    "goals_for": 45,
+    "goals_for": 46,
     "goals_against": 12,
-    "goal_difference": 33,
-    "points": 43,
+    "goal_difference": 34,
+    "points": 46,
     "form": [
-     {
-      "result": "W",
-      "result_ar": "فوز",
-      "date": "2026-10-31",
-      "home_team": {
-       "name_en": "Al Hilal",
-       "name_ar": "الهلال",
-       "display_name": "الهلال"
-      },
-      "away_team": {
-       "name_en": "Al Fateh",
-       "name_ar": "الفتح",
-       "display_name": "الفتح"
-      },
-      "home_score": 2,
-      "away_score": 0
-     },
      {
       "result": "W",
       "result_ar": "فوز",
@@ -148,6 +131,23 @@
       },
       "home_score": 0,
       "away_score": 4
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 1
      }
     ],
     "group": null
@@ -164,32 +164,15 @@
      "logo_path": "assets/teams/24590.png",
      "is_al_hilal": false
     },
-    "played": 16,
+    "played": 17,
     "won": 13,
     "drawn": 1,
-    "lost": 2,
+    "lost": 3,
     "goals_for": 37,
-    "goals_against": 17,
-    "goal_difference": 20,
+    "goals_against": 18,
+    "goal_difference": 19,
     "points": 40,
     "form": [
-     {
-      "result": "W",
-      "result_ar": "فوز",
-      "date": "2026-10-29",
-      "home_team": {
-       "name_en": "Al Nassr",
-       "name_ar": "النصر",
-       "display_name": "النصر"
-      },
-      "away_team": {
-       "name_en": "Al Kholood",
-       "name_ar": "الخلود",
-       "display_name": "الخلود"
-      },
-      "home_score": 5,
-      "away_score": 3
-     },
      {
       "result": "L",
       "result_ar": "خسارة",
@@ -274,6 +257,23 @@
       },
       "home_score": 2,
       "away_score": 4
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "Al Nassr",
+       "name_ar": "النصر",
+       "display_name": "النصر"
+      },
+      "away_team": {
+       "name_en": "Al Hilal",
+       "name_ar": "الهلال",
+       "display_name": "الهلال"
+      },
+      "home_score": 0,
+      "away_score": 1
      }
     ],
     "group": null
@@ -416,32 +416,15 @@
      "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 4,
-    "goals_for": 40,
-    "goals_against": 24,
+    "goals_for": 42,
+    "goals_against": 26,
     "goal_difference": 16,
-    "points": 34,
+    "points": 35,
     "form": [
-     {
-      "result": "L",
-      "result_ar": "خسارة",
-      "date": "2026-10-30",
-      "home_team": {
-       "name_en": "Al Shabab",
-       "name_ar": "الشباب",
-       "display_name": "الشباب"
-      },
-      "away_team": {
-       "name_en": "Al Ahli",
-       "name_ar": "الأهلي",
-       "display_name": "الأهلي"
-      },
-      "home_score": 6,
-      "away_score": 1
-     },
      {
       "result": "W",
       "result_ar": "فوز",
@@ -526,6 +509,23 @@
       },
       "home_score": 3,
       "away_score": 1
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 2,
+      "away_score": 2
      }
     ],
     "group": null
@@ -920,32 +920,15 @@
      "logo_path": null,
      "is_al_hilal": false
     },
-    "played": 16,
+    "played": 17,
     "won": 7,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 7,
-    "goals_for": 21,
-    "goals_against": 18,
+    "goals_for": 23,
+    "goals_against": 20,
     "goal_difference": 3,
-    "points": 23,
+    "points": 24,
     "form": [
-     {
-      "result": "W",
-      "result_ar": "فوز",
-      "date": "2026-10-24",
-      "home_team": {
-       "name_en": "NEOM",
-       "name_ar": "نيوم",
-       "display_name": "نيوم"
-      },
-      "away_team": {
-       "name_en": "Abha",
-       "name_ar": "أبها",
-       "display_name": "أبها"
-      },
-      "home_score": 2,
-      "away_score": 0
-     },
      {
       "result": "W",
       "result_ar": "فوز",
@@ -1029,6 +1012,23 @@
        "display_name": "نيوم"
       },
       "home_score": 4,
+      "away_score": 2
+     },
+     {
+      "result": "D",
+      "result_ar": "تعادل",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "NEOM",
+       "name_ar": "نيوم",
+       "display_name": "نيوم"
+      },
+      "away_team": {
+       "name_en": "Al Ahli",
+       "name_ar": "الأهلي",
+       "display_name": "الأهلي"
+      },
+      "home_score": 2,
       "away_score": 2
      }
     ],

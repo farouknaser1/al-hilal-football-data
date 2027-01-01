@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:47:09Z",
- "updated_at": "2026-12-29T22:00:04Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /teams/slug/{slug}",
@@ -16,8 +16,82 @@
   "reason": null
  },
  "data": {
-  "count": 44,
+  "count": 45,
   "matches": [
+   {
+    "id": 19602292,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-01T16:30:00Z",
+    "match_date": "2027-01-01",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24590,
+     "name_en": "Al Nassr",
+     "name_ar": "النصر",
+     "display_name": "النصر",
+     "short_name_en": "Nassr",
+     "slug": "al-nassr",
+     "logo_path": "assets/teams/24590.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "score": {
+     "home": 0,
+     "away": 1
+    },
+    "half_time_score": {
+     "home": 0,
+     "away": 1
+    },
+    "penalty_score": null,
+    "winner": "away",
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Awwal Park",
+      "name_ar": "الأول بارك",
+      "display_name": "الأول بارك"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
+    "al_hilal": {
+     "side": "away",
+     "side_ar": "خارج أرضه",
+     "outcome": "win",
+     "outcome_ar": "فوز"
+    },
+    "detail_path": "matches/19602292.json"
+   },
    {
     "id": 13596974,
     "competition": {
@@ -1908,7 +1982,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-05-12T18:00:00Z",
     "match_date": "2026-05-12",
     "status": {
      "code": "FT",
@@ -1943,10 +2017,25 @@
      "home": 1,
      "away": 1
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "draw",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Awwal Park",
+      "name_ar": "الأول بارك",
+      "display_name": "الأول بارك"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -1967,7 +2056,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-05-05T18:00:00Z",
     "match_date": "2026-05-05",
     "status": {
      "code": "FT",
@@ -2002,10 +2091,25 @@
      "home": 1,
      "away": 2
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Prince Nayef Sports City Stadium",
+      "name_ar": null,
+      "display_name": "Prince Nayef Sports City Stadium"
+     },
+     "city": {
+      "name_en": "Saihat",
+      "name_ar": "سيهات",
+      "display_name": "سيهات"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",

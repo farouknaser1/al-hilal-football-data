@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:07:19Z",
- "updated_at": "2027-01-01T07:07:09Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/{id}",
   "GET /teams/slug/{slug}",
   "GET /teams/{id}"
  ],
- "source_updated_at": "2027-01-01T01:00:54Z",
+ "source_updated_at": "2027-01-01T01:01:43Z",
  "season": "2026/27",
  "locale": "ar",
  "availability": {
@@ -18,7 +18,7 @@
  },
  "data": {
   "match": {
-   "id": 19602292,
+   "id": 19794312,
    "competition": {
     "id": 87,
     "name_en": "Saudi Pro League",
@@ -29,8 +29,8 @@
    },
    "season": "2026/27",
    "stage": null,
-   "kickoff_utc": "2027-01-01T16:30:00Z",
-   "match_date": "2027-01-01",
+   "kickoff_utc": "2027-01-08T13:35:00Z",
+   "match_date": "2027-01-08",
    "status": {
     "code": "SCHEDULED",
     "name_en": "Scheduled",
@@ -41,13 +41,13 @@
     "live_valid_until": null
    },
    "home": {
-    "id": 24590,
-    "name_en": "Al Nassr",
-    "name_ar": "النصر",
-    "display_name": "النصر",
-    "short_name_en": "Nassr",
-    "slug": "al-nassr",
-    "logo_path": "assets/teams/24590.png",
+    "id": 2368223,
+    "name_en": "Al Faisaly",
+    "name_ar": "الفيصلي",
+    "display_name": "الفيصلي",
+    "short_name_en": "Faisaly",
+    "slug": "al-faisaly",
+    "logo_path": "assets/teams/2368223.png",
     "is_al_hilal": false
    },
    "away": {
@@ -66,14 +66,14 @@
    "winner": null,
    "venue": {
     "stadium": {
-     "name_en": "Al-Awwal Park",
-     "name_ar": "الأول بارك",
-     "display_name": "الأول بارك"
+     "name_en": "Al Majma'ah Sports City",
+     "name_ar": null,
+     "display_name": "Al Majma'ah Sports City"
     },
     "city": {
-     "name_en": "Riyadh",
-     "name_ar": "الرياض",
-     "display_name": "الرياض"
+     "name_en": "Harmah",
+     "name_ar": null,
+     "display_name": "Harmah"
     },
     "basis": "home_club_stadium"
    },
@@ -83,7 +83,7 @@
     "outcome": null,
     "outcome_ar": null
    },
-   "detail_path": "matches/19602292.json"
+   "detail_path": "matches/19794312.json"
   }
  }
 }

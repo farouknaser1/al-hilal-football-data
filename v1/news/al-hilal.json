@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:47:09Z",
- "updated_at": "2027-01-01T15:47:04Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:25Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -27,6 +27,768 @@
   "count": 100,
   "articles": [
    {
+    "id": "ef08e9e4261a8ab3",
+    "title": "الجماز: الهلال فاز بالمحصلة لا بالمستوى وتجاوز الكبار.. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890487.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T21:48:32Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "9ab020c7f91d8651",
+    "title": "نواف بن سعد: الهلال سيطلب عدم إسناد مباريات الفريق إلى كوفاتش",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%86%D9%88%D8%A7%D9%81-%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3%D9%8A%D8%B7%D9%84%D8%A8-%D8%B9%D8%AF%D9%85-%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82-%D8%A5%D9%84%D9%89-%D9%83%D9%88%D9%81%D8%A7%D8%AA%D8%B4-780892",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T21:42:09Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "5a2da443161f77d0",
+    "title": "نواف شكرالله: إلغاء هدف الهلال صحيح والإنذار في الدقيقة 63 كان للنصر .. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890467.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T21:33:22Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "b7c6af27cd59a1db",
+    "title": "بن زكري: الفتح أصعب من الهلال",
+    "url": "https://aawsat.com/node/5359333",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T21:31:53Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "c902ee3b06146ccf",
+    "title": "هدف الهلال الملغي أمام النصر يثير الجدل.. هل أخطأت التقنية؟",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%84%D8%BA%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%87%D9%84-%D8%A3%D8%AE%D8%B7%D8%A3%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9%D8%9F",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-01T21:28:56Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "a2a179b1cade5f84",
+    "title": "مندش الأفضل في ديربي الرياض.. وتقييم صادم لرونالدو",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86%D8%AF%D8%B4-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%B5%D8%A7%D8%AF%D9%85-%D9%84%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-01T21:28:20Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "b3c6ed4a6edca952",
+    "title": "ياسين بونو يعلق على الفوز في الديربي ومشادات الحكم.. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890468.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T21:26:00Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "7bbb5a6d730154e5",
+    "title": "كم مرة ابتسم الربيع لـ«بطل الشتاء» في الدوري السعودي؟",
+    "url": "https://aawsat.com/node/5359329",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T21:11:19Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "9318cfdcc0905b95",
+    "title": "رئيس الهلال يهاجم حكم ديربي الرياض: لا نريده مستقبلًا",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%AD%D9%83%D9%85-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D8%A7-%D9%86%D8%B1%D9%8A%D8%AF%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%8B%D8%A7",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-01T21:08:26Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "c9d5d7ff4ab8818c",
+    "title": "بهدف مندش.. الهلال يواصل حرمان \"بينتو\" من نظافة الشباك",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%87%D8%AF%D9%81-%D9%85%D9%86%D8%AF%D8%B4-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A8%D9%8A%D9%86%D8%AA%D9%88-%D9%85%D9%86-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83-780889",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T21:06:37Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "aff65b2505fc3473",
+    "title": "بونو: ليس من صالح الهلال أن يكون في ذروة مستوياته الآن",
+    "url": "https://aawsat.com/node/5359327",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T20:51:40Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "071f79a24c6f06c4",
+    "title": "حسان تمبكتي: الهلال لا ينهي عامًا أو يبدأ آخر إلا بإسعاد جماهيره",
+    "url": "https://slaati.com/2027/01/01/p2890464.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T20:50:40Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "93149a7db20bd59f",
+    "title": "سلطان مندش يكشف سر تألقه بعد هدف حسم الديربي",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D9%85%D9%86%D8%AF%D8%B4-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%B1-%D8%AA%D8%A3%D9%84%D9%82%D9%87-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AF%D9%81-%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-780888",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T20:44:53Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "ec95a30959cabdec",
+    "title": "بوستيكوجلو: كنا نستحق التسجيل.. أتحمل المسؤولية كاملة.. ولم نخسر الدوري",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%83%D9%86%D8%A7-%D9%86%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84--%D8%A7%D9%94%D8%AA%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%88%D9%94%D9%88%D9%84%D9%8A%D8%A9-%D9%83%D8%A7%D9%85%D9%84%D8%A9--%D9%88%D9%84%D9%85-%D9%86%D8%AE%D8%B3%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/blt645dbcc0a60bd965",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T20:44:31Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "8719049fd942c6f5",
+    "title": "مدرب النصر: سننافس على كل البطولات رغم قلة اللاعبين المتاحين",
+    "url": "https://aawsat.com/node/5359321",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T20:36:04Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "10956d1d1b631657",
+    "title": "بينتو يواصل رقمه السلبي.. وبونو ثاني «كلين شيت»",
+    "url": "https://arriyadiyah.com/908412",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T20:35:01Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "2f43ebc0dfdb3d59",
+    "title": "ياسر القحطاني بعد الديربي: الرياض الليلة زرقاء",
+    "url": "https://slaati.com/2027/01/01/p2890458.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T20:30:27Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "c2f0a574b03a77d6",
+    "title": "علي لاجامي يهدي مشجعًا هلاليًا قميصه بعد الفوز على النصر .. فيديو",
+    "url": "https://slaati.com/2027/01/01/p2890459.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T20:30:23Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "08f4721c2a8ef01b",
+    "title": "حافظ على نشاطه التهديفي.. ديربي الرياض يرفض السلبية",
+    "url": "https://arriyadiyah.com/908411",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T20:30:10Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "4bca6ba5e5bd07b0",
+    "title": "ماني: الدوري لم يُحسم وما زال أمامنا مشوار طويل",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%85%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%84%D9%85-%D9%8A%D8%AD%D8%B3%D9%85-%D9%88%D9%85%D8%A7-%D8%B2%D8%A7%D9%84-%D8%A3%D9%85%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B4%D9%88%D8%A7%D8%B1-%D8%B7%D9%88%D9%8A%D9%84-780887",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T20:23:49Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "1b1b577a01323b32",
+    "title": "بونو: أجواء الديربي جميلة.. والهلال ظهر بالمستوى المطلوب",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%88%D9%86%D9%88-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AC%D9%85%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B8%D9%87%D8%B1-%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8-780886",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T20:18:34Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "29803652021adaa5",
+    "title": "رونالدو يتوه... وسالم يحتفل... والهلال يحسمها بـ«السهل الممتنع»",
+    "url": "https://aawsat.com/node/5359317",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T20:16:00Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "4d98d5fd1a69f728",
+    "title": "الهلال يكتب التاريخ أمام النصر ويعادل إنجاز الأهلي",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D9%8A%D8%B9%D8%A7%D8%AF%D9%84-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-780885",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T20:07:02Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "d995fb19683c0739",
+    "title": "إنزاغي يمتدح مندش... ويؤكد: أنا محظوظ في الهلال",
+    "url": "https://aawsat.com/node/5359315",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T20:05:09Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "dd2ad7cdcb3e4c9d",
+    "title": "بوستيكوغلو بعد خسارة الديربي: فخور باللاعبين وسنواصل المنافسة",
+    "url": "https://slaati.com/2027/01/01/p2890452.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-01T20:03:05Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "16adcdb3f8b91305",
+    "title": "فوز الهلال يوقف رقم النصر القياسي",
+    "url": "https://arriyadiyah.com/908409",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:58:58Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "50da1a76a9cb8ffc",
+    "title": "ديربي الرياض.. كامل العدد",
+    "url": "https://arriyadiyah.com/908408",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:56:05Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "6d92c8462abcf52d",
+    "title": "مندش يتصدر تقييمات الديربي.. وسافيتش الأخير",
+    "url": "https://arriyadiyah.com/908406",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:42:49Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "2b081b811935470a",
+    "title": "إنزاجي يجيب.. كيف قاد الهلال للفوز بديربي النصر رغم غيابه عن التدريبات؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%95%D9%86%D8%B2%D8%A7%D8%AC%D9%8A-%D9%8A%D8%AC%D9%8A%D8%A8--%D9%83%D9%8A%D9%81-%D9%82%D8%A7%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%84%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B1%D8%BA%D9%85-%D8%BA%D9%8A%D8%A7%D8%A8%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA/bltb00492ba8f89fac9",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T19:36:01Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f788a7c1cab11ac3",
+    "title": "بوستيكوغلو: فخور بلاعبي النصر رغم الظروف الصعبة",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%BA%D9%84%D9%88-%D9%81%D8%AE%D9%88%D8%B1-%D8%A8%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%B8%D8%B1%D9%88%D9%81-%D8%A7%D9%84%D8%B5%D8%B9%D8%A8%D8%A9-780880",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T19:32:03Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "89842d5ddaaf2e25",
+    "title": "بوستيكوجلو: الخسارة محبطة.. وفريقي قدّم كل شئ",
+    "url": "https://arriyadiyah.com/908405",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:31:52Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "8af0100133c54e3d",
+    "title": "إنزاغي يقدم التعازي لكينيونيس.. ويشيد بأداء لاعبي الهلال",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A5%D9%86%D8%B2%D8%A7%D8%BA%D9%8A-%D9%8A%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%B2%D9%8A-%D9%84%D9%83%D9%8A%D9%86%D9%8A%D9%88%D9%86%D9%8A%D8%B3-%D9%88%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A3%D8%AF%D8%A7%D8%A1-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-780879",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T19:25:31Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "b917537ffb01059e",
+    "title": "قمة الأول بارك هلالية... بأقدام «سعودية»",
+    "url": "https://aawsat.com/node/5359309",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T19:20:07Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "eb4006b3a5ec6005",
+    "title": "إنزاجي: محظوظ بـ 9 مساعدين.. وتجاوزنا ضغط النصر",
+    "url": "https://arriyadiyah.com/908404",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:17:48Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "59983ca307df0854",
+    "title": "4 سنوات من العذاب.. الهلال عقدة رونالدو التاريخية في السعودية",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B0%D8%A7%D8%A8--%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%82%D8%AF%D8%A9-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/blt892adbd533faeaba",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T19:11:24Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "2f79fd05f7769906",
+    "title": "ريشة: كوليبالي ومحزري أفلتا من عقوبة التهور.. وسافيتش لا يستحق الطرد",
+    "url": "https://arriyadiyah.com/908403",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T19:03:08Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f1fd205b85de600e",
+    "title": "سلطان مندش... 6 دقائق تقوده لرقم تاريخي في الدوري السعودي للمحترفين",
+    "url": "https://aawsat.com/node/5359306",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T18:58:52Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f82b853f6167ddf4",
+    "title": "الهلال يُطفئ ماكينة النصر التهديفية بعد 103 مباريات",
+    "url": "https://aawsat.com/node/5359305",
+    "source": {
+     "id": "aawsat",
+     "name": "الشرق الأوسط",
+     "website": "https://aawsat.com"
+    },
+    "published_at": "2027-01-01T18:55:53Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "1527748101693a64",
+    "title": "بالفيديو.. ميسي يطارد رونالدو في ديربي الرياض",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D9%85%D9%8A%D8%B3%D9%8A-%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/bltdc157f224f6f604c",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T18:49:36Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "5443d068b69d7b64",
+    "title": "بعد 14 عاما.. هدف يحسم فوز الهلال بـ «الديربي»",
+    "url": "https://arriyadiyah.com/908400",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T18:46:34Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "33700a4b317da9a0",
+    "title": "بالفيديو.. الهلال يحسم ديربي الرياض أمام النصر ويبتعد بصدارة دوري روشن",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%B3%D9%85-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D9%8A%D8%A8%D8%AA%D8%B9%D8%AF-%D8%A8%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt35e0ec7e5f21f1e4",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T18:31:57Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "366841c3d9bd126c",
+    "title": "ما هو تاريخ مواجهات الهلال والنصر في ديربي الرياض بجميع البطولات؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D9%87%D9%88-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/1vrq8ibdjbkn61ires3sbp3t0n",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T18:31:11Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "43e6343ebc6cdae0",
+    "title": "فيديو: خبير تحكيمي يحسم الجدل.. هل استحق سافيتش الطرد في ديربي الرياض؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%AA%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84--%D9%87%D9%84-%D8%A7%D8%B3%D8%AA%D8%AD%D9%82-%D8%B3%D8%A7%D9%81%D9%8A%D8%AA%D8%B4-%D8%A7%D9%84%D8%B7%D8%B1%D8%AF-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/bltd55eb2e7e24dc180",
+    "source": {
+     "id": "kooora",
+     "name": "كووورة",
+     "website": "https://www.kooora.com"
+    },
+    "published_at": "2027-01-01T18:29:34Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f021def9f448cb1d",
+    "title": "الهلال يهزم النصر في ديربي الرياض ويعزز صدارته لروشن",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D9%8A%D8%B9%D8%B2%D8%B2-%D8%B5%D8%AF%D8%A7%D8%B1%D8%AA%D9%87-%D9%84%D8%B1%D9%88%D8%B4%D9%86-780874",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T18:26:57Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "54b59e8717e4e76c",
+    "title": "إصابة قوية تُجبر مارتينيلي على مغادرة ديربي الرياض",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D8%AA%D8%AC%D8%A8%D8%B1-%D9%85%D8%A7%D8%B1%D8%AA%D9%8A%D9%86%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-780871",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T17:58:11Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "f3ce63dd5d95b0a2",
+    "title": "النصر يخسر فيليش أمام الفتح",
+    "url": "https://arriyadiyah.com/908398",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T17:54:48Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "1c42b11796a58ed4",
+    "title": "بعد انتظار 20 مباراة.. مندش يهز شباك النصر",
+    "url": "https://arriyadiyah.com/908395",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T17:31:24Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "7b88ec05c8d1d92c",
+    "title": "مدرب أبها: الفتح كان أصعب من الهلال وفريقنا يحتاج إلى تدعيم",
+    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A3%D8%A8%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D8%AA%D8%AD-%D9%83%D8%A7%D9%86-%D8%A3%D8%B5%D8%B9%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D9%81%D8%B1%D9%8A%D9%82%D9%86%D8%A7-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%A5%D9%84%D9%89-%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-780861",
+    "source": {
+     "id": "akhbaar24",
+     "name": "أخبار 24",
+     "website": "https://www.akhbaar24.com"
+    },
+    "published_at": "2027-01-01T16:13:00Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
     "id": "97bd78f9d529bd41",
     "title": "تأخر وصول بعثة النصر إلى الملعب بسبب الزحام المروري",
     "url": "https://slaati.com/2027/01/01/p2890354.html/",
@@ -36,6 +798,22 @@
      "website": "https://slaati.com"
     },
     "published_at": "2027-01-01T15:41:42Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "175f0b373efaba2d",
+    "title": "الهلال يواجه النصر بتعديل وحيد",
+    "url": "https://arriyadiyah.com/908387",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T15:38:47Z",
     "topics": [
      "al-hilal",
      "saudi-pro-league"
@@ -70,6 +848,22 @@
     "published_at": "2027-01-01T15:35:12Z",
     "topics": [
      "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "67605011e560a762",
+    "title": "النصر أمام الهلال بتشكيل نهائي السوبر",
+    "url": "https://arriyadiyah.com/908385",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T15:30:05Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
     ],
     "image_url": null
    },
@@ -130,6 +924,22 @@
      "website": "https://www.akhbaar24.com"
     },
     "published_at": "2027-01-01T15:27:13Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "a4171914d9b54792",
+    "title": "صراع الصدارة يتجدّد في «الديربي»",
+    "url": "https://arriyadiyah.com/908383",
+    "source": {
+     "id": "arriyadiyah",
+     "name": "الرياضية",
+     "website": "https://arriyadiyah.com"
+    },
+    "published_at": "2027-01-01T14:56:02Z",
     "topics": [
      "al-hilal",
      "saudi-pro-league"
@@ -791,807 +1601,6 @@
      "website": "https://slaati.com"
     },
     "published_at": "2026-12-31T18:16:30Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "7b95906235474603",
-    "title": "كومان خارج الديربي",
-    "url": "https://www.alwatan.com.sa/article/%D9%83%D9%88%D9%85%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A",
-    "source": {
-     "id": "alwatan",
-     "name": "الوطن",
-     "website": "https://www.alwatan.com.sa"
-    },
-    "published_at": "2026-12-31T18:14:51Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "a868f995c0aa2a72",
-    "title": "أبها يثبت تشكيلة الهلال",
-    "url": "https://www.alwatan.com.sa/article/%D8%A3%D8%A8%D9%87%D8%A7-%D9%8A%D8%AB%D8%A8%D8%AA-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84",
-    "source": {
-     "id": "alwatan",
-     "name": "الوطن",
-     "website": "https://www.alwatan.com.sa"
-    },
-    "published_at": "2026-12-31T18:09:35Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "7acae026b3e2b218",
-    "title": "فيديو أثار الجدل.. هل تأخر رونالدو عن تدريب النصر قبل ديربي الهلال؟",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%94%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84--%D9%87%D9%84-%D8%AA%D8%A7%D9%94%D8%AE%D8%B1-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%B9%D9%84%D9%89-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/blt9cd83bea044265d0",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T18:03:25Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "5c03bc287e82cc27",
-    "title": "النصر يدرس إقامة احتفالية استثنائية لرونالدو عند تسجيل هدفه الألف",
-    "url": "https://slaati.com/2026/12/31/p2890145.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-31T17:52:12Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "20baeaa401aaa27a",
-    "title": "تشكيل الهلال المتوقع أمام النصر في ديربي الرياض",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-780779",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T17:49:23Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "ecc70111df9ec7d6",
-    "title": "بالفيديو.. النصيري يعاقب حمدالله ويضرب رونالدو قبل ديربي الرياض",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%A7%D9%84%D9%86%D8%B5%D9%8A%D8%B1%D9%8A-%D9%8A%D8%B9%D8%A7%D9%82%D8%A8-%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%8A%D8%B6%D8%B1%D8%A8-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/bltf2cd404b2e41dce8",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T17:44:57Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "2975b79db37eebcb",
-    "title": "تشكيل النصر المتوقع أمام الهلال في ديربي الرياض",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-780777",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T17:39:46Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "20fe0fb71e352412",
-    "title": "قائمة النصر.. 7 أجانب وسلام وحيدر حاضران",
-    "url": "https://arriyadiyah.com/908271",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T17:29:25Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "142ad78f89050d95",
-    "title": "لعنة المونديال تضرب ديربي الرياض.. تذاكر مباراة النصر والهلال بآلاف الريالات",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%B9%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6--%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D9%93%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84%D8%A7%D8%AA/bltd1ad00d462a091c7",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T17:22:40Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "8e108ef7a97551da",
-    "title": "وكيل إنزاغي يرد على أنباء انتقاله إلى أتلتيكو مدريد",
-    "url": "https://slaati.com/2026/12/31/p2890135.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-31T17:15:52Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "2baa996df6922a43",
-    "title": "5 غيابات في النصر أمام الهلال",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-780762",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T16:35:36Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "34b95e53945db043",
-    "title": "ديربي الهلال والنصر.. بينتو بلا شباك نظيفة في 360 دقيقة",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A8%D9%8A%D9%86%D8%AA%D9%88-%D8%A8%D9%84%D8%A7-%D8%B4%D8%A8%D8%A7%D9%83-%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D9%81%D9%8A-360-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-780758",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T16:12:07Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "3ee695596db477d0",
-    "title": "بونو أمام النصر.. 9 أهداف وشباك نظيفة مرة وحيدة",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%88%D9%86%D9%88-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-9-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D9%88%D8%B4%D8%A8%D8%A7%D9%83-%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D9%85%D8%B1%D8%A9-%D9%88%D8%AD%D9%8A%D8%AF%D8%A9-780757",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T16:00:31Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "dc7194db4162d07c",
-    "title": "زكري يثبت تشكيل أبها",
-    "url": "https://arriyadiyah.com/908267",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T15:42:17Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "4e98ba4516ef86a5",
-    "title": "كومان خارج حسابات بوستيكوغلو في ديربي الرياض",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%83%D9%88%D9%85%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%BA%D9%84%D9%88-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-780746",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T14:12:12Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "d71f1f49eee183a1",
-    "title": "النصر والهلال.. تذاكر الديربي 1100 %",
-    "url": "https://arriyadiyah.com/908256",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T13:13:00Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "e7a176b45310354b",
-    "title": "النصر.. كومان خارج حسابات الهلال",
-    "url": "https://arriyadiyah.com/908255",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T13:06:06Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "8ec1e3fb61620803",
-    "title": "وكيل إنزاغي ينفي انتقاله إلى أتلتيكو مدريد في صفقة تبادل",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%88%D9%83%D9%8A%D9%84-%D8%A5%D9%86%D8%B2%D8%A7%D8%BA%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%81%D9%8A-%D8%B5%D9%81%D9%82%D8%A9-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-780736",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T13:00:15Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "049e5c2a04377c3b",
-    "title": "شكوك حول لحاق موهبة النصر بديربي الهلال بعد إصابة مفاجئة!",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B4%D9%83%D9%88%D9%83-%D8%AD%D9%88%D9%84-%D9%84%D8%AD%D8%A7%D9%82-%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A8%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D9%85%D9%81%D8%A7%D8%AC%D9%8A%D9%94%D8%A9/blt15f59114ea6f7fe6",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T10:55:24Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "635b586ecb2da9ad",
-    "title": "وكيل أعمال مدرب الهلال: قصة إنزاجي وسيميوني خيالية",
-    "url": "https://arriyadiyah.com/908237",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T10:47:25Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "026e58ec24abd586",
-    "title": "ديربي العاصمة.. النصر والهلال في مواجهة الأرقام والتاريخ",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-780714",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T10:22:13Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "ea434828bd054a11",
-    "title": "شاهد | كومان يخطف القلوب قبل ديربي الهلال!",
-    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B4%D8%A7%D9%87%D8%AF-%D9%83%D9%88%D9%85%D8%A7%D9%86-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84",
-    "source": {
-     "id": "winwin",
-     "name": "winwin",
-     "website": "https://www.winwin.com"
-    },
-    "published_at": "2026-12-31T10:14:44Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "3342ccf1fcf3f946",
-    "title": "القادسية يترقب ديربي الهلال والنصر.. حسابات الصدارة",
-    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9",
-    "source": {
-     "id": "winwin",
-     "name": "winwin",
-     "website": "https://www.winwin.com"
-    },
-    "published_at": "2026-12-31T10:13:08Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "557b72c99fa3c054",
-    "title": "ما القنوات الناقلة لديربي الرياض بين النصر والهلال في دوري روشن السعودي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt8da3770d1f44c4a5",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T10:09:25Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "497403f229c1b566",
-    "title": "حرب داخلية تقسم أتلتيكو مدريد.. هل تدفع سيميوني نحو الرحيل للهلال؟",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D8%B1%D8%A8-%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D9%82%D8%B3%D9%85-%D8%A7%D9%94%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF--%D9%87%D9%84-%D8%AA%D8%AF%D9%81%D8%B9-%D8%B3%D9%8A%D9%85%D9%8A%D9%88%D9%86%D9%8A-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D9%84%D9%84%D9%87%D9%84%D8%A7%D9%84/blt4dd8068080403255",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T10:07:18Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "38c593c6d9bd5dce",
-    "title": "ماذا يفعل كريستيانو رونالدو في ديربي النصر والهلال؟",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%81%D8%B9%D9%84-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-780711",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-31T10:07:09Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "4a1b26ff063d7247",
-    "title": "الدعيع: جماهير الاتحاد والأهلي ترغب في صفقات جديدة.. فيديو",
-    "url": "https://slaati.com/2026/12/31/p2890035.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-31T09:48:53Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "a6c56e6e2b402ea5",
-    "title": "مفاجأة تلوح في الأفق قبل ديربي الرياض بين الهلال والنصر",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9-%D8%AA%D9%84%D9%88%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%94%D9%81%D9%82-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1/blta7f12232e59c8acf",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-31T08:16:36Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "cc27e58f634ae0a3",
-    "title": "عكس النصر.. جهاز الهلال في أزمة بسبب كثرة النجوم قبل الديربي",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%83%D8%B3-%D8%A7%D9%84%D9%86%D8%B5%D8%B1--%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%94%D8%B2%D9%85%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%83%D8%AB%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A/bltb71900c1f81752c7",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-30T23:27:23Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "5972f89a27744dcc",
-    "title": "عدنان جستنيه ينتقد صفقة فينالدوم ويطالب باستقطاب مالكوم.. فيديو",
-    "url": "https://slaati.com/2026/12/31/p2889990.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T23:20:25Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "407d82cd217c2323",
-    "title": "عبدالله فلاته: الدوري يحتاج فوز النصر على الهلال لمزيد من الإثارة.. فيديو",
-    "url": "https://slaati.com/2026/12/31/p2889986.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T23:17:23Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "2ce6c1c91b1b03c7",
-    "title": "شكوك حول مشاركة راكان الغامدي مع النصر أمام الهلال",
-    "url": "https://slaati.com/2026/12/31/p2889988.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T23:09:49Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "d6703cd949b7caf7",
-    "title": "من النجوم إلى الشباب.. إصابة جديدة تهز النصر قبل ديربي الهلال",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8--%D8%A7%D9%95%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%87%D8%B2-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84/blt729735eebf0341bc",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-30T23:04:44Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "f22c3b691ba1411b",
-    "title": "الغيامة: إصابات النصر تزيد صعوبة مهمته قبل الديربي .. فيديو",
-    "url": "https://slaati.com/2026/12/31/p2889983.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T22:51:39Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "c63e222ff0434d1e",
-    "title": "النصر والهلال يحاولان كسر عادة متكررة ترافق ديربي الأول بارك",
-    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D9%86-%D9%83%D8%B3%D8%B1-%D8%B9%D8%A7%D8%AF%D8%A9-%D9%85%D8%AA%D9%83%D8%B1%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%81%D9%82-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A8%D8%A7%D8%B1%D9%83",
-    "source": {
-     "id": "winwin",
-     "name": "winwin",
-     "website": "https://www.winwin.com"
-    },
-    "published_at": "2026-12-30T22:38:58Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "1155ac5ac8d1fe7c",
-    "title": "حسان تمبكتي يحتفل بزفافه في الرياض وسط تهاني جماهير الهلال.. فيديو",
-    "url": "https://slaati.com/2026/12/31/p2889980.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T22:33:41Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "a92939e2a069671b",
-    "title": "إنزاغي ينتظر الموافقة الطبية لحسم موقفه من قيادة الهلال أمام النصر",
-    "url": "https://slaati.com/2026/12/31/p2889978.html/",
-    "source": {
-     "id": "slaati",
-     "name": "صدى",
-     "website": "https://slaati.com"
-    },
-    "published_at": "2026-12-30T22:15:07Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "78f7681bb7cf525e",
-    "title": "خاص | إنزاغي يصل الرياض ويقود الهلال في ديربي النصر",
-    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AE%D8%A7%D8%B5-%D8%A5%D9%86%D8%B2%D8%A7%D8%BA%D9%8A-%D9%8A%D8%B5%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
-    "source": {
-     "id": "winwin",
-     "name": "winwin",
-     "website": "https://www.winwin.com"
-    },
-    "published_at": "2026-12-30T22:11:06Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "3a6fd321dc863e33",
-    "title": "راكان أزمة.. سالم يناور",
-    "url": "https://arriyadiyah.com/908228",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-30T22:09:26Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "ad78c42ee7d8017b",
-    "title": "رونالدو يصطدم بعقدة غير متوقعة في ملعبه أمام الهلال",
-    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%B5%D8%B7%D8%AF%D9%85-%D8%A8%D8%B9%D9%82%D8%AF%D8%A9-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D8%B9%D8%A8%D9%87-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84",
-    "source": {
-     "id": "winwin",
-     "name": "winwin",
-     "website": "https://www.winwin.com"
-    },
-    "published_at": "2026-12-30T22:07:14Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "5f4237e3d9b6b89b",
-    "title": "عام تاريخي وحصاد مأساوي.. 2026 السنة التي غيرت وجه الهلال إلى الأبد",
-    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D8%A7%D9%85-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%88%D8%AD%D8%B5%D8%A7%D8%AF-%D9%85%D8%A7%D9%94%D8%B3%D8%A7%D9%88%D9%8A--2026-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%BA%D9%8A%D8%B1%D8%AA-%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D9%94%D8%A8%D8%AF/blt7aa0594c8e3a8bfa",
-    "source": {
-     "id": "kooora",
-     "name": "كووورة",
-     "website": "https://www.kooora.com"
-    },
-    "published_at": "2026-12-30T21:32:21Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "f55ea76cca355fb3",
-    "title": "الهلال يستهدف معادلة رقم الأهلي التاريخي أمام النصر في \"روشن\"",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%B1%D9%82%D9%85-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-780679",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-30T21:29:50Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "ed09baa15cfd3cb6",
-    "title": "إدواردو: لن أنسى سوبر لندن.. والديربي هلالي",
-    "url": "https://arriyadiyah.com/908219",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-30T21:08:17Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "f193af612d2568b4",
-    "title": "إنزاغي ينتظر الضوء الأخضر طبياً… واحتمال ضئيل لغيابه عن الديربي",
-    "url": "https://aawsat.com/node/5358622",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-30T20:13:34Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "3f822c3cf0ec2ac7",
-    "title": "تحضيرات هلالية",
-    "url": "https://arriyadiyah.com/908210",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-30T19:28:47Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "525cb5287190f05a",
-    "title": "النصر يستقبل الهلال.. صراع الصدارة وعقدة تقترب من 6 سنوات",
-    "url": "https://www.aljazeera.net/sport/2026/12/31/%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%8a%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%b5%d8%b1%d8%a7%d8%b9-%d8%a7%d9%84%d8%b5%d8%af%d8%a7%d8%b1%d8%a9?traffic_source=rss",
-    "source": {
-     "id": "aljazeera",
-     "name": "الجزيرة نت",
-     "website": "https://www.aljazeera.net"
-    },
-    "published_at": "2026-12-30T19:00:00Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "8c1de98e55192002",
-    "title": "النصر يستعد",
-    "url": "https://arriyadiyah.com/908202",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-30T18:46:52Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "e086293e91ee3e83",
-    "title": "الهلال يجهز عرضًا ضخمًا للتعاقد مع سيميوني",
-    "url": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%AC%D9%87%D8%B2-%D8%B9%D8%B1%D8%B6%D8%A7-%D8%B6%D8%AE%D9%85%D8%A7-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B3%D9%8A%D9%85%D9%8A%D9%88%D9%86%D9%8A-780661",
-    "source": {
-     "id": "akhbaar24",
-     "name": "أخبار 24",
-     "website": "https://www.akhbaar24.com"
-    },
-    "published_at": "2026-12-30T17:48:32Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "08041c8bd3752029",
-    "title": "وجوه جديدة ترفع سخونة الديربي",
-    "url": "https://www.alwatan.com.sa/article/%D9%88%D8%AC%D9%88%D9%87-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%B3%D8%AE%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A",
-    "source": {
-     "id": "alwatan",
-     "name": "الوطن",
-     "website": "https://www.alwatan.com.sa"
-    },
-    "published_at": "2026-12-30T17:36:58Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "4ada46291ecd7b7a",
-    "title": "4 أجانب و3 سعوديين يترقبون ظهورهم الأول في ديربي الرياض",
-    "url": "https://aawsat.com/node/5358595",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-30T17:27:50Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "5629aaa9159608f8",
-    "title": "ديربي الرياض... أسرار المطاردة التي دامت 43 عاماً",
-    "url": "https://aawsat.com/node/5358590",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-30T17:10:30Z",
     "topics": [
      "al-hilal",
      "saudi-pro-league"

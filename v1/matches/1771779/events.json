@@ -1,16 +1,313 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:23Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 1771779,
+  "count": 10,
+  "events": [
+   {
+    "id": 12832157,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": "assets/teams/24587.png",
+     "is_al_hilal": false
+    },
+    "minute": 11,
+    "stoppage_minute": null,
+    "minute_label": "11'",
+    "player": {
+     "name_en": "J. King",
+     "name_ar": null,
+     "display_name": "J. King",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19613802,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 19,
+    "stoppage_minute": null,
+    "minute_label": "19'",
+    "player": {
+     "name_en": "Y. Akçiçek",
+     "name_ar": null,
+     "display_name": "Y. Akçiçek",
+     "name_ar_status": null,
+     "id": 60263
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 12832158,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 34,
+    "stoppage_minute": null,
+    "minute_label": "34'",
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19613798,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 34,
+    "stoppage_minute": null,
+    "minute_label": "34'",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19613801,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": "assets/teams/24587.png",
+     "is_al_hilal": false
+    },
+    "minute": 42,
+    "stoppage_minute": null,
+    "minute_label": "42'",
+    "player": {
+     "name_en": "Mansour Hamzi",
+     "name_ar": null,
+     "display_name": "Mansour Hamzi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19613800,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": "assets/teams/24587.png",
+     "is_al_hilal": false
+    },
+    "minute": 53,
+    "stoppage_minute": null,
+    "minute_label": "53'",
+    "player": {
+     "name_en": "Ahmad Asiri",
+     "name_ar": null,
+     "display_name": "Ahmad Asiri",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19613799,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24587,
+     "name_en": "Al Khaleej",
+     "name_ar": "الخليج",
+     "display_name": "الخليج",
+     "short_name_en": "Khaleej",
+     "slug": "al-khaleej",
+     "logo_path": "assets/teams/24587.png",
+     "is_al_hilal": false
+    },
+    "minute": 77,
+    "stoppage_minute": null,
+    "minute_label": "77'",
+    "player": {
+     "name_en": "A. Moris",
+     "name_ar": null,
+     "display_name": "A. Moris",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 12832159,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 79,
+    "stoppage_minute": null,
+    "minute_label": "79'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19613803,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 83,
+    "stoppage_minute": null,
+    "minute_label": "83'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19613804,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 87,
+    "stoppage_minute": null,
+    "minute_label": "87'",
+    "player": {
+     "name_en": "Marcos Leonardo",
+     "name_ar": null,
+     "display_name": "Marcos Leonardo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   }
+  ]
+ }
 }

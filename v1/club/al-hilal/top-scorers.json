@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:47:09Z",
- "updated_at": "2027-01-01T15:46:58Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:22Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /leagues/{id}/topscorers"
@@ -136,13 +136,13 @@
     "total_cards": null
    },
    {
-    "rank": 42,
+    "rank": 33,
     "player": {
-     "name_en": "C. Summerville",
-     "name_ar": null,
-     "display_name": "C. Summerville",
-     "name_ar_status": null,
-     "id": 60279
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
     },
     "team": {
      "id": 24674,
@@ -155,7 +155,7 @@
      "is_al_hilal": true
     },
     "is_al_hilal": true,
-    "goals": 3,
+    "goals": 4,
     "penalties": 0,
     "assists": null,
     "yellow_cards": null,
@@ -163,13 +163,13 @@
     "total_cards": null
    },
    {
-    "rank": 42,
+    "rank": 43,
     "player": {
-     "name_en": "Sultan Mandash",
-     "name_ar": "سلطان مندش",
-     "display_name": "سلطان مندش",
-     "name_ar_status": "common_usage",
-     "id": 60280
+     "name_en": "C. Summerville",
+     "name_ar": null,
+     "display_name": "C. Summerville",
+     "name_ar_status": null,
+     "id": 60279
     },
     "team": {
      "id": 24674,

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T15:47:09Z",
- "updated_at": "2027-01-01T15:46:58Z",
+ "generated_at": "2027-01-01T21:51:30Z",
+ "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/date/{date}",
@@ -16,7 +16,7 @@
   "reason": null
  },
  "data": {
-  "count": 79,
+  "count": 80,
   "matches": [
    {
     "id": 9074071,
@@ -3311,13 +3311,13 @@
     "kickoff_utc": "2027-01-01T14:00:00Z",
     "match_date": "2027-01-01",
     "status": {
-     "code": "LIVE",
-     "name_en": "Live",
-     "name_ar": "مباشر",
-     "minute": "89'",
-     "is_live": true,
-     "is_finished": false,
-     "live_valid_until": "2027-01-01T16:31:58Z"
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
     },
     "home": {
      "id": 24672,
@@ -3340,12 +3340,12 @@
      "is_al_hilal": false
     },
     "score": {
-     "home": 1,
+     "home": 2,
      "away": 2
     },
     "half_time_score": null,
     "penalty_score": null,
-    "winner": null,
+    "winner": "draw",
     "venue": null,
     "al_hilal": null,
     "detail_path": null
@@ -3365,12 +3365,12 @@
     "kickoff_utc": "2027-01-01T16:30:00Z",
     "match_date": "2027-01-01",
     "status": {
-     "code": "SCHEDULED",
-     "name_en": "Scheduled",
-     "name_ar": "لم تبدأ",
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
      "minute": null,
      "is_live": false,
-     "is_finished": false,
+     "is_finished": true,
      "live_valid_until": null
     },
     "home": {
@@ -3393,10 +3393,16 @@
      "logo_path": "assets/teams/24674.png",
      "is_al_hilal": true
     },
-    "score": null,
-    "half_time_score": null,
+    "score": {
+     "home": 0,
+     "away": 1
+    },
+    "half_time_score": {
+     "home": 0,
+     "away": 1
+    },
     "penalty_score": null,
-    "winner": null,
+    "winner": "away",
     "venue": {
      "stadium": {
       "name_en": "Al-Awwal Park",
@@ -3413,8 +3419,8 @@
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
-     "outcome": null,
-     "outcome_ar": null
+     "outcome": "win",
+     "outcome_ar": "فوز"
     },
     "detail_path": "matches/19602292.json"
    },
@@ -4394,6 +4400,57 @@
      "short_name_en": "Faisaly",
      "slug": "al-faisaly",
      "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 19997601,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-16T15:05:00Z",
+    "match_date": "2027-01-16",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": "assets/teams/24589.png",
      "is_al_hilal": false
     },
     "score": null,
