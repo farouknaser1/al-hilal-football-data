@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:07:19Z",
- "updated_at": "2027-01-01T07:07:09Z",
+ "generated_at": "2027-01-01T15:47:09Z",
+ "updated_at": "2027-01-01T15:46:57Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /standings/{league}"
@@ -2054,32 +2054,15 @@
      "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
-    "played": 16,
+    "played": 17,
     "won": 2,
     "drawn": 3,
-    "lost": 11,
+    "lost": 12,
     "goals_for": 14,
-    "goals_against": 32,
-    "goal_difference": -18,
+    "goals_against": 34,
+    "goal_difference": -20,
     "points": 9,
     "form": [
-     {
-      "result": "L",
-      "result_ar": "خسارة",
-      "date": "2026-10-22",
-      "home_team": {
-       "name_en": "Al Fateh",
-       "name_ar": "الفتح",
-       "display_name": "الفتح"
-      },
-      "away_team": {
-       "name_en": "Al Shabab",
-       "name_ar": "الشباب",
-       "display_name": "الشباب"
-      },
-      "home_score": 1,
-      "away_score": 3
-     },
      {
       "result": "L",
       "result_ar": "خسارة",
@@ -2164,6 +2147,23 @@
       },
       "home_score": 1,
       "away_score": 2
+     },
+     {
+      "result": "L",
+      "result_ar": "خسارة",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
+      "away_score": 0
      }
     ],
     "group": null
@@ -2180,32 +2180,15 @@
      "logo_path": "assets/teams/1339646.png",
      "is_al_hilal": false
     },
-    "played": 16,
-    "won": 0,
+    "played": 17,
+    "won": 1,
     "drawn": 5,
     "lost": 11,
-    "goals_for": 9,
+    "goals_for": 11,
     "goals_against": 24,
-    "goal_difference": -15,
-    "points": 5,
+    "goal_difference": -13,
+    "points": 8,
     "form": [
-     {
-      "result": "D",
-      "result_ar": "تعادل",
-      "date": "2026-10-30",
-      "home_team": {
-       "name_en": "Abha",
-       "name_ar": "أبها",
-       "display_name": "أبها"
-      },
-      "away_team": {
-       "name_en": "Al Ittihad",
-       "name_ar": "الاتحاد",
-       "display_name": "الاتحاد"
-      },
-      "home_score": 1,
-      "away_score": 1
-     },
      {
       "result": "L",
       "result_ar": "خسارة",
@@ -2289,6 +2272,23 @@
        "display_name": "أبها"
       },
       "home_score": 1,
+      "away_score": 0
+     },
+     {
+      "result": "W",
+      "result_ar": "فوز",
+      "date": "2027-01-01",
+      "home_team": {
+       "name_en": "Abha",
+       "name_ar": "أبها",
+       "display_name": "أبها"
+      },
+      "away_team": {
+       "name_en": "Al Fateh",
+       "name_ar": "الفتح",
+       "display_name": "الفتح"
+      },
+      "home_score": 2,
       "away_score": 0
      }
     ],

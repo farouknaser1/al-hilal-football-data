@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T00:15:52Z",
- "updated_at": "2026-12-31T18:52:34Z",
+ "generated_at": "2027-01-01T15:47:09Z",
+ "updated_at": "2027-01-01T15:46:58Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /fixtures/date/{date}",
@@ -16,7 +16,7 @@
   "reason": null
  },
  "data": {
-  "count": 77,
+  "count": 79,
   "matches": [
    {
     "id": 9074071,
@@ -3257,12 +3257,12 @@
     "kickoff_utc": "2027-01-01T12:50:00Z",
     "match_date": "2027-01-01",
     "status": {
-     "code": "SCHEDULED",
-     "name_en": "Scheduled",
-     "name_ar": "لم تبدأ",
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
      "minute": null,
      "is_live": false,
-     "is_finished": false,
+     "is_finished": true,
      "live_valid_until": null
     },
     "home": {
@@ -3285,10 +3285,13 @@
      "logo_path": "assets/teams/24713.png",
      "is_al_hilal": false
     },
-    "score": null,
+    "score": {
+     "home": 2,
+     "away": 0
+    },
     "half_time_score": null,
     "penalty_score": null,
-    "winner": null,
+    "winner": "home",
     "venue": null,
     "al_hilal": null,
     "detail_path": null
@@ -3308,13 +3311,13 @@
     "kickoff_utc": "2027-01-01T14:00:00Z",
     "match_date": "2027-01-01",
     "status": {
-     "code": "SCHEDULED",
-     "name_en": "Scheduled",
-     "name_ar": "لم تبدأ",
-     "minute": null,
-     "is_live": false,
+     "code": "LIVE",
+     "name_en": "Live",
+     "name_ar": "مباشر",
+     "minute": "89'",
+     "is_live": true,
      "is_finished": false,
-     "live_valid_until": null
+     "live_valid_until": "2027-01-01T16:31:58Z"
     },
     "home": {
      "id": 24672,
@@ -3336,7 +3339,10 @@
      "logo_path": "assets/teams/24670.png",
      "is_al_hilal": false
     },
-    "score": null,
+    "score": {
+     "home": 1,
+     "away": 2
+    },
     "half_time_score": null,
     "penalty_score": null,
     "winner": null,
@@ -4286,6 +4292,108 @@
      "short_name_en": "Riyadh",
      "slug": "al-riyadh",
      "logo_path": "assets/teams/24716.png",
+     "is_al_hilal": false
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 19977248,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-15T17:00:00Z",
+    "match_date": "2027-01-15",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": "assets/teams/24588.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24715,
+     "name_en": "Al Qadsiah",
+     "name_ar": "القادسية",
+     "display_name": "القادسية",
+     "short_name_en": "Qadsiah",
+     "slug": "al-qadsiah",
+     "logo_path": "assets/teams/24715.png",
+     "is_al_hilal": false
+    },
+    "score": null,
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": null,
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 19997600,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2027-01-16T13:00:00Z",
+    "match_date": "2027-01-16",
+    "status": {
+     "code": "SCHEDULED",
+     "name_en": "Scheduled",
+     "name_ar": "لم تبدأ",
+     "minute": null,
+     "is_live": false,
+     "is_finished": false,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
      "is_al_hilal": false
     },
     "score": null,

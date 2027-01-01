@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T18:52:45Z",
- "updated_at": "2026-12-31T18:52:35Z",
+ "generated_at": "2027-01-01T15:47:09Z",
+ "updated_at": "2027-01-01T15:46:58Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /leagues/{id}/topscorers"
@@ -948,6 +948,33 @@
    {
     "rank": 33,
     "player": {
+     "name_en": "Galeno",
+     "name_ar": null,
+     "display_name": "Galeno",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": "assets/teams/24670.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
      "name_en": "M. Batna",
      "name_ar": null,
      "display_name": "M. Batna",
@@ -967,6 +994,33 @@
     "is_al_hilal": false,
     "goals": 4,
     "penalties": 0,
+    "assists": null,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 33,
+    "player": {
+     "name_en": "M. Batshuayi",
+     "name_ar": null,
+     "display_name": "M. Batshuayi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": "assets/teams/1339646.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": 4,
+    "penalties": 2,
     "assists": null,
     "yellow_cards": null,
     "red_cards": null,
@@ -1081,7 +1135,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "A. Bondarenko",
      "name_ar": null,
@@ -1108,7 +1162,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "A. Koné",
      "name_ar": null,
@@ -1135,7 +1189,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Abdulaziz Al Dhuwayhi",
      "name_ar": null,
@@ -1162,7 +1216,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Abdullah Al Hamddan",
      "name_ar": null,
@@ -1189,7 +1243,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Álvaro Medrán",
      "name_ar": null,
@@ -1216,7 +1270,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "C. Diandy",
      "name_ar": null,
@@ -1243,7 +1297,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "C. Summerville",
      "name_ar": null,
@@ -1270,7 +1324,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Coba da Costa",
      "name_ar": null,
@@ -1297,7 +1351,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Jason",
      "name_ar": null,
@@ -1324,7 +1378,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "João Félix",
      "name_ar": null,
@@ -1351,7 +1405,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "M. Barrow",
      "name_ar": null,
@@ -1378,7 +1432,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "S. Bendebka",
      "name_ar": null,
@@ -1405,7 +1459,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "S. Mané",
      "name_ar": null,
@@ -1432,7 +1486,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Sultan Mandash",
      "name_ar": "سلطان مندش",
@@ -1459,7 +1513,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Trezeguet",
      "name_ar": null,
@@ -1486,7 +1540,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "W. Kanga",
      "name_ar": null,
@@ -1513,7 +1567,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "A. Boulbina",
      "name_ar": null,
@@ -1540,7 +1594,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "A. Essomba",
      "name_ar": null,
@@ -1567,7 +1621,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "A. Gory",
      "name_ar": null,
@@ -1594,7 +1648,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "A. Sayoud",
      "name_ar": null,
@@ -1621,7 +1675,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Abdulelah Al Amri",
      "name_ar": null,
@@ -1648,7 +1702,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Abdullah Al Salem",
      "name_ar": null,
@@ -1675,7 +1729,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Abdullah Khateeb",
      "name_ar": null,
@@ -1702,7 +1756,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Ali Al Bulayhi",
      "name_ar": null,
@@ -1729,7 +1783,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Andrei Girotto",
      "name_ar": null,
@@ -1756,7 +1810,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "B. Mensah",
      "name_ar": null,
@@ -1783,7 +1837,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "E. Acolatse",
      "name_ar": null,
@@ -1810,7 +1864,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "E. Spertsyan",
      "name_ar": null,
@@ -1837,7 +1891,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Faisal Al Abdulwahed",
      "name_ar": null,
@@ -1864,7 +1918,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Feras Al Brikan",
      "name_ar": null,
@@ -1891,34 +1945,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
-    "player": {
-     "name_en": "Galeno",
-     "name_ar": null,
-     "display_name": "Galeno",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 24670,
-     "name_en": "Al Ahli",
-     "name_ar": "الأهلي",
-     "display_name": "الأهلي",
-     "short_name_en": "Ahli",
-     "slug": "al-ahli",
-     "logo_path": "assets/teams/24670.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": 2,
-    "penalties": 0,
-    "assists": null,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "H. Aouar",
      "name_ar": null,
@@ -1945,7 +1972,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "I. Gueye",
      "name_ar": null,
@@ -1972,7 +1999,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "J. Hendry",
      "name_ar": null,
@@ -1999,7 +2026,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "J. Larsson",
      "name_ar": null,
@@ -2026,7 +2053,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Khalid Al Ghannam",
      "name_ar": null,
@@ -2053,7 +2080,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Leandro Antunes",
      "name_ar": null,
@@ -2080,34 +2107,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
-    "player": {
-     "name_en": "M. Batshuayi",
-     "name_ar": null,
-     "display_name": "M. Batshuayi",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 1339646,
-     "name_en": "Abha",
-     "name_ar": "أبها",
-     "display_name": "أبها",
-     "short_name_en": "Abha",
-     "slug": "abha",
-     "logo_path": "assets/teams/1339646.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": 2,
-    "penalties": 1,
-    "assists": null,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Matheus Gonçalves",
      "name_ar": null,
@@ -2134,7 +2134,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Mohammed Al Qahtani",
      "name_ar": null,
@@ -2161,7 +2161,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "N. Bajrami",
      "name_ar": null,
@@ -2188,7 +2188,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Omar Mascarell",
      "name_ar": null,
@@ -2215,7 +2215,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "S. Pinas",
      "name_ar": null,
@@ -2242,7 +2242,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "T. Hernández",
      "name_ar": "ثيو هيرنانديز",
@@ -2269,7 +2269,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Turki Al Ammar",
      "name_ar": null,
@@ -2296,7 +2296,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "Y. El Bahraoui",
      "name_ar": null,

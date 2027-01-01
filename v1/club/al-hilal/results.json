@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:07:19Z",
+ "generated_at": "2027-01-01T15:47:09Z",
  "updated_at": "2026-12-29T22:00:04Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -1772,7 +1772,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-05-21T18:00:00Z",
     "match_date": "2026-05-21",
     "status": {
      "code": "FT",
@@ -1807,7 +1807,10 @@
      "home": 0,
      "away": 1
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
     "venue": null,
@@ -1831,7 +1834,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-05-16T16:05:00Z",
     "match_date": "2026-05-16",
     "status": {
      "code": "FT",
@@ -1866,10 +1869,25 @@
      "home": 2,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",

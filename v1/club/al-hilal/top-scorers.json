@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T18:52:45Z",
- "updated_at": "2026-12-31T18:52:35Z",
+ "generated_at": "2027-01-01T15:47:09Z",
+ "updated_at": "2027-01-01T15:46:58Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /leagues/{id}/topscorers"
@@ -136,7 +136,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "C. Summerville",
      "name_ar": null,
@@ -163,7 +163,7 @@
     "total_cards": null
    },
    {
-    "rank": 40,
+    "rank": 42,
     "player": {
      "name_en": "Sultan Mandash",
      "name_ar": "سلطان مندش",
@@ -190,7 +190,7 @@
     "total_cards": null
    },
    {
-    "rank": 56,
+    "rank": 58,
     "player": {
      "name_en": "T. Hernández",
      "name_ar": "ثيو هيرنانديز",

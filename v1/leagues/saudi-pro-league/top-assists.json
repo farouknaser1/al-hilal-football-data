@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:07:19Z",
- "updated_at": "2027-01-01T07:07:11Z",
+ "generated_at": "2027-01-01T15:47:09Z",
+ "updated_at": "2027-01-01T15:46:58Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /leagues/{id}/topassists"
@@ -2487,6 +2487,33 @@
    {
     "rank": 60,
     "player": {
+     "name_en": "Feras Al Ghamdi",
+     "name_ar": null,
+     "display_name": "Feras Al Ghamdi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "team": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": "assets/teams/1339646.png",
+     "is_al_hilal": false
+    },
+    "is_al_hilal": false,
+    "goals": null,
+    "penalties": null,
+    "assists": 1,
+    "yellow_cards": null,
+    "red_cards": null,
+    "total_cards": null
+   },
+   {
+    "rank": 60,
+    "player": {
      "name_en": "Flávio",
      "name_ar": null,
      "display_name": "Flávio",
@@ -2690,33 +2717,6 @@
      "short_name_en": "Khaleej",
      "slug": "al-khaleej",
      "logo_path": "assets/teams/24587.png",
-     "is_al_hilal": false
-    },
-    "is_al_hilal": false,
-    "goals": null,
-    "penalties": null,
-    "assists": 1,
-    "yellow_cards": null,
-    "red_cards": null,
-    "total_cards": null
-   },
-   {
-    "rank": 60,
-    "player": {
-     "name_en": "Hussain Al Sibyani",
-     "name_ar": null,
-     "display_name": "Hussain Al Sibyani",
-     "name_ar_status": null,
-     "id": null
-    },
-    "team": {
-     "id": 1339195,
-     "name_en": "Al Diriyah",
-     "name_ar": "الدرعية",
-     "display_name": "الدرعية",
-     "short_name_en": "Diriyah",
-     "slug": "al-diriyah",
-     "logo_path": "assets/teams/1339195.png",
      "is_al_hilal": false
     },
     "is_al_hilal": false,
