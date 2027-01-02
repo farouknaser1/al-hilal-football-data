@@ -1,16 +1,400 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-02T09:17:23Z",
+ "updated_at": "2027-01-02T09:17:14Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 1602107,
+  "count": 13,
+  "events": [
+   {
+    "id": 11047548,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 7,
+    "stoppage_minute": null,
+    "minute_label": "7'",
+    "player": {
+     "name_en": "Moteb Al Harbi",
+     "name_ar": "متعب الحربي",
+     "display_name": "متعب الحربي",
+     "name_ar_status": "common_usage",
+     "id": 60261
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 11047549,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 8,
+    "stoppage_minute": null,
+    "minute_label": "8'",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19724182,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 8,
+    "stoppage_minute": null,
+    "minute_label": "8'",
+    "player": {
+     "name_en": "Malcom",
+     "name_ar": null,
+     "display_name": "Malcom",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19724188,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": "assets/teams/24586.png",
+     "is_al_hilal": false
+    },
+    "minute": 19,
+    "stoppage_minute": null,
+    "minute_label": "19'",
+    "player": {
+     "name_en": "Muhammad Sawaan",
+     "name_ar": null,
+     "display_name": "Muhammad Sawaan",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 11047550,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 31,
+    "stoppage_minute": null,
+    "minute_label": "31'",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 11047551,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 45,
+    "stoppage_minute": 5,
+    "minute_label": "45'+5",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19724185,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 52,
+    "stoppage_minute": null,
+    "minute_label": "52'",
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 11047552,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 55,
+    "stoppage_minute": null,
+    "minute_label": "55'",
+    "player": {
+     "name_en": "Salem Al Dawsari",
+     "name_ar": "سالم الدوسري",
+     "display_name": "سالم الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60267
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19724183,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 55,
+    "stoppage_minute": null,
+    "minute_label": "55'",
+    "player": {
+     "name_en": "Murad Al Hawsawi",
+     "name_ar": null,
+     "display_name": "Murad Al Hawsawi",
+     "name_ar_status": null,
+     "id": 60276
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19724187,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24586,
+     "name_en": "Al Kholood",
+     "name_ar": "الخلود",
+     "display_name": "الخلود",
+     "short_name_en": "Al Kholood",
+     "slug": "al-kholood",
+     "logo_path": "assets/teams/24586.png",
+     "is_al_hilal": false
+    },
+    "minute": 62,
+    "stoppage_minute": null,
+    "minute_label": "62'",
+    "player": {
+     "name_en": "M. Camara",
+     "name_ar": null,
+     "display_name": "M. Camara",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19724186,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 65,
+    "stoppage_minute": null,
+    "minute_label": "65'",
+    "player": {
+     "name_en": "Murad Al Hawsawi",
+     "name_ar": null,
+     "display_name": "Murad Al Hawsawi",
+     "name_ar_status": null,
+     "id": 60276
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 11047553,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "Marcos Leonardo",
+     "name_ar": null,
+     "display_name": "Marcos Leonardo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19724184,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   }
+  ]
+ }
 }

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T02:17:54Z",
- "updated_at": "2027-01-02T02:17:50Z",
+ "generated_at": "2027-01-02T09:17:23Z",
+ "updated_at": "2027-01-02T09:17:18Z",
  "source": "Arabic news publishers (RSS)",
  "source_endpoints": [
   "https://arriyadiyah.com/rss",
@@ -26,6 +26,83 @@
   "topic_ar": "أخبار الهلال",
   "count": 100,
   "articles": [
+   {
+    "id": "937ef8a613489b83",
+    "title": "حسين عبدالغني: كنا نتوقع أن نشاهد ديربي مميز لكن المستوى كان أقل من المتوقع.. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890538.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-02T08:40:54Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "fb7ce1c01052f05d",
+    "title": "أحمد عطيف: هذا أضعف فوز للهلال على مستوى الديربيات.. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890529.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-02T08:36:22Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "12e4fbf2576ece2a",
+    "title": "جورجينا توثق مشهدًا لافتًا في ليلة حزينة للنصر ورونالدو",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%88%D8%B1%D8%AC%D9%8A%D9%86%D8%A7-%D8%AA%D9%88%D8%AB%D9%82-%D9%85%D8%B4%D9%87%D8%AF%D9%8B%D8%A7-%D9%84%D8%A7%D9%81%D8%AA%D9%8B%D8%A7-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D8%AD%D8%B2%D9%8A%D9%86%D8%A9-%D9%84%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-02T08:31:58Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "c705e6f72a9dbf62",
+    "title": "الهلال يعمّق عقدتي رونالدو في 1 يناير والأول بارك",
+    "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%B9%D9%85%D9%91%D9%82-%D8%B9%D9%82%D8%AF%D8%AA%D9%8A-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%81%D9%8A-1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A8%D8%A7%D8%B1%D9%83",
+    "source": {
+     "id": "winwin",
+     "name": "winwin",
+     "website": "https://www.winwin.com"
+    },
+    "published_at": "2027-01-02T08:04:53Z",
+    "topics": [
+     "al-hilal",
+     "saudi-pro-league"
+    ],
+    "image_url": null
+   },
+   {
+    "id": "093ece69a6950769",
+    "title": "الخميس: مندش ونيفيز وسامرفيل سبب فوز الهلال على النصر.. فيديو",
+    "url": "https://slaati.com/2027/01/02/p2890531.html/",
+    "source": {
+     "id": "slaati",
+     "name": "صدى",
+     "website": "https://slaati.com"
+    },
+    "published_at": "2027-01-02T07:55:13Z",
+    "topics": [
+     "al-hilal"
+    ],
+    "image_url": null
+   },
    {
     "id": "776ba29a53f3dbbe",
     "title": "رونالدو مزيف ونصر مفقود.. كيف أصبح الهلال بطل الشتاء في دوري روشن؟",
@@ -1525,84 +1602,6 @@
      "website": "https://arriyadiyah.com"
     },
     "published_at": "2026-12-31T20:23:01Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "62d965c8b22215d3",
-    "title": "الغامدي انتظار.. إنزاجي يجهز الهلال باجتماع مطوّل",
-    "url": "https://arriyadiyah.com/908308",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T20:21:37Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "5e25ab07e7741c36",
-    "title": "هادي: النصر أفضل تكتيكيّا.. ورونالدو وفيليش يصنعان الفارق",
-    "url": "https://arriyadiyah.com/908306",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T20:19:24Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "9c8210f996c1f85b",
-    "title": "واتكينز.. صانع آخر جراح رونالدو الإنجليزية",
-    "url": "https://arriyadiyah.com/908303",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T20:05:30Z",
-    "topics": [
-     "al-hilal",
-     "saudi-pro-league"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "336f8ab163786f8c",
-    "title": "مصادر لـ«الشرق الأوسط»: إنزاغي وصل إلى الرياض",
-    "url": "https://aawsat.com/node/5359022",
-    "source": {
-     "id": "aawsat",
-     "name": "الشرق الأوسط",
-     "website": "https://aawsat.com"
-    },
-    "published_at": "2026-12-31T20:02:36Z",
-    "topics": [
-     "al-hilal"
-    ],
-    "image_url": null
-   },
-   {
-    "id": "1321ea6786df3ed4",
-    "title": "بضيافة النصر.. 9 انتصارات تروي التفوّق الهلالي",
-    "url": "https://arriyadiyah.com/908299",
-    "source": {
-     "id": "arriyadiyah",
-     "name": "الرياضية",
-     "website": "https://arriyadiyah.com"
-    },
-    "published_at": "2026-12-31T19:49:33Z",
     "topics": [
      "al-hilal",
      "saudi-pro-league"

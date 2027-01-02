@@ -1,16 +1,365 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-02T09:17:23Z",
+ "updated_at": "2027-01-02T09:17:13Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 18612433,
+  "count": 12,
+  "events": [
+   {
+    "id": 21797074,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 29,
+    "stoppage_minute": null,
+    "minute_label": "29'",
+    "player": {
+     "name_en": "Sergej Milinkovic-Savic",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797075,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 36,
+    "stoppage_minute": null,
+    "minute_label": "36'",
+    "player": {
+     "name_en": "Claudinho",
+     "name_ar": null,
+     "display_name": "Claudinho",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797076,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 45,
+    "stoppage_minute": 3,
+    "minute_label": "45'+3",
+    "player": {
+     "name_en": "Akram Afif",
+     "name_ar": null,
+     "display_name": "Akram Afif",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 21797077,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 52,
+    "stoppage_minute": null,
+    "minute_label": "52'",
+    "player": {
+     "name_en": "Mohamed Camara",
+     "name_ar": null,
+     "display_name": "Mohamed Camara",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 21797078,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 55,
+    "stoppage_minute": null,
+    "minute_label": "55'",
+    "player": {
+     "name_en": "Salem Al-Dawsari",
+     "name_ar": "سالم الدوسري",
+     "display_name": "سالم الدوسري",
+     "name_ar_status": "common_usage",
+     "id": 60267
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797079,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 58,
+    "stoppage_minute": null,
+    "minute_label": "58'",
+    "player": {
+     "name_en": "Rafa Mújica",
+     "name_ar": null,
+     "display_name": "Rafa Mújica",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797080,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 67,
+    "stoppage_minute": null,
+    "minute_label": "67'",
+    "player": {
+     "name_en": "Marcos Leonardo",
+     "name_ar": null,
+     "display_name": "Marcos Leonardo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797081,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 70,
+    "stoppage_minute": null,
+    "minute_label": "70'",
+    "player": {
+     "name_en": "Roberto Firmino",
+     "name_ar": null,
+     "display_name": "Roberto Firmino",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 21797082,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 1338473,
+     "name_en": "Al Sadd",
+     "name_ar": "السد",
+     "display_name": "السد",
+     "short_name_en": "Sadd",
+     "slug": "al-sadd",
+     "logo_path": "assets/teams/1338473.png",
+     "is_al_hilal": false
+    },
+    "minute": 76,
+    "stoppage_minute": null,
+    "minute_label": "76'",
+    "player": {
+     "name_en": "Pedro Miguel",
+     "name_ar": null,
+     "display_name": "Pedro Miguel",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 21797083,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 83,
+    "stoppage_minute": null,
+    "minute_label": "83'",
+    "player": {
+     "name_en": "Mohamed Kanno",
+     "name_ar": "محمد كنو",
+     "display_name": "محمد كنو",
+     "name_ar_status": "common_usage",
+     "id": 60270
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 21797084,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 101,
+    "stoppage_minute": null,
+    "minute_label": "101'",
+    "player": {
+     "name_en": "Marcos Leonardo",
+     "name_ar": null,
+     "display_name": "Marcos Leonardo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Yellow Card"
+   },
+   {
+    "id": 21797085,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 102,
+    "stoppage_minute": null,
+    "minute_label": "102'",
+    "player": null,
+    "player_out": null,
+    "detail": "Yellow Card"
+   }
+  ]
+ }
 }

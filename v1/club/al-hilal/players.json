@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T02:17:54Z",
- "updated_at": "2027-01-02T02:17:49Z",
+ "generated_at": "2027-01-02T09:17:23Z",
+ "updated_at": "2027-01-02T09:17:16Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /players/{slug}",
@@ -7478,12 +7478,33 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
+    "profile_status": "available",
+    "profile_updated_at": "2027-01-02T09:17:16Z",
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": null
+    "next_match": {
+     "date": "2027-01-08",
+     "kickoff_utc": "2027-01-08T13:35:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Faisaly",
+      "name_ar": "الفيصلي",
+      "display_name": "الفيصلي"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {

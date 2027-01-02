@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T02:17:54Z",
- "updated_at": "2027-01-02T02:17:54Z",
+ "generated_at": "2027-01-02T09:17:23Z",
+ "updated_at": "2027-01-02T09:17:23Z",
  "source": "SportAPI.ai",
  "source_endpoints": [],
  "source_updated_at": null,
@@ -16,15 +16,15 @@
   "overall": "ok",
   "overall_ar": "البيانات محدّثة",
   "mode": "normal",
-  "last_run_at": "2027-01-02T02:17:44Z",
-  "last_full_success_at": "2027-01-02T02:17:44Z",
+  "last_run_at": "2027-01-02T09:17:10Z",
+  "last_full_success_at": "2027-01-02T09:17:10Z",
   "expected_interval_minutes": 15,
   "client_stale_after_minutes": 150,
   "quota": {
    "level": "normal",
-   "daily_used": 29,
+   "daily_used": 48,
    "daily_budget": 800,
-   "monthly_used": 131,
+   "monthly_used": 150,
    "monthly_budget": 6000
   },
   "datasets": [
@@ -38,7 +38,7 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2027-01-01T21:51:21Z",
+    "last_success_at": "2027-01-02T09:17:11Z",
     "last_changed_at": "2026-12-29T22:00:03Z",
     "last_error": null
    },
@@ -75,7 +75,7 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2027-01-02T02:17:45Z",
+    "last_success_at": "2027-01-02T09:17:12Z",
     "last_changed_at": "2026-12-29T22:00:04Z",
     "last_error": null
    },
@@ -86,7 +86,7 @@
     ],
     "status": "available",
     "is_stale": false,
-    "last_success_at": "2027-01-01T21:51:21Z",
+    "last_success_at": "2027-01-02T09:17:11Z",
     "last_changed_at": "2027-01-01T21:51:21Z",
     "last_error": null
    },

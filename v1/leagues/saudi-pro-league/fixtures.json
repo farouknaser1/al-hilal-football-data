@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T21:51:30Z",
+ "generated_at": "2027-01-02T09:17:23Z",
  "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -16,7 +16,7 @@
   "reason": null
  },
  "data": {
-  "count": 80,
+  "count": 85,
   "matches": [
    {
     "id": 9074071,
@@ -745,6 +745,276 @@
      "outcome_ar": "فوز"
     },
     "detail_path": "matches/14511114.json"
+   },
+   {
+    "id": 15271945,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-10-30T12:30:00Z",
+    "match_date": "2026-10-30",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1339646,
+     "name_en": "Abha",
+     "name_ar": "أبها",
+     "display_name": "أبها",
+     "short_name_en": "Abha",
+     "slug": "abha",
+     "logo_path": "assets/teams/1339646.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24588,
+     "name_en": "Al Ittihad",
+     "name_ar": "الاتحاد",
+     "display_name": "الاتحاد",
+     "short_name_en": "Ittihad",
+     "slug": "al-ittihad",
+     "logo_path": "assets/teams/24588.png",
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 15271946,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-10-30T14:50:00Z",
+    "match_date": "2026-10-30",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 1339195,
+     "name_en": "Al Diriyah",
+     "name_ar": "الدرعية",
+     "display_name": "الدرعية",
+     "short_name_en": "Diriyah",
+     "slug": "al-diriyah",
+     "logo_path": "assets/teams/1339195.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24672,
+     "name_en": "NEOM",
+     "name_ar": "نيوم",
+     "display_name": "نيوم",
+     "short_name_en": "NEOM",
+     "slug": "neom",
+     "logo_path": null,
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 2
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "away",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 15271947,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-10-30T18:00:00Z",
+    "match_date": "2026-10-30",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24717,
+     "name_en": "Al Shabab",
+     "name_ar": "الشباب",
+     "display_name": "الشباب",
+     "short_name_en": "Shabab",
+     "slug": "al-shabab",
+     "logo_path": "assets/teams/24717.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24670,
+     "name_en": "Al Ahli",
+     "name_ar": "الأهلي",
+     "display_name": "الأهلي",
+     "short_name_en": "Ahli",
+     "slug": "al-ahli",
+     "logo_path": "assets/teams/24670.png",
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 6,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 15329191,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-10-31T13:30:00Z",
+    "match_date": "2026-10-31",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24675,
+     "name_en": "Al Taawoun",
+     "name_ar": "التعاون",
+     "display_name": "التعاون",
+     "short_name_en": "Taawoun",
+     "slug": "al-taawoun",
+     "logo_path": "assets/teams/24675.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 24714,
+     "name_en": "Al Ettifaq",
+     "name_ar": "الاتفاق",
+     "display_name": "الاتفاق",
+     "short_name_en": "Ettifaq",
+     "slug": "al-ettifaq",
+     "logo_path": "assets/teams/24714.png",
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 1,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "draw",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
+   },
+   {
+    "id": 15329192,
+    "competition": {
+     "id": 87,
+     "name_en": "Saudi Pro League",
+     "name_ar": "دوري روشن السعودي",
+     "display_name": "دوري روشن السعودي",
+     "provider_name": "Saudi Arabian League",
+     "slug": "saudi-pro-league"
+    },
+    "season": "2026/27",
+    "stage": null,
+    "kickoff_utc": "2026-10-31T14:55:00Z",
+    "match_date": "2026-10-31",
+    "status": {
+     "code": "FT",
+     "name_en": "Full-time",
+     "name_ar": "انتهت",
+     "minute": null,
+     "is_live": false,
+     "is_finished": true,
+     "live_valid_until": null
+    },
+    "home": {
+     "id": 24673,
+     "name_en": "Al Fayha",
+     "name_ar": "الفيحاء",
+     "display_name": "الفيحاء",
+     "short_name_en": "Fayha",
+     "slug": "al-fayha",
+     "logo_path": "assets/teams/24673.png",
+     "is_al_hilal": false
+    },
+    "away": {
+     "id": 2368223,
+     "name_en": "Al Faisaly",
+     "name_ar": "الفيصلي",
+     "display_name": "الفيصلي",
+     "short_name_en": "Faisaly",
+     "slug": "al-faisaly",
+     "logo_path": "assets/teams/2368223.png",
+     "is_al_hilal": false
+    },
+    "score": {
+     "home": 4,
+     "away": 1
+    },
+    "half_time_score": null,
+    "penalty_score": null,
+    "winner": "home",
+    "venue": null,
+    "al_hilal": null,
+    "detail_path": null
    },
    {
     "id": 15329193,
