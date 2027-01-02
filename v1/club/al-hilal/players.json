@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T00:15:52Z",
- "updated_at": "2027-01-01T00:15:46Z",
+ "generated_at": "2027-01-02T02:17:54Z",
+ "updated_at": "2027-01-02T02:17:49Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /players/{slug}",
@@ -16,7 +16,7 @@
   "reason": null
  },
  "data": {
-  "count": 36,
+  "count": 37,
   "players": [
    {
     "profile": {
@@ -377,28 +377,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -759,28 +738,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -871,28 +829,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -1253,28 +1190,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -1635,28 +1551,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -2017,28 +1912,7 @@
       "shots": 1
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -2399,28 +2273,7 @@
       "shots": 1
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -2781,28 +2634,7 @@
       "shots": 1
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -3163,28 +2995,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -3210,28 +3021,7 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -3257,28 +3047,7 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -3639,28 +3408,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -4021,28 +3769,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -4403,28 +4130,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -4785,28 +4491,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -5167,28 +4852,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -5549,28 +5213,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -5931,28 +5574,7 @@
       "shots": 1
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -6313,28 +5935,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -6695,28 +6296,7 @@
       "shots": 2
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7077,28 +6657,7 @@
       "shots": 5
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7459,28 +7018,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7841,28 +7379,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7888,28 +7405,7 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7935,28 +7431,7 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -7982,28 +7457,33 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
+    "next_match": null
+   },
+   {
+    "profile": {
+     "player": {
+      "name_en": "Kaio",
+      "name_ar": null,
+      "display_name": "Kaio",
+      "name_ar_status": null,
+      "id": 65985
      },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+     "position_en": "Forward",
+     "position_ar": "مهاجم",
+     "shirt_number": 0,
+     "nationality_code": "BR",
+     "nationality_ar": "البرازيل",
+     "date_of_birth": "2004-02-15",
+     "height": null,
+     "weight": null
+    },
+    "photo_url": null,
+    "profile_status": "not_collected",
+    "profile_updated_at": null,
+    "season_statistics": null,
+    "career_statistics": null,
+    "recent_matches": [],
+    "next_match": null
    },
    {
     "profile": {
@@ -8364,28 +7844,7 @@
       "shots": 4
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -8746,28 +8205,7 @@
       "shots": 5
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9128,28 +8566,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9510,28 +8927,7 @@
       "shots": 1
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9622,28 +9018,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9734,28 +9109,7 @@
       "shots": 0
      }
     ],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9781,28 +9135,7 @@
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": {
-     "date": "2027-01-01",
-     "kickoff_utc": "2027-01-01T16:30:00Z",
-     "competition": {
-      "id": null,
-      "name_en": "Saudi Pro League",
-      "name_ar": "دوري روشن السعودي",
-      "display_name": "دوري روشن السعودي",
-      "provider_name": "Saudi Arabian League",
-      "slug": null
-     },
-     "home_team": {
-      "name_en": "Al Nassr",
-      "name_ar": "النصر",
-      "display_name": "النصر"
-     },
-     "away_team": {
-      "name_en": "Al Hilal",
-      "name_ar": "الهلال",
-      "display_name": "الهلال"
-     }
-    }
+    "next_match": null
    },
    {
     "profile": {
@@ -9823,12 +9156,33 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
+    "profile_status": "available",
+    "profile_updated_at": "2027-01-02T02:17:49Z",
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": null
+    "next_match": {
+     "date": "2027-01-08",
+     "kickoff_utc": "2027-01-08T13:35:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Faisaly",
+      "name_ar": "الفيصلي",
+      "display_name": "الفيصلي"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {
@@ -9849,12 +9203,33 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
+    "profile_status": "available",
+    "profile_updated_at": "2027-01-02T02:17:49Z",
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": null
+    "next_match": {
+     "date": "2027-01-08",
+     "kickoff_utc": "2027-01-08T13:35:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Faisaly",
+      "name_ar": "الفيصلي",
+      "display_name": "الفيصلي"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    },
    {
     "profile": {
@@ -9875,12 +9250,33 @@
      "weight": null
     },
     "photo_url": null,
-    "profile_status": "not_collected",
-    "profile_updated_at": null,
+    "profile_status": "available",
+    "profile_updated_at": "2027-01-02T02:17:49Z",
     "season_statistics": null,
     "career_statistics": null,
     "recent_matches": [],
-    "next_match": null
+    "next_match": {
+     "date": "2027-01-08",
+     "kickoff_utc": "2027-01-08T13:35:00Z",
+     "competition": {
+      "id": null,
+      "name_en": "Saudi Pro League",
+      "name_ar": "دوري روشن السعودي",
+      "display_name": "دوري روشن السعودي",
+      "provider_name": "Saudi Arabian League",
+      "slug": null
+     },
+     "home_team": {
+      "name_en": "Al Faisaly",
+      "name_ar": "الفيصلي",
+      "display_name": "الفيصلي"
+     },
+     "away_team": {
+      "name_en": "Al Hilal",
+      "name_ar": "الهلال",
+      "display_name": "الهلال"
+     }
+    }
    }
   ]
  }

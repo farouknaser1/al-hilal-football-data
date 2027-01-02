@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": "2026-12-29T22:00:07Z",
+ "generated_at": "2027-01-02T02:17:54Z",
+ "updated_at": "2027-01-02T02:17:46Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
   "GET /teams/{id}/squad"
@@ -25,7 +25,7 @@
    "logo_path": "assets/teams/24674.png",
    "is_al_hilal": true
   },
-  "count": 36,
+  "count": 37,
   "players": [
    {
     "player": {
@@ -466,6 +466,23 @@
     "nationality_code": null,
     "nationality_ar": null,
     "date_of_birth": "2004-08-12",
+    "height": null,
+    "weight": null
+   },
+   {
+    "player": {
+     "name_en": "Kaio",
+     "name_ar": null,
+     "display_name": "Kaio",
+     "name_ar_status": null,
+     "id": 65985
+    },
+    "position_en": "Forward",
+    "position_ar": "مهاجم",
+    "shirt_number": 0,
+    "nationality_code": "BR",
+    "nationality_ar": "البرازيل",
+    "date_of_birth": "2004-02-15",
     "height": null,
     "weight": null
    },

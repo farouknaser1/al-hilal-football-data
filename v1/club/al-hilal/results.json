@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T21:51:30Z",
+ "generated_at": "2027-01-02T02:17:54Z",
  "updated_at": "2027-01-01T21:51:21Z",
  "source": "SportAPI.ai",
  "source_endpoints": [
@@ -2130,7 +2130,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-05-02T18:00:00Z",
     "match_date": "2026-05-02",
     "status": {
      "code": "FT",
@@ -2165,10 +2165,25 @@
      "home": 0,
      "away": 3
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 0,
+     "away": 1
+    },
     "penalty_score": null,
     "winner": "away",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Al-Hazem Club Stadium",
+      "name_ar": null,
+      "display_name": "Al-Hazem Club Stadium"
+     },
+     "city": {
+      "name_en": "Ar Rass",
+      "name_ar": null,
+      "display_name": "Ar Rass"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "away",
      "side_ar": "خارج أرضه",
@@ -2189,7 +2204,7 @@
     },
     "season": null,
     "stage": null,
-    "kickoff_utc": null,
+    "kickoff_utc": "2026-04-28T18:00:00Z",
     "match_date": "2026-04-28",
     "status": {
      "code": "FT",
@@ -2215,8 +2230,8 @@
      "name_en": "Damac",
      "name_ar": "ضمك",
      "display_name": "ضمك",
-     "short_name_en": null,
-     "slug": null,
+     "short_name_en": "Damac",
+     "slug": "damac",
      "logo_path": "assets/teams/24671.png",
      "is_al_hilal": false
     },
@@ -2224,10 +2239,25 @@
      "home": 1,
      "away": 0
     },
-    "half_time_score": null,
+    "half_time_score": {
+     "home": 1,
+     "away": 0
+    },
     "penalty_score": null,
     "winner": "home",
-    "venue": null,
+    "venue": {
+     "stadium": {
+      "name_en": "Kingdom Arena",
+      "name_ar": "المملكة أرينا",
+      "display_name": "المملكة أرينا"
+     },
+     "city": {
+      "name_en": "Riyadh",
+      "name_ar": "الرياض",
+      "display_name": "الرياض"
+     },
+     "basis": "home_club_stadium"
+    },
     "al_hilal": {
      "side": "home",
      "side_ar": "على أرضه",

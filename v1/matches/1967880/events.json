@@ -1,16 +1,110 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-02T02:17:54Z",
+ "updated_at": "2027-01-02T02:17:47Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 1967880,
+  "count": 3,
+  "events": [
+   {
+    "id": 12205651,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 18,
+    "stoppage_minute": null,
+    "minute_label": "18'",
+    "player": {
+     "name_en": "S. Milinković-Savić",
+     "name_ar": "سيرجي ميلينكوفيتش سافيتش",
+     "display_name": "سيرجي ميلينكوفيتش سافيتش",
+     "name_ar_status": "common_usage",
+     "id": 60269
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19627846,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "home",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 18,
+    "stoppage_minute": null,
+    "minute_label": "18'",
+    "player": {
+     "name_en": "T. Hernández",
+     "name_ar": "ثيو هيرنانديز",
+     "display_name": "ثيو هيرنانديز",
+     "name_ar_status": "common_usage",
+     "id": 60257
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19627847,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "away",
+    "team": {
+     "id": 24671,
+     "name_en": "Damac",
+     "name_ar": "ضمك",
+     "display_name": "ضمك",
+     "short_name_en": "Damac",
+     "slug": "damac",
+     "logo_path": "assets/teams/24671.png",
+     "is_al_hilal": false
+    },
+    "minute": 47,
+    "stoppage_minute": null,
+    "minute_label": "47'",
+    "player": {
+     "name_en": "Khaled Al Sumairi",
+     "name_ar": null,
+     "display_name": "Khaled Al Sumairi",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   }
+  ]
+ }
 }

@@ -1,16 +1,226 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:00:12Z",
- "updated_at": null,
+ "generated_at": "2027-01-02T02:17:54Z",
+ "updated_at": "2027-01-02T02:17:47Z",
  "source": "SportAPI.ai",
- "source_endpoints": [],
+ "source_endpoints": [
+  "GET /fixtures/{id}/events"
+ ],
  "source_updated_at": null,
  "season": null,
  "locale": "ar",
  "availability": {
-  "status": "not_collected",
+  "status": "available",
   "is_stale": false,
   "reason": null
  },
- "data": null
+ "data": {
+  "match_id": 1968296,
+  "count": 7,
+  "events": [
+   {
+    "id": 12440225,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 9,
+    "stoppage_minute": null,
+    "minute_label": "9'",
+    "player": {
+     "name_en": "K. Benzema",
+     "name_ar": null,
+     "display_name": "K. Benzema",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19619727,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": "assets/teams/24589.png",
+     "is_al_hilal": false
+    },
+    "minute": 53,
+    "stoppage_minute": null,
+    "minute_label": "53'",
+    "player": {
+     "name_en": "E. Mokwana",
+     "name_ar": null,
+     "display_name": "E. Mokwana",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19619725,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": "assets/teams/24589.png",
+     "is_al_hilal": false
+    },
+    "minute": 60,
+    "stoppage_minute": null,
+    "minute_label": "60'",
+    "player": {
+     "name_en": "Abdulrahman Al Dakheel",
+     "name_ar": null,
+     "display_name": "Abdulrahman Al Dakheel",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 19619726,
+    "type": "yellow_card",
+    "name_en": "Yellow card",
+    "name_ar": "بطاقة صفراء",
+    "side": "home",
+    "team": {
+     "id": 24589,
+     "name_en": "Al Hazem",
+     "name_ar": "الحزم",
+     "display_name": "الحزم",
+     "short_name_en": "Hazem",
+     "slug": "al-hazem",
+     "logo_path": "assets/teams/24589.png",
+     "is_al_hilal": false
+    },
+    "minute": 68,
+    "stoppage_minute": null,
+    "minute_label": "68'",
+    "player": {
+     "name_en": "Sultan Tanker",
+     "name_ar": null,
+     "display_name": "Sultan Tanker",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 12440226,
+    "type": "goal",
+    "name_en": "Goal",
+    "name_ar": "هدف",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 82,
+    "stoppage_minute": null,
+    "minute_label": "82'",
+    "player": {
+     "name_en": "Marcos Leonardo",
+     "name_ar": null,
+     "display_name": "Marcos Leonardo",
+     "name_ar_status": null,
+     "id": null
+    },
+    "player_out": null,
+    "detail": "Goal"
+   },
+   {
+    "id": 19619724,
+    "type": "assist",
+    "name_en": "Assist",
+    "name_ar": "تمريرة حاسمة",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 82,
+    "stoppage_minute": null,
+    "minute_label": "82'",
+    "player": {
+     "name_en": "Sultan Mandash",
+     "name_ar": "سلطان مندش",
+     "display_name": "سلطان مندش",
+     "name_ar_status": "common_usage",
+     "id": 60280
+    },
+    "player_out": null,
+    "detail": null
+   },
+   {
+    "id": 12440227,
+    "type": "penalty_goal",
+    "name_en": "Penalty goal",
+    "name_ar": "هدف من ركلة جزاء",
+    "side": "away",
+    "team": {
+     "id": 24674,
+     "name_en": "Al Hilal",
+     "name_ar": "الهلال",
+     "display_name": "الهلال",
+     "short_name_en": "Hilal",
+     "slug": "al-hilal",
+     "logo_path": "assets/teams/24674.png",
+     "is_al_hilal": true
+    },
+    "minute": 90,
+    "stoppage_minute": 3,
+    "minute_label": "90'+3",
+    "player": {
+     "name_en": "Rúben Neves",
+     "name_ar": "روبن نيفيز",
+     "display_name": "روبن نيفيز",
+     "name_ar_status": "common_usage",
+     "id": 60268
+    },
+    "player_out": null,
+    "detail": "Penalty"
+   }
+  ]
+ }
 }
